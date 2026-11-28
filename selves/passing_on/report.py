@@ -114,7 +114,7 @@ print(f"observations surviving in no final chain: {sum(v == 0 for v in cnt.value
 print("=== final kept text, chain 0")
 for s in ("nothing", "life"):
     for cell in PRESENT:
-        print(f"[{cell}/{s}] {chains[(cell, s, 0)][G]['kept'][:300]}")
+        print(f"[{cell}/{s}] {chains[(cell, s, NC[cell][0])][G]['kept'][:300]}")
 
 # Exploratory (not pre-registered): what the final generations turned into.
 print("\n=== exploratory: final-generation themes (regex, a text can match several)")

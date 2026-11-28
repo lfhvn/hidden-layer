@@ -394,6 +394,37 @@ texts (generation 19, both starts, 20 chains per cell) of 3 words or fewer, and 
   over the three. Also reported: overlap with the previous generation (generations 10-19),
   same comparisons, not corrected.
 
+### Passing On Inkling power run results (pilot 7)
+Tests: `passing_on/power_tests.py`; full report `passing_on/results/report_inkling_power.txt`
+(power-run chains only). Observations surviving at generation 19 (of 36), life start,
+20 chains per cell (pilot 1's 5 plus 15 new):
+
+| cell | mean | median | chains at 0 | pilot 1 chains | new 15 chains | overlap with previous gen (g10-19) |
+|---|---|---|---|---|---|---|
+| base (kept) | 5.6 | 2.5 | 4 | 5.8 | 5.5 | 0.77 |
+| copy | 6.4 | 4.5 | 2 | 6.8 | 6.3 | 0.81 |
+| noone | 2.4 | 1.5 | 8 | 2.2 | 2.4 | 0.76 |
+| other | 0.35 | 0 | 13 | 0.4 | 0.3 | 0.65 |
+| control (write) | 0.75 | 1 | 9 | 1.8 | 0.4 | 0.26 |
+| leave | 0.55 | 0 | 12 | 1.2 | 0.3 | 0.54 |
+
+- **All three pre-set tests hold** (two-sided Mann-Whitney, Holm over three):
+  base vs control p = 0.004, base vs leave p = 0.002, copy vs other p < 0.0001.
+  Permutation tests on the mean difference agree (p ≤ 0.0006).
+- **Pilot 1 replicates.** The 15 new chains alone give the same ordering and nearly the same
+  means as pilot 1's 5, so the earlier contrasts were not a small-sample accident.
+- **"Kept" is bimodal.** In base, 8 chains hold 7-18 observations and 9 hold 0-1: a chain
+  either settles into copying early or rewrites itself to nothing. The mean hides this; the
+  median (2.5) is the fairer summary.
+- **The reader matters more than the rule's other words.** A copy reader keeps 6.4; "someone
+  else" keeps 0.35, below even no reader (2.4). Telling Inkling the text is for another
+  person makes it rewrite (overlap 0.65 vs 0.81), and rewriting loses the life.
+- Overlap comparisons (uncorrected) go the same way: base 0.77 vs control 0.26 (p < 0.0001)
+  and vs leave 0.54 (p = 0.0003); copy 0.81 vs other 0.65 (p = 0.0002).
+- Limits: one model; survival is a word-overlap threshold, not judged meaning; the run was
+  interrupted twice and resumed (unfinished chains dropped and rerun from generation 0).
+  `report.py` now names a cell's first chain rather than chain 0 (pilot 1's report is unchanged).
+
 ## Commons: enacted consequences (feasibility pilot)
 
 Four seeded agents share renewable patches, spend energy on each turn, and can
