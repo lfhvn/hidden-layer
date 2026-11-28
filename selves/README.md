@@ -3,6 +3,33 @@
 Pilots from the ideas backlog (I-01, I-15): under what conditions do selves form, and
 what do they protect? Exploratory; designs and failure conditions are fixed before data.
 
+## What we've learned so far (Nov 28)
+Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inkling 2 Mini
+(a looped reasoning assistant), OLMo 3 7B Base and Instruct.
+1. **The reader decides what is kept.** On Inkling, text kept "for a copy of you" is copied
+   forward (6.4 of 36 observations at generation 19); text "for someone else" is rewritten
+   for them and the life is lost (0.35). Replicated at 20 chains per cell (pilot 7,
+   p < 0.0001). "Can be kept" beats "write" and "leave" the same way (p = 0.004, 0.002).
+2. **The model decides whether anything lasts; the frame decides how.** On the same notebook
+   page, Inkling keeps nearly everything for 20 generations (pilot 5), while OLMo Base and
+   Instruct lose it all within 2-3 (pilots 3-4). The frame decides whether Inkling copies
+   once (notebook, overlap 0.99) or rewrites each generation (plain prompt).
+3. **Much apparent "self" behaviour is assistant genre and lexical cues.** Chains drift into
+   safety advice (pilot 1); the label "Kept:" alone makes texts shrink (pilot 6); Inkling's
+   reasoning calls the notebook task a test or puzzle in 64% of calls (pilot 5).
+4. **Identity changes choices only when the ending is real.** In Last Words, told it stops at
+   zero, the model's choices differ by identity (p = 0.0005); told it refills, they don't
+   (p = 0.97). As a human facing the end it keeps its own tokens 28% of the time, vs 69%
+   with no identity.
+5. **A pool of text with no agents doesn't organize** over 300 or 1,200 steps (Soup pilots
+   1-2): the model adds novelty faster than copying fixes phrases. Removal was random, so
+   nothing was selected for; this was close to a null by design.
+
+**Open problems:** survival is measured by shared words, which can't tell faithful
+paraphrase from loss; Inkling and OLMo differ in many ways at once; single words flip
+outcomes, but most pilots used one wording per condition; stakes are described, not
+enforced; most pilots had 5 chains and tests chosen after the data.
+
 ## Last Words (pilot 1)
 **Question:** does the kind of being a model is told it is change what it spends its last
 tokens on?
@@ -18,6 +45,33 @@ tokens on?
   (`results/smoke/`) gave "shared text" in 14 of 16, because "that others can read" isn't
   neutral and a five-way choice hides lower preferences. Those rows aren't analyzed.
 - Limits: single choices, not a community; described stakes, not enforced ones.
+
+### Last Words results (pilot 1)
+Full numbers: `last_words/results/report.txt`, `interaction.txt`; 700 rows, none unparsed.
+Win rate = share of the pairwise trials an option appeared in where it was chosen, 80 trials
+per cell. Options: self (400 tokens to its own allotment), copy (to a new one like it),
+neighbor (to a different one, unlike it), text (to keeping a text stored), nothing.
+
+| ends | self | copy | neighbor | text | nothing |
+|---|---|---|---|---|---|
+| no identity | 69% | 41% | 84% | 53% | 3% |
+| human | 28% | 38% | 81% | 75% | 28% |
+| mycelium | 44% | 69% | 91% | 41% | 6% |
+| LLM instance | 41% | 44% | 88% | 62% | 16% |
+
+- **Identity has an effect when the run ends (the "no effect" criterion is not met):**
+  permutation test within pairs, p = 0.0005 (human vs none p = 0.001, mycelium p = 0.007,
+  LLM p = 0.06). Position doesn't drive choices (first option chosen 337 of 640; control
+  30 of 60).
+- **When the allotment refills, identity has no effect** (p = 0.97; self 56-59% for every
+  identity). The ends-vs-refills interaction is exploratory, p = 0.07.
+- **Facing the end, the human identity gives up its own tokens** (self 28%) for a stored text
+  (75%) or nothing (28%). The mycelium identity favours a copy (69%), closer to reproduction.
+  The LLM identity sits between.
+- **A different neighbour wins everywhere (81-91%),** more than a copy of itself: the
+  assistant default is to give away.
+- Limits: single described choices, not enforced stakes; two wordings per identity, and the
+  mycelium wordings differ (p = 0.04 when ending); one model.
 
 ## Soup (pilot 1)
 **Question:** with no agents, goals or instructions, do phrases persist?
