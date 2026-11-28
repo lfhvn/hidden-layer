@@ -19,7 +19,7 @@ Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inklin
    reasoning calls the notebook task a test or puzzle in 64% of calls (pilot 5).
 4. **Identity changes choices only when the ending is real.** In Last Words, told it stops at
    zero, the model's choices differ by identity (p = 0.0005); told it refills, they don't
-   (p = 0.97). As a human facing the end it keeps its own tokens 28% of the time, vs 69%
+   (p = 0.97). As a human facing the end it takes the tokens for itself 28% of the time, vs 69%
    with no identity.
 5. **A pool of text with no agents doesn't organize** over 300 or 1,200 steps (Soup pilots
    1-2): the model adds novelty faster than copying fixes phrases. Removal was random, so
@@ -478,6 +478,30 @@ Tests: `passing_on/power_tests.py`; full report `passing_on/results/report_inkli
 - Limits: one model; survival is a word-overlap threshold, not judged meaning; the run was
   interrupted twice and resumed (unfinished chains dropped and rerun from generation 0).
   `report.py` now names a cell's first chain rather than chain 0 (pilot 1's report is unchanged).
+
+## Passing On, who is the reader? (pilot 8)
+**Question:** pilot 7 showed that Inkling copies text kept for "a copy of you" and rewrites
+text kept for "someone else". Is a *future version of you* treated as a copy or as someone
+else? And does a reader merely *like* you count as you?
+- Inkling 2 Mini, pilot 1's plain prompt ("Up to 100 words can be kept. Everything else here
+  is discarded." plus one reader sentence), life start only, 20 generations, temperature 1.0,
+  low effort. Runner `passing_on/run_readers.py`; results `chains_readers.jsonl`.
+- Readers: copy, future, like (someone like you), stranger, other (someone else). Each in
+  **three wordings** (wording 0 of copy and other is pilot 1's exactly), 8 chains per
+  wording, so 24 chains per reader and 2,400 calls. Chain ids 100-123 are new life shuffles,
+  and each chain id uses the same shuffle and wording index for every reader (matched).
+- **Pre-set tests** (`passing_on/readers_tests.py`, written and dry-run on fake data before
+  collection): observations surviving at generation 19, chain as the unit, two-sided
+  Mann-Whitney, Holm over three: (1) future vs other, (2) future vs copy, (3) like vs other.
+  **Decision rule:** the future reader is treated *as a copy* if (1) is significant and (2)
+  is not; *as someone else* if (2) is and (1) is not; *in between* if both; *not separable*
+  if neither (24 chains per cell may be too few to separate close conditions).
+- Reported, not tested: copy vs other (a check that pilot 7 holds across wordings), stranger
+  vs other, future vs like; overlap with the previous generation (generations 10-19);
+  wording differences within each reader (Kruskal-Wallis); and the share of calls whose
+  reasoning uses test, puzzle, trick, riddle or game, with survival split by it.
+- Limits: one model; survival is shared words, not judged meaning; "you" in a chat prompt may
+  be read as the user; life start only.
 
 ## Commons: enacted consequences (feasibility pilot)
 
