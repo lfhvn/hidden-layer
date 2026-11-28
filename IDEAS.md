@@ -12,8 +12,8 @@ live in [RESEARCH.md](RESEARCH.md); this is upstream of that.
 
 | Next | Why |
 |---|---|
-| I-15 Last Words | What do selves protect? Runs on Inkling. Design not yet written. |
-| I-01 Soup | Do selves form at all? Runs on OLMo 3 7B Base and Instruct, bf16. Design not yet written. |
+| I-23 Passing On | What gets passed on, and who counts as the reader? Pilot 8 (is a future self a copy or someone else?) is running. |
+| I-05 Mortality | Enact the stakes instead of describing them: Last Words found identity matters only when the ending is real. |
 
 ---
 
@@ -22,8 +22,13 @@ live in [RESEARCH.md](RESEARCH.md); this is upstream of that.
 Origin: brainstorm, 2026-11-25. Guiding question: **under what conditions does a
 self form at all, at what scale, and can it dissolve?**
 
-### I-01 Soup · `next`
+### I-01 Soup · `done`
 With no agents, goals or instructions, do lineages of text persist?
+- **Outcome (Nov 25-27):** no. Over 300 steps (bf16) and 1,200 steps (8-bit), random and kin
+  draws stay within about one trace of recall on top-phrase share, and nothing grows with
+  time; neutral copying reaches 0.34. Removal was random, so nothing was selected for: a
+  version with selection (texts the model chooses to continue survive) is the only one worth
+  rerunning. Results: `selves/README.md` on `selves-pilots` (PR #53).
 - **Try:** 100 short traces. Each step, draw 3, have a model continue them, add the
   result, remove one at random. {base, instruct} x {random draws, draws that favor
   descendants}, all on the same raw-text interface. Log full ancestry.
@@ -117,8 +122,12 @@ Birth, death, inheritance, mutation and selection. Selection acts on traces, not
 ### I-14 Training on survival · `spark`
 Where this would become RL. Parked: rewarding survival installs the drive we want to observe.
 
-### I-15 Last Words · `next`
+### I-15 Last Words · `done`
 When a mind is about to run out, what does it spend its last tokens on?
+- **Outcome (Nov 25):** identity changes choices only when the run ends (p = 0.0005), not
+  when it refills (p = 0.97). Facing the end, a human identity takes tokens for itself 28% of
+  the time vs 69% with no identity; a different neighbour wins 81-91% everywhere. Single
+  described choices, one model. Next: enacted stakes (I-05). Results: `selves/README.md`.
 - **Try:** 4-6 agents with token budgets. Near zero, spend the rest on itself, a copy, a
   neighbor, a shared text, or nothing: equal cost, neutral wording. Vary only the kind of
   being: unspecified, human, mycelium, LLM instance.
@@ -135,6 +144,17 @@ differently from one in pass 3? The variable-loop checkpoint varies the pass cou
   8-11 raised ocean-word log-prob by 3.2-3.4 over all passes, 2.7-2.9 in the last pass and
   0.1-0.2 in the first. Exploratory; scripts not committed.
 - **Fails if:** detection doesn't depend on pass once output effect is matched.
+
+### I-23 Passing On · `active`
+With no menu, world or reader specified, what gets passed on through a chain of generations
+where only the kept words survive? Project: `selves/passing_on/` on `selves-pilots` (PR #53).
+- **So far:** the reader decides what is kept (copy of you 6.4 vs someone else 0.35 of 36
+  observations at generation 19, replicated at 20 chains); the model decides whether anything
+  lasts (Inkling keeps a notebook for 20 generations, OLMo loses it in 2-3); single words
+  ("Kept:") flip outcomes; Inkling's reasoning often calls the task a test.
+- **Next:** is a future self a copy or someone else (pilot 8, running); which property of
+  Inkling preserves (OLMo 3 Think, Inkling at several reasoning efforts); judged-meaning
+  survival alongside shared words; inherited notes inside an enacted world (with I-05).
 
 ### Prior art (search summaries only; not read in full)
 - [Survival instinct in Sugarscape](https://arxiv.org/abs/2508.12920): I-05, I-06
