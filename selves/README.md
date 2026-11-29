@@ -536,6 +536,28 @@ Full numbers: `passing_on/results/report_readers.txt` (`python passing_on/reader
   but is not an effect of the reader as such. The reader effects that survive rewording are
   smaller and different: stranger lowest, future self highest.
 
+## Passing On, confirming the reader effects (pilot 9)
+**Question:** pilot 8 found, after the fact, two reader effects that held in all three
+wordings: a stranger as reader keeps least, a future self most. Are they real?
+- Inkling 2 Mini, life start, 20 generations, as in pilot 8. Runner `passing_on/run_confirm.py`;
+  results `chains_confirm.jsonl`. Conditions: **plain** (rule only, no reader named),
+  **future**, **stranger**. **Five wordings,** each pairing a rule sentence ("Up to 100 words
+  can be kept...", "You can keep up to 100 words...", etc.; all say *kept*) with a reader
+  sentence; plain uses the rule sentence alone. 8 chains per wording, 40 per condition,
+  2,400 calls. Chain ids 200-239 are new life shuffles; a chain id fixes the shuffle and the
+  wording for all three conditions, so chains are matched.
+- **Pre-set tests** (`passing_on/confirm_tests.py`, dry-run on fake data before collection):
+  observations surviving at generation 19; future minus plain and stranger minus plain, paired
+  by chain id, two-sided sign-flip permutation test on the mean difference; Holm over two.
+  **Confirmed only if** Holm p < 0.05 **and** the difference goes the predicted way
+  (future > plain, stranger < plain) in at least 4 of the 5 wordings.
+- If neither is confirmed, the conclusion is that this setup measures sensitivity to wording,
+  not the reader, and Passing On moves into an enacted world (commons) instead.
+- Exploratory: survival split by whether a chain's reasoning uses test words in at least half
+  its calls (pilot 8: 7.4 vs 3.7).
+- Limits: one model; shared-word survival; pilot 8's future and stranger sentences reappear as
+  wordings 0-2, but paired with new rule sentences for wordings 1-2, and all shuffles are new.
+
 ## Commons: enacted consequences (feasibility pilot)
 
 Four seeded agents share renewable patches, spend energy on each turn, and can
