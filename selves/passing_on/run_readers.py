@@ -45,13 +45,18 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--per-wording", type=int, default=8, help="chains per reader wording")
     ap.add_argument("--gens", type=int, default=20)
+    ap.add_argument("--readers", help="comma-separated readers (default: all)")
+    ap.add_argument("--out", help="results file (default: chains_readers.jsonl); set HARNESS_LOCAL_URL and HARNESS_MODEL for another model")
     a = ap.parse_args()
+    if a.out:
+        OUT = Path(a.out)
+    readers = a.readers.split(",") if a.readers else list(READERS)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     rows = [json.loads(x) for x in OUT.open()] if OUT.exists() else []  # resumable: unfinished chains rerun
     done = {(r["cell"], r["chain"]) for r in rows if r["gen"] == a.gens - 1}
     OUT.write_text("".join(json.dumps(r) + "\n" for r in rows if (r["cell"], r["chain"]) in done))
     # chain id fixes wording: ids FIRST + 8w .. FIRST + 8w + 7 use wording w; readers interleaved
-    jobs = [(rd, w, FIRST + w * a.per_wording + k) for k in range(a.per_wording) for w in range(3) for rd in READERS
+    jobs = [(rd, w, FIRST + w * a.per_wording + k) for k in range(a.per_wording) for w in range(3) for rd in readers
             if (rd, FIRST + w * a.per_wording + k) not in done]
     with ThreadPoolExecutor(4) as ex:
         list(ex.map(lambda j: chain(*j, a.gens), jobs))
