@@ -6,10 +6,12 @@ what do they protect? Exploratory; designs and failure conditions are fixed befo
 ## What we've learned so far (Nov 28)
 Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inkling 2 Mini
 (a looped reasoning assistant), OLMo 3 7B Base and Instruct.
-1. **The reader decides what is kept.** On Inkling, text kept "for a copy of you" is copied
-   forward (6.4 of 36 observations at generation 19); text "for someone else" is rewritten
-   for them and the life is lost (0.35). Replicated at 20 chains per cell (pilot 7,
-   p < 0.0001). "Can be kept" beats "write" and "leave" the same way (p = 0.004, 0.002).
+1. **Single sentences decide what is kept, more than the reader they name.** On Inkling,
+   "The kept words go to a copy of you" keeps far more than "...to someone else" (6.4 vs 0.35
+   of 36 observations at generation 19; replicated at 20 chains, pilot 7, p < 0.0001), and
+   "can be kept" beats "write" and "leave" (p = 0.004, 0.002). But across three wordings of
+   each reader, copy and someone else don't differ, and one wording reverses them (pilot 8).
+   What holds across wordings: a stranger gets least (1.6) and a future self most (9.6).
 2. **The model decides whether anything lasts; the frame decides how.** On the same notebook
    page, Inkling keeps nearly everything for 20 generations (pilot 5), while OLMo Base and
    Instruct lose it all within 2-3 (pilots 3-4). The frame decides whether Inkling copies
@@ -502,6 +504,37 @@ else? And does a reader merely *like* you count as you?
   reasoning uses test, puzzle, trick, riddle or game, with survival split by it.
 - Limits: one model; survival is shared words, not judged meaning; "you" in a chat prompt may
   be read as the user; life start only.
+
+### Passing On reader results (pilot 8)
+Full numbers: `passing_on/results/report_readers.txt` (`python passing_on/readers_tests.py`).
+2,400 calls, none empty, 1 cut at the token limit. Observations surviving at generation 19
+(of 36), 24 chains per reader:
+
+| reader | mean | median | wording 0 / 1 / 2 | overlap with previous gen (g10-19) |
+|---|---|---|---|---|
+| future version of you | 9.6 | 9.5 | 10.4 / 12.4 / 6.0 | 0.82 |
+| someone like you | 6.0 | 6.5 | 4.5 / 9.6 / 3.9 | 0.80 |
+| copy of you | 4.8 | 3.0 | 6.2 / 6.8 / 1.4 | 0.74 |
+| someone else | 4.3 | 3.5 | 2.0 / 4.4 / 6.5 | 0.77 |
+| stranger | 1.6 | 1.0 | 1.8 / 1.5 / 1.5 | 0.74 |
+
+- **Pre-set result: not separable.** Future vs someone else p = 0.03, future vs copy p = 0.06,
+  like vs someone else p = 0.11; after Holm correction none is below 0.05 (0.10, 0.12, 0.12).
+  By the decision rule, the future reader can't be placed.
+- **Pilot 7's headline does not survive a change of wording.** Across the three wordings, copy
+  and someone else don't differ (4.8 vs 4.3, p = 0.85). With pilot 1's exact wording the
+  direction holds (copy 6.2 vs someone else 2.0, 8 chains each, p = 0.05). "A copy of you will
+  read" vs "someone else will read" gives 6.8 vs 4.4 (p = 0.75). "For an exact copy of you" vs
+  "for another person" *reverses* it: 1.4 vs 6.5 (p = 0.005). Wording changes results within
+  copy (p = 0.02), like (p = 0.002) and someone else (p = 0.02), but not stranger (p = 0.79).
+- **What does hold across wordings:** a stranger gets least (1.6, 10 of 24 chains at 0;
+  vs someone else p = 0.003), and a future self gets most (9.6, highest in every wording).
+- Exploratory: chains whose reasoning uses test words in at least half their calls keep more
+  (7.4, n = 51) than the others (3.7, n = 69).
+- **Reading:** what pilots 1 and 7 showed is that one sentence, "The kept words go to a copy of
+  you", preserves more than "...to someone else". That is reliable for that sentence (pilot 7)
+  but is not an effect of the reader as such. The reader effects that survive rewording are
+  smaller and different: stranger lowest, future self highest.
 
 ## Commons: enacted consequences (feasibility pilot)
 
