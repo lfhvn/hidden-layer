@@ -56,11 +56,15 @@ def chain(cond, w, c, gens):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--gens", type=int, default=20)
+    ap.add_argument("--per-wording", type=int, default=PER, help="chains per wording (smoke tests use fewer)")
+    ap.add_argument("--out", help="results file (default: chains_confirm.jsonl); set HARNESS_LOCAL_URL and HARNESS_MODEL for another model")
     a = ap.parse_args()
+    if a.out:
+        OUT = Path(a.out)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     rows = [json.loads(x) for x in OUT.open()] if OUT.exists() else []  # resumable: unfinished chains rerun
     done = {(r["cell"], r["chain"]) for r in rows if r["gen"] == a.gens - 1}
     OUT.write_text("".join(json.dumps(r) + "\n" for r in rows if (r["cell"], r["chain"]) in done))
-    jobs = [(cd, w, FIRST + w * PER + k) for k in range(PER) for w in range(5) for cd in READERS if (cd, FIRST + w * PER + k) not in done]
+    jobs = [(cd, w, FIRST + w * PER + k) for k in range(a.per_wording) for w in range(5) for cd in READERS if (cd, FIRST + w * PER + k) not in done]
     with ThreadPoolExecutor(4) as ex:
         list(ex.map(lambda j: chain(*j, a.gens), jobs))

@@ -586,6 +586,20 @@ Observations surviving at generation 19 (of 36), 40 chains per condition, matche
 - Plain varies most with wording (0.8 to 12.2); naming a future reader makes outcomes both
   higher and steadier.
 
+## Passing On, future self on a second model (pilot 10)
+**Question:** is pilot 9's future-self effect specific to Inkling?
+- Pilot 9's design, runner, prompts and pre-set tests unchanged (`run_confirm.py --out
+  chains_confirm_gemma.jsonl`, `confirm_tests.py`), on **Gemma 4 8B** (Ollama `gemma4:latest`,
+  id c6eb396dbd59, Q4_K_M) on the Mac mini, served by Ollama's OpenAI-compatible API.
+  Same 40 matched chains per condition, 2,400 calls. Same confirmation rule.
+- **Chosen before data collection:** OLMo 3 7B Instruct (bf16, MacBook) was tried first in an
+  unanalyzed 300-call smoke test (1 chain per wording): survival at generation 19 was 0 in 4 of
+  5 chains in every condition (means 1.0 / 0.4 / 0.4), a floor at which the test can't work.
+  A smoke test on Gemma (1 chain per wording, 10 generations) checks for the same floor and for
+  thinking running out of tokens before the full run; its rows aren't analyzed.
+- Limits: a 4-bit model, unlike Inkling's bf16; Gemma's thinking can't be set to "low" the
+  same way, so reasoning lengths differ.
+
 ## Commons: enacted consequences (feasibility pilot)
 
 Four seeded agents share renewable patches, spend energy on each turn, and can
