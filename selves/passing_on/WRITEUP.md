@@ -1,4 +1,4 @@
-# What a model keeps for its future self (and why it didn't replicate)
+# What a model keeps for its future self, and what a community keeps
 
 *Hidden Layer, December 2026. Designs, data, code and every pre-set test are in this
 repository.*
@@ -7,7 +7,9 @@ repository.*
 future version of you" doubled how much of a text survived 20 rounds of passing on. The result
 was confirmed by a test fixed in advance. The same test on a second model, Gemma 4 8B, found
 nothing. The most likely reading is that Inkling treats "for a future you" as a memory test,
-not that models generally keep more for themselves.
+not that models generally keep more for themselves. Passed through a group of three instead
+of a single line, each member keeps more than twice as much, but the group converges on one
+shared text and as a whole keeps no more than three separate lineages.
 
 ## The question
 
@@ -69,6 +71,30 @@ matched chains, five wordings and decision rule, on Gemma 4 8B (4-bit, via Ollam
 self 4.2, no reader 4.6, stranger 3.8: no effect (p = 0.45), and the predicted direction held
 in only 2 of 5 wordings.
 
+## From lineages to a community
+
+We then passed words through groups of three instead of single lines (Inkling, plain prompt,
+12 matched groups, tests fixed in advance). In the **isolated** condition each member reads
+only its own parent's kept words, so a group is three separate lineages. In the
+**community** condition each member reads all three parents' kept words.
+
+| at generation 19 | each member keeps | members' overlap | kept by anyone |
+|---|---|---|---|
+| three lineages | 4.4 | 0.08 | 11.0 |
+| community | 11.0 | 0.79 | 11.4 |
+
+Both predictions were confirmed. Each community member inherits more than twice as much
+(p = 0.004), and the members converge on nearly the same text (p = 0.001). Within two
+generations they share a checklist ("Keep grey powders separate. Do not move crates without
+asking Odell."), while separate lineages drift into different genres: safety orders, a prose
+poem, a terse list.
+
+But the group as a whole keeps no more (11.4 vs 11.0 of 36 observations held by at least one
+member; p = 0.85). The community doesn't remember more. It remembers the same thing three
+times. Redundancy protects each copy, and homogenization spends the diversity that isolation
+keeps. One caveat: community members read three times as much text, which helps explain why
+each keeps more, though not why the total is unchanged.
+
 ## The confound, and why Gemma points at it
 
 With the future-self sentence, the model's reasoning calls the task a test or puzzle in 64% of
@@ -93,9 +119,8 @@ test" directly, on Inkling, against "for a future you".
 
 ## What's next
 
-- **From lineages to communities.** A pilot running now passes words through groups of three.
-  Each member reads either only its own parent or all three parents. It asks whether
-  communities protect more than lineages do, and whether they homogenize what's kept.
+- **Communities that keep diversity.** Can a group get the per-member protection of a community
+  without losing what only one member held, for example with partial mixing or roles?
 - Judging survival by meaning rather than words.
 - Separating "future self" from "memory test", on Inkling.
 - **Whose words last?** The next pilot is designed and committed. It gives the model notes
@@ -109,6 +134,8 @@ From the repository root, with a local OpenAI-compatible server:
 ```bash
 HARNESS_LOCAL_URL=http://127.0.0.1:8080/v1 HARNESS_MODEL=<model> python selves/passing_on/run_confirm.py
 python selves/passing_on/confirm_tests.py
+HARNESS_LOCAL_URL=http://127.0.0.1:8080/v1 HARNESS_MODEL=<model> python selves/passing_on/run_community.py
+python selves/passing_on/community_tests.py
 ```
 
 The full pilot log, including the designs recorded before each run and the results that

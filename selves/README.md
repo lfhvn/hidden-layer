@@ -28,7 +28,12 @@ Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inklin
    zero, the model's choices differ by identity (p = 0.0005); told it refills, they don't
    (p = 0.97). As a human facing the end it takes the tokens for itself 28% of the time, vs 69%
    with no identity.
-5. **A pool of text with no agents doesn't organize** over 300 or 1,200 steps (Soup pilots
+5. **A community makes each member remember more, but not the group.** Passed through groups
+   of three where everyone reads everyone (pilot 11, pre-set tests), each member keeps 11.0
+   observations vs 4.4 in separate lineages (p = 0.004), and members converge on one shared
+   text (overlap 0.79 vs 0.08, p = 0.001). But the group's union is unchanged (11.4 vs 11.0):
+   redundancy protects each copy, homogenization spends the diversity isolation keeps.
+6. **A pool of text with no agents doesn't organize** over 300 or 1,200 steps (Soup pilots
    1-2): the model adds novelty faster than copying fixes phrases. Removal was random, so
    nothing was selected for; this was close to a null by design.
 
@@ -666,6 +671,37 @@ content but mixing to homogenize it.
   about 2 minutes per call with 2 threads, so the full run takes roughly 12-14 hours.
 - Limits: one wording; the community's input is up to three times longer; 12 groups.
 
+### Passing On many hands results (pilot 11)
+1,440 calls; 1,437 finished normally, 3 hit the length limit; 3 empty kept texts. Median
+input 285 words in the community, 90 isolated. `results/report_community.txt`.
+
+| at generation 19 | member survival | pairwise overlap | union survival |
+|---|---|---|---|
+| isolated (3 lineages) | 4.42 | 0.083 | 11.00 |
+| community | 10.97 | 0.787 | 11.42 |
+
+- **T1 member survival: CONFIRMED.** Each community member holds +6.6 more observations
+  (10 of 12 groups positive, p = 0.004, Holm 0.004).
+- **T2 convergence: CONFIRMED.** Members' kept words overlap far more (+0.70, 12 of 12 groups,
+  p = 0.0007, Holm 0.001). By generation 2 the community's members already overlap at 0.76;
+  isolated lineages drift apart (0.37 at generation 0, 0.08 at 19).
+- **Secondary: the community as a whole keeps no more.** Union survival is 11.4 vs 11.0
+  (p = 0.85). Read together: the community doesn't remember more, it remembers the same
+  thing three times. Three separate lineages each hold a small, different fragment; together
+  they cover as much as the community's one shared text.
+- **Exploratory (after the data):** over generations, the community's union falls faster at
+  first (21.3 vs 24.8 at generation 2: mixing discards what only one member kept) and then
+  holds, while isolated lineages keep losing until the two meet (both near 11 at 19). The
+  shared texts are near-identical checklists, e.g. "Not complete. Retain only: on-site recheck
+  first due to flood risk... Keep grey powders separate. Do not move crates without asking
+  Odell." Isolated lineages diverge in genre: one became safety orders, one a prose poem, one
+  a terse list.
+- **Interpretation:** for a single member, belonging to a community roughly doubles what it
+  inherits; for the group's total memory, community and isolation are a wash. Redundancy
+  protects each copy, and homogenization costs exactly the diversity that isolation keeps.
+  The longer input in the community is a confound for T1 (more text in, more to keep); it
+  doesn't explain the unchanged union.
+
 ## Passing On, whose words last? (pilot 12)
 **Question:** when a model merges contributions from a person, another AI model and another
 copy of itself into what is kept, whose content does it keep? A first probe of human-AI
@@ -683,8 +719,8 @@ self-preference.
   share for each label. **Person − AI** and **self − AI**, two-sided paired sign-flip permutation
   (100,000 resamples, seed 0), Holm over two; an effect counts if Holm p < 0.05. Direction is
   not predicted. Reported only: share by slot in neutral calls; total kept, labelled vs neutral.
-- Runs after pilot 11, so the two don't share the server; a smoke test (1 trial, 7 calls)
-  first, its rows not analyzed.
+- Runs after pilot 11, so the two don't share the server; a smoke test (1 trial with all 3
+  rotations, 21 calls, `--shuffles 1` to a scratch file) first, its rows not analyzed.
 - Limits: labels are asserted, not real provenance; one wording per label; a single merge
   step, not a chain.
 
