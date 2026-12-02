@@ -721,6 +721,9 @@ self-preference.
   not predicted. Reported only: share by slot in neutral calls; total kept, labelled vs neutral.
 - Runs after pilot 11, so the two don't share the server; a smoke test (1 trial with all 3
   rotations, 21 calls, `--shuffles 1` to a scratch file) first, its rows not analyzed.
+  Smoke result: all 21 finished normally, none empty, median 94 kept words and 1,405 output
+  tokens; about 22 s per call with 4 threads, so the full run takes about an hour. The test
+  script runs on the smoke file (3 complete units).
 - Limits: labels are asserted, not real provenance; one wording per label; a single merge
   step, not a chain.
 
