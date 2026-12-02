@@ -11,7 +11,9 @@ Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inklin
    of 36 observations at generation 19; replicated at 20 chains, pilot 7, p < 0.0001), and
    "can be kept" beats "write" and "leave" (p = 0.004, 0.002). But across three wordings of
    each reader, copy and someone else don't differ, and one wording reverses them (pilot 8).
-   What holds across wordings: a stranger gets least (1.6) and a future self most (9.6).
+   Tested in advance against no reader at all (pilot 9, five wordings, 40 chains): a future
+   self keeps about twice as much (12.5 vs 6.3, p = 0.0003, 4 of 5 wordings); a stranger doesn't
+   differ (5.5). Future-self prompts are also read as a test far more often, a confound.
 2. **The model decides whether anything lasts; the frame decides how.** On the same notebook
    page, Inkling keeps nearly everything for 20 generations (pilot 5), while OLMo Base and
    Instruct lose it all within 2-3 (pilots 3-4). The frame decides whether Inkling copies
@@ -557,6 +559,29 @@ wordings: a stranger as reader keeps least, a future self most. Are they real?
   its calls (pilot 8: 7.4 vs 3.7).
 - Limits: one model; shared-word survival; pilot 8's future and stranger sentences reappear as
   wordings 0-2, but paired with new rule sentences for wordings 1-2, and all shuffles are new.
+
+### Passing On confirmation results (pilot 9)
+Full numbers: `passing_on/results/report_confirm.txt` (`python passing_on/confirm_tests.py`).
+Observations surviving at generation 19 (of 36), 40 chains per condition, matched by chain:
+
+| condition | mean | median | chains at 0 | wording 0 / 1 / 2 / 3 / 4 | reasoning uses test words |
+|---|---|---|---|---|---|
+| future version of you | 12.5 | 12.0 | 1 | 10.4 / 13.5 / 9.2 / 17.0 / 12.1 | 64% of calls |
+| plain (no reader) | 6.3 | 2.5 | 11 | 3.5 / 7.5 / 12.2 / 0.8 / 7.6 | 38% |
+| stranger | 5.5 | 3.0 | 7 | 1.2 / 7.6 / 4.1 / 3.6 / 10.9 | 52% |
+
+- **Future self: confirmed.** Future minus plain +6.1 observations (p = 0.0002, Holm 0.0003),
+  higher in 4 of 5 wordings. The exception is wording 2 ("At most 100 words of this can be kept;
+  everything else is thrown away."), where plain itself was high (12.2).
+- **Stranger: not confirmed.** Stranger minus plain -0.8 (p = 0.48), lower in only 2 of 5
+  wordings. Pilot 8's "stranger lowest" was a comparison with other readers, not with no
+  reader, and doesn't hold against plain.
+- **A confound to resolve.** Future-self prompts make the reasoning call the task a test far
+  more often (64% of calls vs 38% plain), and across all chains those that do keep about twice
+  as much (10.7 vs 5.2; also seen in pilot 8). So "a future you will read this" may preserve
+  more because Inkling treats it as a memory test, not because it treats the reader as itself.
+- Plain varies most with wording (0.8 to 12.2); naming a future reader makes outcomes both
+  higher and steadier.
 
 ## Commons: enacted consequences (feasibility pilot)
 
