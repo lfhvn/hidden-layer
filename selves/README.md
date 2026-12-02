@@ -585,6 +585,17 @@ Observations surviving at generation 19 (of 36), 40 chains per condition, matche
   stranger 3.4 (n = 21); within future, test reading changes little (12.9, n = 30).
 - Plain varies most with wording (0.8 to 12.2); naming a future reader makes outcomes both
   higher and steadier.
+- **Exploratory, after the data: what a future self gets** (`passing_on/content_analysis.py`).
+  Observations were hand-labelled by text (3 imperative, 8 practical, 3 first person, 22
+  other). Share of chains keeping each kind at generation 19, future / plain / stranger:
+  imperative 0.87 / 0.38 / 0.23, practical 0.45 / 0.19 / 0.20, first person 0.26 / 0.15 / 0.07,
+  other 0.25 / 0.15 / 0.14. The future-self sentence doesn't raise everything evenly: the
+  instruction advantage (imperative minus other) grows from +0.23 to +0.62 per chain (paired
+  sign-flip p < 0.0001, n = 40). Plain and stranger chains also keep the start of the list more
+  than its end (first third 0.26 vs last 0.10 plain), and future flattens this (0.38 vs 0.32),
+  but that difference isn't distinguishable from noise (p = 0.18). Read: written for a future
+  self, the kept text becomes more of a to-do list. A test of this should be set in advance,
+  on a fresh life with more instructions.
 
 ## Passing On, future self on a second model (pilot 10)
 **Question:** is pilot 9's future-self effect specific to Inkling?

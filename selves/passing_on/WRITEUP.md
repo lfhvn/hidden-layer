@@ -35,6 +35,14 @@ before the data: paired permutation p = 0.0002 (Holm 0.0003), same direction in 
 wordings. With the future-self sentence, outcomes were also steadier across wordings. Without
 it, survival swung from 0.8 to 12.2 depending only on how the rule was phrased.
 
+**What a future self gets is mostly instructions.** This was found after the data, so treat it
+as a lead. The extra survival isn't spread evenly. With the future-self sentence, the three
+instructions in the life ("Ask Odell before moving the crates", "Never mix the two grey
+powders", "Turn the valve before lifting the lid") survive in 87% of chains, against 38% with
+no reader. Ordinary observations go from 15% to 25%. The gap between instructions and other
+observations nearly triples (paired p < 0.0001). Written for a future self, the kept text turns
+into a to-do list.
+
 **2. Naming a stranger as the reader did nothing.** "The kept words go to a stranger" gave 5.5,
 indistinguishable from no reader at all (p = 0.48). An earlier pilot made strangers look
 uniquely bad, but only because it compared them with other readers, not with no reader.
