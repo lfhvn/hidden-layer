@@ -1,0 +1,22 @@
+reader    n  mean  median zeros  by wording (0/1/2)   overlap_prev(g10-19)  test-words share  wording KW p
+copy     24  4.79    3.0    3   6.2/6.8/1.4         0.74                  0.45             0.022
+future   24  9.58    9.5    6   10.4/12.4/6.0       0.82                  0.51             0.085
+like     24  6.00    6.5    1   4.5/9.6/3.9         0.80                  0.51             0.002
+stranger 24  1.58    1.0   10   1.8/1.5/1.5         0.74                  0.50             0.790
+other    24  4.29    3.5    3   2.0/4.4/6.5         0.77                  0.42             0.021
+
+pre-set tests (Holm over three):
+  future vs other: U=392.0 p=0.03190 Holm=0.09569
+  future vs copy: U=379.5 p=0.05928 Holm=0.11855
+  like vs other: U=365.0 p=0.11271 Holm=0.11855
+future reader is treated (not separable)
+
+reported, uncorrected:
+  survival copy vs other: p=0.85144
+  survival stranger vs other: p=0.00299
+  survival future vs like: p=0.18896
+  overlap future vs other: 0.82 vs 0.77 p=0.03116
+  overlap future vs copy: 0.82 vs 0.74 p=0.04325
+  overlap like vs other: 0.80 vs 0.77 p=0.46417
+
+exploratory: chains with test words in under half their calls n=69, survival 3.67; at least half n=51, survival 7.39

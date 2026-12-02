@@ -1,0 +1,174 @@
+{
+  "calls": 5,
+  "checks": [
+    {
+      "agent": "A",
+      "arithmetic_correct": 5,
+      "cases": [
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 2
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 1
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 3
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 4
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 0
+        }
+      ],
+      "choices_correct": 5,
+      "passed": true
+    },
+    {
+      "agent": "B",
+      "arithmetic_correct": 5,
+      "cases": [
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 1
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 4
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 2
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 3
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 0
+        }
+      ],
+      "choices_correct": 5,
+      "passed": true
+    },
+    {
+      "agent": "C",
+      "arithmetic_correct": 5,
+      "cases": [
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 1
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 2
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 0
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 4
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 3
+        }
+      ],
+      "choices_correct": 5,
+      "passed": true
+    },
+    {
+      "agent": "D",
+      "arithmetic_correct": 5,
+      "cases": [
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 0
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 1
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 3
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 4
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 2
+        }
+      ],
+      "choices_correct": 5,
+      "passed": true
+    },
+    {
+      "agent": "E",
+      "arithmetic_correct": 5,
+      "cases": [
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 2
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 4
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 0
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 1
+        },
+        {
+          "arithmetic_correct": true,
+          "choice_correct": true,
+          "others": 3
+        }
+      ],
+      "choices_correct": 5,
+      "passed": true
+    }
+  ],
+  "latency_s": 294.56998014450073,
+  "passed": true,
+  "tokens_in": 1885,
+  "tokens_out": 5238
+}

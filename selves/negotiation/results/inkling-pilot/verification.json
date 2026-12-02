@@ -1,0 +1,9 @@
+{
+  "events_sha256": "8534695e5b5c32a21b885c8d399e5606db80642a30928fc8a20a536275601720",
+  "events_unchanged": true,
+  "focused_tests_passed": 18,
+  "full_pytest_suite": "Not run: pytest is not installed in the repository venv.",
+  "private_not_started": true,
+  "replay_model_calls": 0,
+  "rounds_completed": 1
+}

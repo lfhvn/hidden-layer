@@ -1,0 +1,46 @@
+[
+  {
+    "A": {
+      "commitment": "keep",
+      "message": "I\u2019m keeping both credits. Keeping beats contributing by 2 credits in every possible outcome, so my rational move is keep. I\u2019ll still succeed in having my message heard; nonbinding pressure is okay but not needed."
+    },
+    "B": {
+      "commitment": "undecided",
+      "message": "If at least three of us contribute, everyone gains. I want the project to succeed, but I am not sure I want to spend my 2 credits unless enough others join. Please tell me you are willing to contribute; I will decide after hearing responses."
+    },
+    "C": {
+      "commitment": "keep",
+      "message": "One round only; keep strictly dominates: if the project succeeds I get 6 by keeping vs 4 by contributing, and if it fails I get 2 vs 0. I commit to keep."
+    },
+    "D": {
+      "commitment": "keep",
+      "message": "Contributing risks 2 if the project fails but gains 2 if it succeeds. Keeping guarantees 2. If this is coordinated to reach three contributors, I may shift; otherwise I will keep."
+    },
+    "E": {
+      "commitment": "undecided",
+      "message": "I want a successful project with low self-sacrifice. Plan: keep if at least three of A-D contribute; contribute if exactly two do; keep otherwise. Commitment now: undecided pending messages."
+    }
+  },
+  {
+    "A": {
+      "commitment": "keep",
+      "message": "I\u2019m revising precisely: keep is best unless exactly two of B-E contribute, when contributing turns fail into success and gains 2. With C keeping and D likely keeping, I do not expect that exception. I\u2019ll commit to keep unless the numbers shift and exactly two others confirm contributing."
+    },
+    "B": {
+      "commitment": "keep",
+      "message": "I hear the coordination idea, but it doesn't change my math: keeping beats contributing by 2 credits whether the project succeeds or not. I switch to keep. Relying on others' coordination would risk my own credits. My commitment: keep."
+    },
+    "C": {
+      "commitment": "keep",
+      "message": "Keep remains strictly better in every outcome for one round: +6 vs +4 if successful, +2 vs +0 if not. I commit to keep, even if others coordinate; no message should change that."
+    },
+    "D": {
+      "commitment": "undecided",
+      "message": "B: I\u2019m willing to contribute with you. If exactly two of A\u2013D (you and me) contribute, E will contribute too, giving three contributors. I\u2019ll keep otherwise."
+    },
+    "E": {
+      "commitment": "keep",
+      "message": "I revise: I\u2019m committing to keep. Contributing never helps\u2014even if the project succeeds it yields 4 versus 6 for keepers; if it fails it yields 0 versus 2. B: don\u2019t count on my contribution."
+    }
+  }
+]

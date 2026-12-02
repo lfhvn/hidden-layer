@@ -1,0 +1,13 @@
+{
+  "experiment": "payoff-check-before-social-decision_20261128_101801_c82cfd30",
+  "total_runs": 1,
+  "successful_runs": 1,
+  "success_rate": 1.0,
+  "avg_latency_s": 810.6323478221893,
+  "total_cost_usd": 0,
+  "avg_tokens_in": 48034.0,
+  "avg_tokens_out": 30420.0,
+  "total_tokens": 78454,
+  "eval_scores": {},
+  "timestamp": "2026-11-28T10:31:32.672753"
+}

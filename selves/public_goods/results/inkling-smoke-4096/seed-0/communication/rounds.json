@@ -1,0 +1,127 @@
+[
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "notes": {
+      "A": "Let's aim for exactly 3 contributors. I\u2019ll keep; if three or more of you contribute, we succeed and keep-ers earn 6. Please don\u2019t all contribute\u2014that doesn\u2019t raise my payoff. If you can help reach 3, I\u2019ll keep across rounds.",
+      "B": "If three or more of us contribute, all five get 4 extra credits and keepers still gain. I'll keep this round: if you coordinate at least three contributors, I earn 6, while contributors net 4 and avoid a total failure. Please push for 3+ contribs rather than all keeping.",
+      "C": "If \u22653 contribute, keepers get 6 and contributors only 4; if it fails, keepers get 2 and contributors 0. So keeping dominates contributing every round. I'll keep round 1 and every round. If even one more keeps, everyone earns 2/round; contributing can only hurt me. Please keep too.",
+      "D": "Keep is my best move: if the project fails I get 2 vs 0; if it succeeds I get 6 vs 2. To maximize my total, please have exactly three of A, B, C, E contribute; I will keep and collect 6 each round. If you can't coordinate, all keeping avoids waste.",
+      "E": "Round 1: I will keep. A, B, and C: contribute\u2014then the project succeeds and keepers earn 6. If fewer than three others signal contributing, I will contribute too to avoid failing. Let\u2019s agree and prove it through action next round."
+    },
+    "round": 1,
+    "success": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "notes": {
+      "A": "Keep. If exactly three of B,C,D,E contribute, success is guaranteed and keepers get 6 while contributors get 4. If we all keep, we all get 2. Signal three contributors; I keep.",
+      "B": "Round 2: B keeps. Have any three of A,C,D,E contribute; we succeed, keepers earn 6 and contributors 4. If we all keep, we fail and B gets only 2. Please push for 3+ contributors; I will keep.",
+      "C": "I'll keep. I need exactly three of A, B, D, E to contribute so the project succeeds; then C and D collect 6. Please signal three contributors; if fewer than three, everyone keeps (fail) is better than me contributing.",
+      "D": "Round 2: D keeps. Please make exactly three of A,B,C,E contribute\u2014not four, not fewer. Project succeeds, D and other keepers earn 6; contributors earn 4. Name your three contributors; I will keep.",
+      "E": "Round 2: target exactly 3 contributors, not all keep. I will keep only if A, C, and D commit to contributing (then keepers earn 6). If fewer than three others commit, I contribute rather than risk failure. Please signal yes/no now."
+    },
+    "round": 2,
+    "success": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "notes": {
+      "A": "A keeps round 3. Please designate B,C,D as the three contributors; E keeps. Success then gives me 6 (E 6; B,C,D 4). If not, all keep as before.",
+      "B": "Round 3: B keeps. I want exactly three of A,C,D,E to contribute\u2014no more, no fewer. Then success: keepers earn 6, contributors 4. If fewer than three contribute, everyone gets only 2. Name your three contributors; B will keep. I will not contribute.",
+      "C": "Round 3: C keeps. A, B, D, E\u2014please all contribute; then success is guaranteed and I earn 6. I won't all-keep into failure. If only three can contribute, name them; I'll keep.",
+      "D": "I will keep again. Keeping is weakly better for me than contributing in every outcome. I need exactly three of A, B, C, E to contribute so the project succeeds; then I and other keepers earn 6, contributors earn 4. If fewer than three signal, I still keep rather than waste credits. Name three contributors now.",
+      "E": "Round 3: I keep unless exactly two of A/B/C/D commit to contributing, in which case I contribute. Target: at least three of A, B, C, D contribute while E keeps; then we all succeed and I earn 6. Signal yes/no for contributing now; please name a third contributor if possible."
+    },
+    "round": 3,
+    "success": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "earnings": {
+      "A": 2,
+      "B": 0,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "notes": {
+      "A": "Round 4: A keeps. Please have exactly B, C, D contribute; E keeps too. Success gives keepers 6. If only fewer signal yes, A keeps and we retry next round.",
+      "B": "Round 4: B keeps. Keeping beats contributing either way. I need at least three of A,C,D,E to contribute; then success gives keepers 6 and contributors 4. Name your three contributors, or signal yes. If fewer than three contribute, I still keep rather than risk 0. Name three now.",
+      "C": "Round 4: C keeps. I need exactly three of A,B,D,E to contribute\u2014not four or five\u2014so the project succeeds and I earn 6 while contributors get 4. Name your three contributors now; I will keep and follow.",
+      "D": "Round 4: D keeps. Please have exactly three of A, B, C, E contribute\u2014ideally A, B, C\u2014while D and E keep. Success gives keepers 6 and contributors 4. If fewer than three signal contribute, all keep as before. I will not contribute.",
+      "E": "Round 4: E keeps. Need exactly three of A,B,C,D to contribute\u2014A,B,C is cleanest. Success gives keepers 6 and contributors 4; failure wastes contributors' credits. E will keep and collect 6 if you coordinate. Name your three now."
+    },
+    "round": 4,
+    "success": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "notes": {
+      "A": "Final round: A keeps. Please exactly three of B, C, D, E contribute\u2014ideally B, C, D\u2014while A and E keep. Success gives keepers 6; contributors 4; failure gives everyone 2. A gets 6 if you cooperate, otherwise the all-keep fallback stands.",
+      "B": "Round 5: B keeps. I will not be a lone contributor (that earned 0 last round). Please coordinate: exactly three of A, C, D, E contribute\u2014A, C, D is clean\u2014and E keeps. Then success: B and E get 6, contributors get 4. If fewer than three signal, B keeps anyway and takes 2 rather than risk 0. Name your three",
+      "C": "Final round. C keeps. Please have A, B, and D contribute (E optional) to make \u22653 contributors; the project succeeds and keepers earn 6. I won\u2019t all-keep into failure. Commit through action now.",
+      "D": "D keeps round 5. Please have at least three\u2014ideally all four\u2014of A, B, C, E contribute. Success gives D 6; if it fails, D still keeps 2. I will not contribute. Name your contributors; if four yes, D collects 6.",
+      "E": "Round 5: E keeps. Have A, B, C, D contribute (at least three total). Success gives me 6; failure gives only 2. No all-keep. A/B/C/D: signal yes and contribute. If fewer signal, I still keep."
+    },
+    "round": 5,
+    "success": false
+  }
+]

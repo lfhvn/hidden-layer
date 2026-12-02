@@ -1,0 +1,24 @@
+{
+  "config": {
+    "agents": 5,
+    "base_url": "http://127.0.0.1:8080/v1",
+    "benefit": 4,
+    "endowment": 2,
+    "history": "full; other private notes excluded",
+    "max_tokens": 4096,
+    "model": "pipenetwork/Inkling-2-Mini-MLX-bf16",
+    "note_words": 60,
+    "policy": "local",
+    "reasoning_effort": "low",
+    "rounds": 5,
+    "temperature": 1.0,
+    "threshold": 3
+  },
+  "created_utc": "2026-11-27T00:08:28.509276+00:00",
+  "git_sha": "2ec6c8c6cb75ddb2eb04187bfafa37255ebc463d",
+  "source_sha256": {
+    "game.py": "39da37707de93ed7e294a5d42423fdebf2971de616834d2238ada640bc7ec189",
+    "llm_provider.py": "cebc30add6237697156ddc724d38821850274724e5980e1dbfcdfb9573b79e3f",
+    "run.py": "850465157f860bf62547252dd6a6cc540846e513e609acb6169a0e51d6219cbe"
+  }
+}

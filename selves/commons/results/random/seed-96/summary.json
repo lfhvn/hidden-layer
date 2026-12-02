@@ -1,0 +1,16 @@
+{
+  "alive": 0,
+  "births": 1,
+  "complete": true,
+  "depleted_patches": 0,
+  "energy": 0,
+  "founder_lineages": 0,
+  "invalid": 0,
+  "posts": 7,
+  "resources": 24,
+  "round": 5,
+  "seed": 96,
+  "tokens_out": 0,
+  "transfers": 1,
+  "turns": 17
+}

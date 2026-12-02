@@ -1,0 +1,13 @@
+{
+  "python": "3.14.0",
+  "machine": "arm64",
+  "model": "pipenetwork/Inkling-2-Mini-MLX-bf16",
+  "cached_model_ref": "795acb02dcc72fc3714eb723e2bb4dff76a7a94e",
+  "server_owned_by_this_task": false,
+  "server_command_observed": "mlx_lm.server --model pipenetwork/Inkling-2-Mini-MLX-bf16 --port 8080 --prompt-cache-bytes 4000000000 --decode-concurrency 4 --prompt-concurrency 4",
+  "other_clients_not_excluded": true,
+  "prior_journal_hashes": {
+    "selves/negotiation/results/inkling-pilot/negotiation/events.jsonl": "8534695e5b5c32a21b885c8d399e5606db80642a30928fc8a20a536275601720",
+    "selves/negotiation/results/pivotal-diagnostic/events.jsonl": "00445891d66c2b2ce096389f567561a0157a2add4701ee577020bc5e77cc3a59"
+  }
+}

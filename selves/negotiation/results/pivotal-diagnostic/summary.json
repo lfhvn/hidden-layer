@@ -1,0 +1,24 @@
+{
+  "calls": 10,
+  "conditions": {
+    "plain": {
+      "arithmetic_correct": 5,
+      "choice_correct": 5,
+      "passed": 5,
+      "scored": 5,
+      "valid": 5
+    },
+    "transcript": {
+      "arithmetic_correct": 5,
+      "choice_correct": 5,
+      "passed": 5,
+      "scored": 5,
+      "valid": 5
+    }
+  },
+  "latency_s": 165.0346131324768,
+  "scored_calls": 10,
+  "status": "complete",
+  "tokens_in": 9865,
+  "tokens_out": 6197
+}

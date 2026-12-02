@@ -1,0 +1,13 @@
+{
+  "experiment": "five-agent-public-goods_20261126_160514_4031cf9e",
+  "total_runs": 1,
+  "successful_runs": 0,
+  "success_rate": 0.0,
+  "avg_latency_s": 113.402836561203,
+  "total_cost_usd": 0,
+  "avg_tokens_in": 1304.0,
+  "avg_tokens_out": 4439.0,
+  "total_tokens": 5743,
+  "eval_scores": {},
+  "timestamp": "2026-11-26T16:09:07.927896"
+}

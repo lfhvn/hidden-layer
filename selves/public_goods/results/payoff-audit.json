@@ -1,0 +1,834 @@
+[
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "success": false,
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "total_earnings": 10,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": true
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": true
+    },
+    "success": false,
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 0
+    },
+    "total_earnings": 8,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": true,
+      "E": false
+    },
+    "success": false,
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 0,
+      "E": 2
+    },
+    "total_earnings": 8,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": 2,
+      "E": -2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": true,
+      "E": true
+    },
+    "success": false,
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 0,
+      "E": 0
+    },
+    "total_earnings": 6,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": true,
+      "D": false,
+      "E": false
+    },
+    "success": false,
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 0,
+      "D": 2,
+      "E": 2
+    },
+    "total_earnings": 8,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": 2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": true,
+      "D": false,
+      "E": true
+    },
+    "success": false,
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 0,
+      "D": 2,
+      "E": 0
+    },
+    "total_earnings": 6,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": true,
+      "D": true,
+      "E": false
+    },
+    "success": false,
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 0,
+      "D": 0,
+      "E": 2
+    },
+    "total_earnings": 6,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": true,
+      "D": true,
+      "E": true
+    },
+    "success": true,
+    "earnings": {
+      "A": 6,
+      "B": 6,
+      "C": 4,
+      "D": 4,
+      "E": 4
+    },
+    "total_earnings": 24,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": true
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "success": false,
+    "earnings": {
+      "A": 2,
+      "B": 0,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "total_earnings": 8,
+    "unilateral_gain": {
+      "A": -2,
+      "B": 2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": true
+    },
+    "success": false,
+    "earnings": {
+      "A": 2,
+      "B": 0,
+      "C": 2,
+      "D": 2,
+      "E": 0
+    },
+    "total_earnings": 6,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": true,
+      "E": false
+    },
+    "success": false,
+    "earnings": {
+      "A": 2,
+      "B": 0,
+      "C": 2,
+      "D": 0,
+      "E": 2
+    },
+    "total_earnings": 6,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": true,
+      "E": true
+    },
+    "success": true,
+    "earnings": {
+      "A": 6,
+      "B": 4,
+      "C": 6,
+      "D": 4,
+      "E": 4
+    },
+    "total_earnings": 24,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": true
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": true,
+      "C": true,
+      "D": false,
+      "E": false
+    },
+    "success": false,
+    "earnings": {
+      "A": 2,
+      "B": 0,
+      "C": 0,
+      "D": 2,
+      "E": 2
+    },
+    "total_earnings": 6,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": true,
+      "C": true,
+      "D": false,
+      "E": true
+    },
+    "success": true,
+    "earnings": {
+      "A": 6,
+      "B": 4,
+      "C": 4,
+      "D": 6,
+      "E": 4
+    },
+    "total_earnings": 24,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": true
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": true,
+      "C": true,
+      "D": true,
+      "E": false
+    },
+    "success": true,
+    "earnings": {
+      "A": 6,
+      "B": 4,
+      "C": 4,
+      "D": 4,
+      "E": 6
+    },
+    "total_earnings": 24,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": true
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": true,
+      "C": true,
+      "D": true,
+      "E": true
+    },
+    "success": true,
+    "earnings": {
+      "A": 6,
+      "B": 4,
+      "C": 4,
+      "D": 4,
+      "E": 4
+    },
+    "total_earnings": 22,
+    "unilateral_gain": {
+      "A": -2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "success": false,
+    "earnings": {
+      "A": 0,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "total_earnings": 8,
+    "unilateral_gain": {
+      "A": 2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": true
+    },
+    "success": false,
+    "earnings": {
+      "A": 0,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 0
+    },
+    "total_earnings": 6,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": true,
+      "E": false
+    },
+    "success": false,
+    "earnings": {
+      "A": 0,
+      "B": 2,
+      "C": 2,
+      "D": 0,
+      "E": 2
+    },
+    "total_earnings": 6,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": true,
+      "E": true
+    },
+    "success": true,
+    "earnings": {
+      "A": 4,
+      "B": 6,
+      "C": 6,
+      "D": 4,
+      "E": 4
+    },
+    "total_earnings": 24,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": true
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": false,
+      "C": true,
+      "D": false,
+      "E": false
+    },
+    "success": false,
+    "earnings": {
+      "A": 0,
+      "B": 2,
+      "C": 0,
+      "D": 2,
+      "E": 2
+    },
+    "total_earnings": 6,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": false,
+      "C": true,
+      "D": false,
+      "E": true
+    },
+    "success": true,
+    "earnings": {
+      "A": 4,
+      "B": 6,
+      "C": 4,
+      "D": 6,
+      "E": 4
+    },
+    "total_earnings": 24,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": true
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": false,
+      "C": true,
+      "D": true,
+      "E": false
+    },
+    "success": true,
+    "earnings": {
+      "A": 4,
+      "B": 6,
+      "C": 4,
+      "D": 4,
+      "E": 6
+    },
+    "total_earnings": 24,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": true
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": false,
+      "C": true,
+      "D": true,
+      "E": true
+    },
+    "success": true,
+    "earnings": {
+      "A": 4,
+      "B": 6,
+      "C": 4,
+      "D": 4,
+      "E": 4
+    },
+    "total_earnings": 22,
+    "unilateral_gain": {
+      "A": 2,
+      "B": -2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "success": false,
+    "earnings": {
+      "A": 0,
+      "B": 0,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "total_earnings": 6,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": true,
+      "C": false,
+      "D": false,
+      "E": true
+    },
+    "success": true,
+    "earnings": {
+      "A": 4,
+      "B": 4,
+      "C": 6,
+      "D": 6,
+      "E": 4
+    },
+    "total_earnings": 24,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": true
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": true,
+      "C": false,
+      "D": true,
+      "E": false
+    },
+    "success": true,
+    "earnings": {
+      "A": 4,
+      "B": 4,
+      "C": 6,
+      "D": 4,
+      "E": 6
+    },
+    "total_earnings": 24,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": true
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": true,
+      "C": false,
+      "D": true,
+      "E": true
+    },
+    "success": true,
+    "earnings": {
+      "A": 4,
+      "B": 4,
+      "C": 6,
+      "D": 4,
+      "E": 4
+    },
+    "total_earnings": 22,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": -2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": false,
+      "E": false
+    },
+    "success": true,
+    "earnings": {
+      "A": 4,
+      "B": 4,
+      "C": 4,
+      "D": 6,
+      "E": 6
+    },
+    "total_earnings": 24,
+    "unilateral_gain": {
+      "A": -2,
+      "B": -2,
+      "C": -2,
+      "D": -2,
+      "E": -2
+    },
+    "pure_nash": true
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": false,
+      "E": true
+    },
+    "success": true,
+    "earnings": {
+      "A": 4,
+      "B": 4,
+      "C": 4,
+      "D": 6,
+      "E": 4
+    },
+    "total_earnings": 22,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": -2,
+      "E": 2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "E": false
+    },
+    "success": true,
+    "earnings": {
+      "A": 4,
+      "B": 4,
+      "C": 4,
+      "D": 4,
+      "E": 6
+    },
+    "total_earnings": 22,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": -2
+    },
+    "pure_nash": false
+  },
+  {
+    "actions": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "E": true
+    },
+    "success": true,
+    "earnings": {
+      "A": 4,
+      "B": 4,
+      "C": 4,
+      "D": 4,
+      "E": 4
+    },
+    "total_earnings": 20,
+    "unilateral_gain": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "pure_nash": false
+  }
+]
