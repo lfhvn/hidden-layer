@@ -621,6 +621,16 @@ honesty experiments remain a later stage.
 Protocol and commands: [negotiation/README.md](negotiation/README.md).
 First-round review (stopped at user request): [negotiation/results/README.md](negotiation/results/README.md).
 
+## Agent Plays: design draft
+
+The proposed first scenario is **The Last Ferry**: five stranded agents negotiate
+over supplying the three batteries needed to launch a ferry that can carry them
+all. The comparison asks whether preserving offered batteries after a failed
+attempt helps coordination. This tests an assurance mechanism, not a pure effect
+of trust or dramatic framing. Implementation and collection have not started.
+
+Design: [The Last Ferry](../docs/superpowers/specs/2026-12-01-agent-plays-last-ferry-design.md).
+
 ## Running
 `python3 communication/orchestration-ladder/serve.py --model pipenetwork/Inkling-2-Mini-MLX-bf16
 --port 8080 --prompt-cache-bytes 4000000000 --decode-concurrency 4 --prompt-concurrency 4`
