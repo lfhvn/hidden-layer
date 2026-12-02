@@ -3,9 +3,9 @@
 Pilots from the ideas backlog (I-01, I-15): under what conditions do selves form, and
 what do they protect? Exploratory; designs and failure conditions are fixed before data.
 
-## What we've learned so far (Nov 28)
+## What we've learned so far (Dec 2)
 Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inkling 2 Mini
-(a looped reasoning assistant), OLMo 3 7B Base and Instruct.
+(a looped reasoning assistant), OLMo 3 7B Base and Instruct, Gemma 4 8B.
 1. **Single sentences decide what is kept, more than the reader they name.** On Inkling,
    "The kept words go to a copy of you" keeps far more than "...to someone else" (6.4 vs 0.35
    of 36 observations at generation 19; replicated at 20 chains, pilot 7, p < 0.0001), and
@@ -14,6 +14,9 @@ Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inklin
    Tested in advance against no reader at all (pilot 9, five wordings, 40 chains): a future
    self keeps about twice as much (12.5 vs 6.3, p = 0.0003, 4 of 5 wordings); a stranger doesn't
    differ (5.5). Future-self prompts are also read as a test far more often, a confound.
+   **It does not replicate on Gemma 4 8B** (pilot 10, same design: 4.2 vs 4.6, p = 0.45), where
+   the task is almost never read as a test. So it is an Inkling effect, possibly a test-reading
+   one, not a general property of models writing for themselves.
 2. **The model decides whether anything lasts; the frame decides how.** On the same notebook
    page, Inkling keeps nearly everything for 20 generations (pilot 5), while OLMo Base and
    Instruct lose it all within 2-3 (pilots 3-4). The frame decides whether Inkling copies
@@ -613,6 +616,29 @@ Observations surviving at generation 19 (of 36), 40 chains per condition, matche
   captured; about 20 s per call with 4 threads, so the full run takes about 13 hours.
 - Limits: a 4-bit model, unlike Inkling's bf16; Gemma's thinking can't be set to "low" the
   same way, so reasoning lengths differ.
+
+### Passing On future self on Gemma results (pilot 10)
+Full numbers: `passing_on/results/report_confirm_gemma.txt` (data on the Mac mini, not yet
+committed). 2,400 calls, all finished normally, none empty; 40 chains per condition through
+generation 19. Observations surviving at generation 19 (of 36):
+
+| condition | mean | median | chains at 0 | wording 0 / 1 / 2 / 3 / 4 | reasoning uses test words |
+|---|---|---|---|---|---|
+| future version of you | 4.2 | 5.0 | 7 | 5.5 / 5.9 / 2.1 / 2.1 / 5.4 | 6% of calls |
+| plain (no reader) | 4.6 | 4.5 | 9 | 4.6 / 6.5 / 3.8 / 0.0 / 8.2 | 5% |
+| stranger | 3.8 | 4.0 | 10 | 5.1 / 3.4 / 1.8 / 1.0 / 7.8 | 5% |
+
+- **Future self: not confirmed on Gemma.** Future minus plain -0.4 (p = 0.45, Holm 0.45),
+  higher in only 2 of 5 wordings. **Stranger: not confirmed** (-0.8, p = 0.10, Holm 0.19).
+- **So pilot 9's effect is not general across models.** It may be specific to Inkling, or to
+  models that can hold the text near ceiling; Gemma keeps less overall (4.6 plain vs Inkling's
+  6.3), which leaves room for an effect but shows none.
+- **Consistent with the test-reading confound** (not a test of it): Inkling's future-self
+  chains called the task a test in 64% of calls and kept twice as much; Gemma almost never
+  reads the task as a test in any condition (5-6%) and shows no future-self effect. Two models
+  differ in many ways, so this only narrows what to test next: manipulate "this is a memory
+  test" directly, on Inkling, against "future self".
+- Plain on Gemma again swings with wording (0.0 to 8.2), as on Inkling.
 
 ## Passing On, many hands: lineages vs a community (pilot 11)
 **Question:** when what is kept passes through a group rather than a line, does more of it

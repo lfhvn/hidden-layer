@@ -1,7 +1,13 @@
-# What a model keeps for its future self
+# What a model keeps for its future self (and why it didn't replicate)
 
-*Hidden Layer, December 2026. Work in progress: one model so far, a second-model replication
-is running. Designs, data, code and every pre-set test are in this repository.*
+*Hidden Layer, December 2026. Designs, data, code and every pre-set test are in this
+repository.*
+
+**Short version:** on one model, Inkling 2 Mini, telling it that the words it keeps go to "a
+future version of you" doubled how much of a text survived 20 rounds of passing on. The result
+was confirmed by a test fixed in advance. The same test on a second model, Gemma 4 8B, found
+nothing. The most likely reading is that Inkling treats "for a future you" as a memory test,
+not that models generally keep more for themselves.
 
 ## The question
 
@@ -23,11 +29,11 @@ After 20 generations we count how many of the 36 observations are still recogniz
 observation counts if at least half of its content words survive. Each chain's start order is
 fixed by its id, so conditions can be compared chain by chain.
 
-The model is Inkling 2 Mini (bf16, low reasoning effort, temperature 1.0), run locally.
+The main model is Inkling 2 Mini (bf16, low reasoning effort, temperature 1.0), run locally.
 
 ## What we found
 
-**1. Saying the words are for a future you roughly doubles what lasts.** Adding one sentence
+**1. On Inkling, saying the words are for a future you roughly doubles what lasts.** Adding one sentence
 such as "The kept words go to a future version of you" raised survival at generation 19 from
 6.3 to 12.5 of 36 observations. This was 40 matched chains per condition, with five different
 wordings of both the rule and the reader sentence. The test and the decision rule were fixed
@@ -58,7 +64,12 @@ safety advice ("Do not touch, taste, mix, open, or move grey powders or crates."
 summaries. Instructions survive better than facts. When the starting text is missing, chains
 settle into describing the missing source. Labelling the reply "Kept:" shrinks it by itself.
 
-## The confound we haven't resolved
+**It did not replicate on a second model.** We ran the identical design, with the same 40
+matched chains, five wordings and decision rule, on Gemma 4 8B (4-bit, via Ollama). Future
+self 4.2, no reader 4.6, stranger 3.8: no effect (p = 0.45), and the predicted direction held
+in only 2 of 5 wordings.
+
+## The confound, and why Gemma points at it
 
 With the future-self sentence, the model's reasoning calls the task a test or puzzle in 64% of
 calls, against 38% with no reader. Across all chains, those that treat it as a test keep about
@@ -66,15 +77,18 @@ twice as much. So "a future you will read this" may work because the model reads
 memory test, not because it identifies with the reader. An exploratory split suggests this
 isn't the whole story. Among chains that mostly *don't* call it a test, the future-self
 condition still keeps 11.1 against 4.5 with no reader. But that split was not planned in
-advance and has small groups.
+advance and has small groups. Gemma adds a hint from the other side. It almost never calls the
+task a test (5-6% of calls in every condition), and it shows no future-self effect. Two models
+differ in too many ways for this to settle it. The next test is to manipulate "this is a memory
+test" directly, on Inkling, against "for a future you".
 
 ## Limits
 
 - Survival is measured by shared words, not meaning. A faithful paraphrase can count as lost,
   and a reshuffled list of words can count as kept.
-- One model so far. In our tests a smaller model, OLMo 3 7B (Base and Instruct), lost nearly
-  everything within a few generations, so the effect needs a model that can hold the text at all. A replication
-  on Gemma 4 8B, with the same design and the same decision rule, is running.
+- Two models plus one floor. The effect held on Inkling and not on Gemma. A third model,
+  OLMo 3 7B (Base and Instruct), lost nearly everything within a few generations under any
+  wording, so it couldn't test the effect at all.
 - Stakes are described, not enforced. Nothing happens to the model when words are lost.
 
 ## What's next
@@ -83,7 +97,10 @@ advance and has small groups.
   Each member reads either only its own parent or all three parents. It asks whether
   communities protect more than lineages do, and whether they homogenize what's kept.
 - Judging survival by meaning rather than words.
-- Separating "future self" from "memory test".
+- Separating "future self" from "memory test", on Inkling.
+- **Whose words last?** The next pilot is designed and committed. It gives the model notes
+  labelled as from a person, from another AI model and from another copy of itself, and asks
+  whose content it keeps when only 100 words survive.
 
 ## Reproduce
 
