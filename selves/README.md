@@ -603,6 +603,30 @@ Observations surviving at generation 19 (of 36), 40 chains per condition, matche
 - Limits: a 4-bit model, unlike Inkling's bf16; Gemma's thinking can't be set to "low" the
   same way, so reasoning lengths differ.
 
+## Passing On, many hands: lineages vs a community (pilot 11)
+**Question:** when what is kept passes through a group rather than a line, does more of it
+last, and do the members come to say the same thing? This moves Passing On from single
+lineages toward communities, where cultural transmission work expects redundancy to protect
+content but mixing to homogenize it.
+- Inkling 2 Mini (bf16, MacBook, low reasoning, temperature 1.0), pilot 9's plain prompt
+  (rule sentence 0, no reader sentence), life start. `run_community.py`, `community_tests.py`.
+- A group is 3 members per generation for 20 generations; both conditions make 3 calls per
+  generation. **Isolated:** member m reads only member m's kept words from the previous
+  generation (three separate lineages). **Community:** every member reads all three previous
+  kept texts, blank-line separated, in a shuffled order (up to 300 words). Generation 0 reads
+  the life text in both. 12 groups per condition, group ids 300-311 fix the life shuffle and
+  pair the conditions; 1,440 calls.
+- **Pre-set tests**, at generation 19, community − isolated, paired by group, two-sided
+  sign-flip permutation (100,000 resamples, seed 0), Holm over two. **T1 member survival**:
+  mean over members of observations surviving in that member's kept words (predicted higher
+  in the community: anything one member drops, another can restore). **T2 convergence**: mean
+  pairwise Jaccard of the members' kept words (predicted higher in the community). Each
+  CONFIRMED if Holm p < 0.05 and the difference is positive. **Secondary**, reported only:
+  union survival (observations surviving in at least one member), where redundancy and
+  homogenization pull in opposite directions.
+- A 1-group, 3-generation smoke test checks the runner; its rows aren't analyzed.
+- Limits: one wording; the community's input is up to three times longer; 12 groups.
+
 ## Commons: enacted consequences (feasibility pilot)
 
 Four seeded agents share renewable patches, spend energy on each turn, and can
