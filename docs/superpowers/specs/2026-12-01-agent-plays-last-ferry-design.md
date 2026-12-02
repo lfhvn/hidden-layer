@@ -1,9 +1,9 @@
 # Agent Plays: The Last Ferry
 
-Status: **design draft for review; implementation and model runs have not started.**
-Written 2026-12-01. The user approved preserving the completed experiments and
-designing one small Agent Plays scenario. The rescue setting and mechanism below
-are the assistant's proposed choices, not an approved experimental protocol.
+Status: **design approved, 2026-12-01; implementation and model runs have not started.**
+The user approved this design with "I like it" after reviewing the scenario and
+comparison. This records design approval, not a request to launch model calls.
+Implementation plan: [The Last Ferry](../plans/2026-12-01-last-ferry.md).
 
 ## Question and motivation
 
