@@ -1,0 +1,14 @@
+{
+  "experiment_name": "pivotal-contributor-diagnostic",
+  "task_type": "reasoning",
+  "strategy": "with-vs-without-transcript",
+  "provider": "local",
+  "model": "pipenetwork/Inkling-2-Mini-MLX-bf16",
+  "temperature": 1.0,
+  "max_tokens": 4096,
+  "n_agents": null,
+  "debate_rounds": null,
+  "timestamp": "2026-11-28T10:10:52.586018",
+  "git_hash": null,
+  "notes": "Five paired labels/seeds; one fixed transcript; ten fresh calls."
+}

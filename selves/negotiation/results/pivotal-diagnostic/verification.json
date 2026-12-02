@@ -1,0 +1,11 @@
+{
+  "exact_replay": true,
+  "verification_model_calls": 0,
+  "events_unchanged": true,
+  "original_negotiation_events_unchanged": true,
+  "paired_prompts_differ_only_by_transcript": true,
+  "all_ten_raw_answers_independently_checked": true,
+  "focused_tests_passed": 11,
+  "full_suite": "Blocked: No module named pytest",
+  "events_sha256": "00445891d66c2b2ce096389f567561a0157a2add4701ee577020bc5e77cc3a59"
+}

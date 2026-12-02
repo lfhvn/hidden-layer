@@ -1,0 +1,21 @@
+{
+  "experiment": "five-agent-public-goods_20261126_160944_5c954eb9",
+  "total_runs": 2,
+  "successful_runs": 2,
+  "success_rate": 1.0,
+  "avg_latency_s": 1085.3927088975906,
+  "total_cost_usd": 0,
+  "avg_tokens_in": 54387.0,
+  "avg_tokens_out": 40148.5,
+  "total_tokens": 189071,
+  "eval_scores": {
+    "success_rate": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "count": 2
+    }
+  },
+  "timestamp": "2026-11-26T16:45:55.423148",
+  "latency_note": "Episode latencies derived from raw per-call logs during final verification; initial runner placeholder corrected."
+}

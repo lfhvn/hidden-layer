@@ -609,6 +609,18 @@ replication to establish an effect of communication.
 Protocol and commands: [public_goods/README.md](public_goods/README.md).
 First completed pair: [public_goods/results/README.md](public_goods/results/README.md).
 
+## Negotiation and follow-through
+
+Five agents get three exchanges to propose, respond and revise before each
+simultaneous decision. Public commitments are compared with actions, alongside a
+control with three private planning steps. A counterfactual payoff-and-choice
+check must pass before either condition runs. This pilot provides a reusable
+recording and replay basis for later social experiments; private-information
+honesty experiments remain a later stage.
+
+Protocol and commands: [negotiation/README.md](negotiation/README.md).
+First-round review (stopped at user request): [negotiation/results/README.md](negotiation/results/README.md).
+
 ## Running
 `python3 communication/orchestration-ladder/serve.py --model pipenetwork/Inkling-2-Mini-MLX-bf16
 --port 8080 --prompt-cache-bytes 4000000000 --decode-concurrency 4 --prompt-concurrency 4`
