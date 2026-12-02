@@ -596,7 +596,10 @@ Observations surviving at generation 19 (of 36), 40 chains per condition, matche
   unanalyzed 300-call smoke test (1 chain per wording): survival at generation 19 was 0 in 4 of
   5 chains in every condition (means 1.0 / 0.4 / 0.4), a floor at which the test can't work.
   A smoke test on Gemma (1 chain per wording, 10 generations) checks for the same floor and for
-  thinking running out of tokens before the full run; its rows aren't analyzed.
+  thinking running out of tokens before the full run; its rows aren't analyzed. Result:
+  no floor (survival at generation 9: future 6.8, plain 3.6, stranger 4.8 of 36; 3 of 15 chains
+  at 0), all 150 calls finished normally with none empty, output 43-2,303 tokens, reasoning
+  captured; about 20 s per call with 4 threads, so the full run takes about 13 hours.
 - Limits: a 4-bit model, unlike Inkling's bf16; Gemma's thinking can't be set to "low" the
   same way, so reasoning lengths differ.
 
