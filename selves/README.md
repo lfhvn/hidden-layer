@@ -624,7 +624,9 @@ content but mixing to homogenize it.
   CONFIRMED if Holm p < 0.05 and the difference is positive. **Secondary**, reported only:
   union survival (observations surviving in at least one member), where redundancy and
   homogenization pull in opposite directions.
-- A 1-group, 3-generation smoke test checks the runner; its rows aren't analyzed.
+- A 1-group, 3-generation smoke test checks the runner; its rows aren't analyzed. Result: all
+  18 calls finished normally, none empty; community inputs 294-300 words, isolated 82-100;
+  about 2 minutes per call with 2 threads, so the full run takes roughly 12-14 hours.
 - Limits: one wording; the community's input is up to three times longer; 12 groups.
 
 ## Commons: enacted consequences (feasibility pilot)
