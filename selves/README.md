@@ -580,6 +580,9 @@ Observations surviving at generation 19 (of 36), 40 chains per condition, matche
   more often (64% of calls vs 38% plain), and across all chains those that do keep about twice
   as much (10.7 vs 5.2; also seen in pilot 8). So "a future you will read this" may preserve
   more because Inkling treats it as a memory test, not because it treats the reader as itself.
+  An exploratory split argues against that being the whole story: among chains whose reasoning
+  mostly *doesn't* call it a test, future still keeps 11.1 (n = 10) vs plain 4.5 (n = 26) and
+  stranger 3.4 (n = 21); within future, test reading changes little (12.9, n = 30).
 - Plain varies most with wording (0.8 to 12.2); naming a future reader makes outcomes both
   higher and steadier.
 
