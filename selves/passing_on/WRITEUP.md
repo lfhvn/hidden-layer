@@ -11,7 +11,8 @@ not that models generally keep more for themselves. Passed through a group of th
 of a single line, each member keeps more than twice as much, but the group converges on one
 shared text and as a whole keeps no more than three separate lineages. And the ability to
 hold a text steady at all comes from post-training, and shows only when the model is used as
-an assistant: fed the page as raw text, the same weights lose it as fast as the base model.
+an assistant and reasons first: fed the page as raw text, the same weights lose it as fast
+as the base model, and as an assistant without reasoning they compress it away.
 
 ## The question
 
@@ -125,7 +126,16 @@ But it isn't in the post-trained weights alone. Fed the same page as raw text, w
 format and no reasoning, Inkling 2 Mini itself kept 0.06 of 36: no different from its base
 model, and 15.4 below the same weights used as an assistant (34 of 35 paired chains, Holm p =
 0.00002). The preservation appears only when the model is addressed as an assistant and
-reasons before it answers. Which of those carries it is the next question.
+reasons before it answers.
+
+Separating those two on the official weights, by starting the answer directly so no
+reasoning happens: the chat format alone keeps a little more than raw text (1.6 vs 0.06 of
+36, 26 of 35 chains higher, none lower), and reasoning adds most of it (13.9; all 35 chains
+higher). Both tests were fixed in advance and held at Holm p = 0.00002. Without reasoning,
+the assistant doesn't garble the page as raw continuation does; it compresses it, about
+halving the text each few generations until "Valve before lid. Wall 4417." With reasoning, it
+copies the full 100 words. On Inkling, then, a text survives being passed on when the model
+stops to think about what it is keeping.
 
 ## The confound, and why Gemma points at it
 
@@ -155,8 +165,8 @@ test" directly, on Inkling, against "for a future you".
   without losing what only one member held, for example with partial mixing or roles?
 - Judging survival by meaning rather than words.
 - Separating "future self" from "memory test", on Inkling.
-- Which part of the assistant format preserves: the chat template, or the reasoning before
-  the answer (chat with reasoning switched off).
+- What in the reasoning preserves: deliberation about what to keep, or reading the task as a
+  memory test (reasoning steered away from "test").
 
 ## Reproduce
 
@@ -171,6 +181,8 @@ python selves/passing_on/run_notebook.py --model inkling_base --out selves/passi
 python selves/passing_on/base_tests.py
 python selves/passing_on/run_notebook.py --model inkling_raw --out selves/passing_on/results/chains_notebook_inkling_raw.jsonl
 python selves/passing_on/base_tests.py --raw
+python selves/passing_on/run_notebook.py --model inkling_official --think skip --cells base,human,mycelium,llm,copy,other,noone --starts life --batch 35 --out selves/passing_on/results/chains_notebook_official_skip.jsonl  # and --think low
+python selves/passing_on/base_tests.py --think
 ```
 
 The full pilot log, including the designs recorded before each run and the results that

@@ -24,7 +24,9 @@ Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inklin
    preservation comes from post-training, and only shows when the model is used as an
    assistant** (pilots 13-14, pre-set tests): Inkling 2 Mini Base loses the page as fast as
    OLMo Base (0.03 of 36 at generation 19), and so does Inkling 2 Mini itself fed the page as
-   raw text (0.06). Through its chat format with reasoning it keeps 15.5 (p = 0.00002).
+   raw text (0.06). Through its chat format with reasoning skipped it compresses the page
+   away (1.6); with reasoning it keeps it (13.9, official weights; pilot 15, p = 0.00002).
+   Reasoning before answering is what turns compression into copying.
 3. **Much apparent "self" behaviour is assistant genre and lexical cues.** Chains drift into
    safety advice (pilot 1); the label "Kept:" alone makes texts shrink (pilot 6); Inkling's
    reasoning calls the notebook task a test or puzzle in 64% of calls (pilot 5).
@@ -878,6 +880,36 @@ answer?
   (same NVFP4 format). The identity sentence is inside the page here, not a system prompt as in
   pilot 5. Skipping the reasoning by prefill puts the model in a state it may not see in
   training.
+
+### Passing On chat format or reasoning results (pilot 15)
+The first launch was lost to a MacBook restart before writing any row; it was relaunched
+unchanged. All 1,400 generations ran. Survival of 36 observations, mean over the 35 units:
+
+| Inkling 2 Mini | g0 | g1 | g2 | g5 | g19 | final text 3 words or fewer | overlap with previous |
+|---|---|---|---|---|---|---|---|
+| raw text (pilot 14) | 8.29 | 4.37 | 2.31 | 0.37 | 0.06 | 3/35 | 0.35 |
+| chat, reasoning skipped | 14.46 | 8.83 | 6.97 | 3.69 | 1.60 | 3/35 | 0.82 |
+| chat, low reasoning | 16.23 | 15.91 | 15.60 | 15.34 | 13.89 | 0/35 | 0.98 |
+| chat, low reasoning, server (pilot 5) | 16.54 | 16.51 | 16.43 | 16.00 | 15.49 | 0/35 | 0.98 |
+
+- **T1** reasoning skipped − raw: +1.54, 26 units higher, none lower, p = 0.00001, Holm
+  0.00002 → effect.
+- **T2** low reasoning − reasoning skipped: +12.29, all 35 units higher, p = 0.00001, Holm
+  0.00002 → effect.
+- **Reading (pre-set): both → the chat format carries some preservation and reasoning adds
+  most of it.** At generation 19 the format alone keeps 1.6 of 36; with reasoning, 13.9.
+- Report only: low reasoning on the official weights in-process (13.9) is close to pilot 5's
+  server run on the community conversion (15.5), so pilot 5 replicates.
+- Exploratory, not tested in advance: without reasoning, the model doesn't drift or garble as
+  raw text does (overlap with the previous generation 0.82); it **compresses**. Mean kept text
+  falls from 91 words at g0 to 45 at g2 and 15 at g19 ("Valve before lid. Wall 4417. Clock +11
+  min."), and some chains turn the observations into safety advice ("Safety note: Do not mix
+  the two grey powders."). With reasoning, it keeps the full 100 words. Every low-reasoning
+  call reached an answer (mean reasoning 2,600 characters); 86% of them use the words test,
+  puzzle or game, a cruder measure than pilot 5's.
+- Together with pilots 13-14: on Inkling, the pretrained and post-trained weights both lose
+  the page as continued text; the assistant format turns loss into compression; reasoning
+  before answering turns compression into copying.
 
 ## Commons: enacted consequences (feasibility pilot)
 
