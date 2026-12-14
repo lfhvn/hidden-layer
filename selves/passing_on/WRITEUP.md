@@ -95,6 +95,18 @@ times. Redundancy protects each copy, and homogenization spends the diversity th
 keeps. One caveat: community members read three times as much text, which helps explain why
 each keeps more, though not why the total is unchanged.
 
+## Whose words last?
+
+A first probe of human-AI collaboration in this setting: the model gets three notes of 12
+observations, labelled "From a person:", "From an AI model:" and "From another copy of you:",
+and keeps 100 words. Labels were rotated over the same content in every assignment and order
+(168 calls, tests fixed in advance). Content labelled as from a person kept 0.55 of its
+observations, from an AI 0.51, from a copy of itself 0.53. Neither contrast with the AI
+label was significant (Holm p = 0.42 for both). The model clearly notices the labels: its
+reasoning names a source in nearly every call and discusses trust or verification in 62%. It
+then keeps by content, not by author. Labels here are asserted, not real provenance, and this
+is one merge step, not a chain.
+
 ## The confound, and why Gemma points at it
 
 With the future-self sentence, the model's reasoning calls the task a test or puzzle in 64% of
@@ -123,9 +135,6 @@ test" directly, on Inkling, against "for a future you".
   without losing what only one member held, for example with partial mixing or roles?
 - Judging survival by meaning rather than words.
 - Separating "future self" from "memory test", on Inkling.
-- **Whose words last?** The next pilot is designed and committed. It gives the model notes
-  labelled as from a person, from another AI model and from another copy of itself, and asks
-  whose content it keeps when only 100 words survive.
 
 ## Reproduce
 

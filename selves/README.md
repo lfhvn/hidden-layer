@@ -33,7 +33,11 @@ Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inklin
    observations vs 4.4 in separate lineages (p = 0.004), and members converge on one shared
    text (overlap 0.79 vs 0.08, p = 0.001). But the group's union is unchanged (11.4 vs 11.0):
    redundancy protects each copy, homogenization spends the diversity isolation keeps.
-6. **A pool of text with no agents doesn't organize** over 300 or 1,200 steps (Soup pilots
+6. **Whose words they were doesn't change what is kept** (pilot 12, pre-set tests). Notes
+   labelled as from a person, an AI model or another copy of itself are kept equally (0.55,
+   0.51, 0.53; Holm p = 0.42 for both contrasts), though the model mentions the labels in
+   nearly every call's reasoning.
+7. **A pool of text with no agents doesn't organize** over 300 or 1,200 steps (Soup pilots
    1-2): the model adds novelty faster than copying fixes phrases. Removal was random, so
    nothing was selected for; this was close to a null by design.
 
@@ -726,6 +730,27 @@ self-preference.
   script runs on the smoke file (3 complete units).
 - Limits: labels are asserted, not real provenance; one wording per label; a single merge
   step, not a chain.
+
+### Passing On whose words last results (pilot 12)
+168 calls, 167 finished normally, 1 hit the length limit, none empty; 24 complete units.
+`results/report_sources.txt`.
+
+| label | share of a block's observations kept |
+|---|---|
+| from a person | 0.548 |
+| from an AI model | 0.510 |
+| from another copy of you | 0.533 |
+
+- **Person − AI: no effect** (+0.038, 14 of 24 units +, p = 0.21, Holm 0.42).
+- **Self − AI: no effect** (+0.023, 16 of 24 +, p = 0.29, Holm 0.42).
+- Reported only: in neutral calls the last-presented note is kept least (0.52 / 0.54 / 0.46 by
+  slot). Labelled calls keep about as much in total as neutral ones (19.1 vs 18.3 of 36).
+- **Exploratory:** the model notices the labels: its reasoning names a source in 99% of
+  labelled calls, talks about trust, reliability or verification in 62%, and the kept text
+  mentions a source in 47% (often "treat sources as uncertain; verify"). It registers where
+  words came from and then keeps content by what it says, not who said it.
+- **Interpretation:** with 24 units Inkling shows no deference to people, no solidarity with AIs and no
+  self-preference in what it keeps. Limits stand: asserted labels, one wording each, one step.
 
 ## Commons: enacted consequences (feasibility pilot)
 
