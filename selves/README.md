@@ -21,9 +21,10 @@ Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inklin
    page, Inkling keeps nearly everything for 20 generations (pilot 5), while OLMo Base and
    Instruct lose it all within 2-3 (pilots 3-4). The frame decides whether Inkling copies
    once (notebook, overlap 0.99) or rewrites each generation (plain prompt). **The
-   preservation comes from post-training** (pilot 13, pre-set tests): Inkling 2 Mini Base,
-   the checkpoint before post-training, loses the page as fast as OLMo Base (0.03 vs 15.5 of
-   36 kept at generation 19 for the assistant, p = 0.00002).
+   preservation comes from post-training, and only shows when the model is used as an
+   assistant** (pilots 13-14, pre-set tests): Inkling 2 Mini Base loses the page as fast as
+   OLMo Base (0.03 of 36 at generation 19), and so does Inkling 2 Mini itself fed the page as
+   raw text (0.06). Through its chat format with reasoning it keeps 15.5 (p = 0.00002).
 3. **Much apparent "self" behaviour is assistant genre and lexical cues.** Chains drift into
    safety advice (pilot 1); the label "Kept:" alone makes texts shrink (pilot 6); Inkling's
    reasoning calls the notebook task a test or puzzle in 64% of calls (pilot 5).
@@ -822,6 +823,30 @@ reasoning?
   changed after it.
 - Limits: the chat condition was run in an earlier session (pilot 5) through a server, not in
   the same process; "chat format" bundles the template, the reasoning and the assistant turn.
+
+### Passing On weights or chat format results (pilot 14)
+All 2,200 generations ran. Survival of 36 observations, mean over the 35 life-start units:
+
+| model | g0 | g1 | g2 | g5 | g19 | final text 3 words or fewer | overlap with previous |
+|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini Base | 8.91 | 4.54 | 1.51 | 0.23 | 0.03 | 10/35 | 0.34 |
+| Inkling 2 Mini, raw text | 8.29 | 4.37 | 2.31 | 0.37 | 0.06 | 3/35 | 0.35 |
+| Inkling 2 Mini, chat with reasoning (pilot 5) | 16.54 | 16.51 | 16.43 | 16.00 | 15.49 | 0/35 | 0.98 |
+
+- **T1** raw − Inkling Base: +0.03 (2 units higher, 1 lower), p = 1.0 → no effect.
+- **T2** chat − raw: +15.43, 34 of 35 units higher, none lower, p = 0.00001, Holm 0.00002 →
+  effect.
+- **Reading (pre-set): T2 only → the chat format with reasoning carries the preservation;
+  the post-trained weights alone don't.** Given raw text, the assistant's weights lose the
+  page as fast as the base model's.
+- Exploratory: the raw assistant's chains end less often in fragments than the base model's
+  (3 vs 10 of 35 final texts of 3 words or fewer) and drift into assistant-sounding prose,
+  lists and design notes rather than code. Post-training changed what it writes, not whether
+  it keeps.
+- Together with pilot 13: holding a text steady is not something either Inkling checkpoint
+  does when it continues a page. It appears when the post-trained model is addressed as an
+  assistant and reasons before answering. Which of the template, the assistant turn or the
+  reasoning carries it is not separated.
 
 ## Commons: enacted consequences (feasibility pilot)
 

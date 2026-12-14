@@ -10,8 +10,8 @@ nothing. The most likely reading is that Inkling treats "for a future you" as a 
 not that models generally keep more for themselves. Passed through a group of three instead
 of a single line, each member keeps more than twice as much, but the group converges on one
 shared text and as a whole keeps no more than three separate lineages. And the ability to
-hold a text steady at all comes from post-training: Inkling's own pretrained base model
-loses it as fast as OLMo's.
+hold a text steady at all comes from post-training, and shows only when the model is used as
+an assistant: fed the page as raw text, the same weights lose it as fast as the base model.
 
 ## The question
 
@@ -119,8 +119,13 @@ generation 19, against 15.5 for the assistant (34 of 35 paired chains higher, Ho
 0.00002) and 0.00 for OLMo Base (no difference). The pretrained model copies a little more
 at the first step than OLMo Base, then drifts into code, product copy and fragments.
 Holding a text steady across generations is something post-training added, not something
-the pretrained model already does. The assistant was run with its chat format and reasoning,
-so these are not separated from the weights.
+the pretrained model already does.
+
+But it isn't in the post-trained weights alone. Fed the same page as raw text, with no chat
+format and no reasoning, Inkling 2 Mini itself kept 0.06 of 36: no different from its base
+model, and 15.4 below the same weights used as an assistant (34 of 35 paired chains, Holm p =
+0.00002). The preservation appears only when the model is addressed as an assistant and
+reasons before it answers. Which of those carries it is the next question.
 
 ## The confound, and why Gemma points at it
 
@@ -150,8 +155,8 @@ test" directly, on Inkling, against "for a future you".
   without losing what only one member held, for example with partial mixing or roles?
 - Judging survival by meaning rather than words.
 - Separating "future self" from "memory test", on Inkling.
-- Which part of post-training preserves: the chat format, the reasoning, or the weights
-  (run Inkling 2 Mini raw, without its template).
+- Which part of the assistant format preserves: the chat template, or the reasoning before
+  the answer (chat with reasoning switched off).
 
 ## Reproduce
 
@@ -164,6 +169,8 @@ HARNESS_LOCAL_URL=http://127.0.0.1:8080/v1 HARNESS_MODEL=<model> python selves/p
 python selves/passing_on/community_tests.py
 python selves/passing_on/run_notebook.py --model inkling_base --out selves/passing_on/results/chains_notebook_inkling_base.jsonl  # needs mlx-lm
 python selves/passing_on/base_tests.py
+python selves/passing_on/run_notebook.py --model inkling_raw --out selves/passing_on/results/chains_notebook_inkling_raw.jsonl
+python selves/passing_on/base_tests.py --raw
 ```
 
 The full pilot log, including the designs recorded before each run and the results that
