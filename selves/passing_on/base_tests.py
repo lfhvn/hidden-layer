@@ -13,7 +13,10 @@ final texts with 3 words or fewer; overlap with the previous generation.
 raw_tests (pilot 14, --raw): adds Inkling 2 Mini run as raw text with no template and no
 reasoning (chains_notebook_inkling_raw.jsonl). T1: Inkling 2 Mini raw - Inkling Base (do the
 post-trained weights preserve without the chat format?). T2: Inkling 2 Mini (chat) - Inkling 2
-Mini raw (does the chat format with reasoning add preservation?). Same test and Holm rule."""
+Mini raw (does the chat format with reasoning add preservation?). Same test and Holm rule.
+think_tests (pilot 15, --think): official Inkling 2 Mini in chat, reasoning skipped
+(chains_notebook_official_skip.jsonl) or at effort low (chains_notebook_official_low.jsonl).
+T1: skip - Inkling 2 Mini raw. T2: low - skip. Same test and Holm rule."""
 
 import json
 import random
@@ -32,9 +35,15 @@ def jac(a, b): a, b = words(a), words(b); return len(a & b) / len(a | b) if a | 
 R = "selves/passing_on/results/"
 FILES = {"OLMo Base": R + "chains_notebook.jsonl", "Inkling Base": R + "chains_notebook_inkling_base.jsonl",
          "Inkling 2 Mini": R + "chains_notebook_inkling.jsonl"}
-RAW = "--raw" in sys.argv
+RAW = "--raw" in sys.argv or "--think" in sys.argv
+THINK = "--think" in sys.argv
 if RAW: FILES["Inkling 2 Mini raw"] = R + "chains_notebook_inkling_raw.jsonl"  # noqa: E701
-TESTS = ((("T1 Inkling 2 Mini raw - Inkling Base", "Inkling 2 Mini raw", "Inkling Base"),
+if THINK:
+    FILES["chat, no reasoning"] = R + "chains_notebook_official_skip.jsonl"
+    FILES["chat, low reasoning"] = R + "chains_notebook_official_low.jsonl"
+TESTS = ((("T1 chat no reasoning - Inkling 2 Mini raw", "chat, no reasoning", "Inkling 2 Mini raw"),
+          ("T2 chat low reasoning - chat no reasoning", "chat, low reasoning", "chat, no reasoning")) if THINK else
+         (("T1 Inkling 2 Mini raw - Inkling Base", "Inkling 2 Mini raw", "Inkling Base"),
           ("T2 Inkling 2 Mini - Inkling 2 Mini raw", "Inkling 2 Mini", "Inkling 2 Mini raw")) if RAW else
          (("T1 Inkling 2 Mini - Inkling Base", "Inkling 2 Mini", "Inkling Base"),
           ("T2 Inkling Base - OLMo Base", "Inkling Base", "OLMo Base")))

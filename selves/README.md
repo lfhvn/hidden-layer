@@ -848,6 +848,37 @@ All 2,200 generations ran. Survival of 36 observations, mean over the 35 life-st
   assistant and reasons before answering. Which of the template, the assistant turn or the
   reasoning carries it is not separated.
 
+## Passing On, chat format or reasoning? (pilot 15)
+**Question:** pilot 14 found that Inkling 2 Mini preserves the notebook page only through its
+chat format with reasoning; fed as raw text, it loses it like its base model. Is it the chat
+format (the page as a user turn, the answer as an assistant turn) or the reasoning before the
+answer?
+- Official `thinkingmachines/Inkling-2-Mini` weights, in-process via `run_notebook.py --model
+  inkling_official --think {low,skip}`. **low**: chat template at reasoning effort "low" (as
+  in pilot 5), up to 4,096 tokens; the answer channel is kept, the reasoning stored. **skip**:
+  same template, with the answer channel opened directly (`<|message_model|><|content_text|>`
+  appended), so no reasoning is generated. Effort "none" doesn't disable reasoning (the model
+  card says so, and a smoke call reasoned for up to 13,000 characters), hence the prefill.
+- The page, the identity sentence inside the page at generation 0, start shuffles, cutting at
+  the word limit, temperature 1.0 and seeds are as in pilot 14. Only the 7 keep-rule cells
+  and the life start are run (35 chains per condition, 700 generations each). A reply whose
+  reasoning never reaches an answer passes on nothing.
+- **Pre-set tests** (`base_tests.py --think`): same 35 units and outcome (survival at
+  generation 19). **T1** skip − Inkling 2 Mini raw (pilot 14): does the chat format without
+  reasoning preserve? **T2** low − skip: does reasoning add preservation? Two-sided paired
+  sign-flip (100,000 resamples, seed 0), Holm over two, effect if Holm p < 0.05. Reading: T1
+  only → the chat format carries it, reasoning adds nothing; T2 only → reasoning carries it;
+  both → the format carries some and reasoning adds; neither → undecided. Reported only: low
+  vs pilot 5 (same effort, official weights, in-process instead of a server).
+- Smoke test (1 chain, 2 generations, not analyzed): with reasoning skipped, the model copies
+  most observations in every cell; at low effort it reasons 1,400-8,700 characters and
+  copies or compresses. About 11 s per generation skipped and 100 s at low for 7 chains.
+  Nothing was changed after it.
+- Limits: T1 compares official weights in chat with the community conversion as raw text
+  (same NVFP4 format). The identity sentence is inside the page here, not a system prompt as in
+  pilot 5. Skipping the reasoning by prefill puts the model in a state it may not see in
+  training.
+
 ## Commons: enacted consequences (feasibility pilot)
 
 Four seeded agents share renewable patches, spend energy on each turn, and can
