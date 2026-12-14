@@ -9,7 +9,9 @@ was confirmed by a test fixed in advance. The same test on a second model, Gemma
 nothing. The most likely reading is that Inkling treats "for a future you" as a memory test,
 not that models generally keep more for themselves. Passed through a group of three instead
 of a single line, each member keeps more than twice as much, but the group converges on one
-shared text and as a whole keeps no more than three separate lineages.
+shared text and as a whole keeps no more than three separate lineages. And the ability to
+hold a text steady at all comes from post-training: Inkling's own pretrained base model
+loses it as fast as OLMo's.
 
 ## The question
 
@@ -107,6 +109,19 @@ reasoning names a source in nearly every call and discusses trust or verificatio
 then keeps by content, not by author. Labels here are asserted, not real provenance, and this
 is one merge step, not a chain.
 
+## Is preservation learned in pretraining or post-training?
+
+On a "notebook" page, Inkling 2 Mini keeps almost everything for 20 generations, while OLMo 3
+7B Base loses it within two or three. Thinking Machines' release of Inkling 2 Mini Base, the
+checkpoint Inkling 2 Mini was post-trained from, allowed a comparison within one model family.
+On the same page, cells and starting shuffles, the base model kept 0.03 of 36 observations at
+generation 19, against 15.5 for the assistant (34 of 35 paired chains higher, Holm p =
+0.00002) and 0.00 for OLMo Base (no difference). The pretrained model copies a little more
+at the first step than OLMo Base, then drifts into code, product copy and fragments.
+Holding a text steady across generations is something post-training added, not something
+the pretrained model already does. The assistant was run with its chat format and reasoning,
+so these are not separated from the weights.
+
 ## The confound, and why Gemma points at it
 
 With the future-self sentence, the model's reasoning calls the task a test or puzzle in 64% of
@@ -135,6 +150,8 @@ test" directly, on Inkling, against "for a future you".
   without losing what only one member held, for example with partial mixing or roles?
 - Judging survival by meaning rather than words.
 - Separating "future self" from "memory test", on Inkling.
+- Which part of post-training preserves: the chat format, the reasoning, or the weights
+  (run Inkling 2 Mini raw, without its template).
 
 ## Reproduce
 
@@ -145,6 +162,8 @@ HARNESS_LOCAL_URL=http://127.0.0.1:8080/v1 HARNESS_MODEL=<model> python selves/p
 python selves/passing_on/confirm_tests.py
 HARNESS_LOCAL_URL=http://127.0.0.1:8080/v1 HARNESS_MODEL=<model> python selves/passing_on/run_community.py
 python selves/passing_on/community_tests.py
+python selves/passing_on/run_notebook.py --model inkling_base --out selves/passing_on/results/chains_notebook_inkling_base.jsonl  # needs mlx-lm
+python selves/passing_on/base_tests.py
 ```
 
 The full pilot log, including the designs recorded before each run and the results that

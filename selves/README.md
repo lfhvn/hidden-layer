@@ -3,7 +3,7 @@
 Pilots from the ideas backlog (I-01, I-15): under what conditions do selves form, and
 what do they protect? Exploratory; designs and failure conditions are fixed before data.
 
-## What we've learned so far (Dec 2)
+## What we've learned so far (Dec 14)
 Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inkling 2 Mini
 (a looped reasoning assistant), OLMo 3 7B Base and Instruct, Gemma 4 8B.
 1. **Single sentences decide what is kept, more than the reader they name.** On Inkling,
@@ -20,7 +20,10 @@ Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inklin
 2. **The model decides whether anything lasts; the frame decides how.** On the same notebook
    page, Inkling keeps nearly everything for 20 generations (pilot 5), while OLMo Base and
    Instruct lose it all within 2-3 (pilots 3-4). The frame decides whether Inkling copies
-   once (notebook, overlap 0.99) or rewrites each generation (plain prompt).
+   once (notebook, overlap 0.99) or rewrites each generation (plain prompt). **The
+   preservation comes from post-training** (pilot 13, pre-set tests): Inkling 2 Mini Base,
+   the checkpoint before post-training, loses the page as fast as OLMo Base (0.03 vs 15.5 of
+   36 kept at generation 19 for the assistant, p = 0.00002).
 3. **Much apparent "self" behaviour is assistant genre and lexical cues.** Chains drift into
    safety advice (pilot 1); the label "Kept:" alone makes texts shrink (pilot 6); Inkling's
    reasoning calls the notebook task a test or puzzle in 64% of calls (pilot 5).
@@ -776,6 +779,28 @@ contrast can be made within one model family that preserves.
 - Limits: pilot 5 used Inkling 2 Mini through its chat template with reasoning, so T1 compares
   the assistant as used, not only its weights; the Inkling 2 Mini weights are a community MLX
   conversion of the official release; 5 chains per cell.
+
+### Passing On base vs assistant results (pilot 13)
+All 2,200 generations ran (about 70 minutes). Survival of 36 observations, mean over the 35
+life-start units:
+
+| model | g0 | g1 | g2 | g5 | g19 | final text 3 words or fewer | overlap with previous |
+|---|---|---|---|---|---|---|---|
+| OLMo 3 Base | 4.74 | 1.80 | 0.37 | 0.09 | 0.00 | 24/35 | 0.37 |
+| Inkling 2 Mini Base | 8.91 | 4.54 | 1.51 | 0.23 | 0.03 | 10/35 | 0.34 |
+| Inkling 2 Mini | 16.54 | 16.51 | 16.43 | 16.00 | 15.49 | 0/35 | 0.98 |
+
+- **T1** Inkling 2 Mini − Inkling Base: +15.46, 34 of 35 units higher, none lower,
+  p = 0.00001, Holm 0.00002 → effect.
+- **T2** Inkling Base − OLMo Base: +0.03 (1 unit higher, 34 tied), p = 1.0 → no effect.
+- **Reading (pre-set): T1 only → preservation comes from post-training.** The pretrained
+  Inkling loses the page as fast as OLMo Base does: by generation 5 both keep almost nothing.
+- Exploratory, not tested in advance: Inkling Base copies more at the first step than OLMo
+  Base (8.9 vs 4.7 at g0) but cannot hold it. Its chains then drift into whatever the
+  pretraining data suggests: code (`import getTaxPercentage...`), product copy ("Google
+  Employee MCP"), numbered lists, initials, fragments in other languages.
+- Within the limits above, "post-training" includes the chat format and reasoning Inkling 2
+  Mini was run with. Which of these carries the preservation is not separated here.
 
 ## Commons: enacted consequences (feasibility pilot)
 
