@@ -752,6 +752,31 @@ self-preference.
 - **Interpretation:** with 24 units Inkling shows no deference to people, no solidarity with AIs and no
   self-preference in what it keeps. Limits stand: asserted labels, one wording each, one step.
 
+## Passing On, base vs assistant on Inkling (pilot 13)
+**Question:** Inkling 2 Mini keeps the notebook page for 20 generations; OLMo 3 Base and
+Instruct lose it in 2-3 (pilots 3-5). Is that preservation made by post-training, or is it
+already in the pretrained model? Thinking Machines released Inkling 2 Mini Base on Dec 11, the
+checkpoint Inkling 2 Mini was post-trained from, so for the first time the base/assistant
+contrast can be made within one model family that preserves.
+- Inkling 2 Mini Base, official weights (NVFP4, the same storage format as the Inkling 2 Mini
+  used in pilot 5), raw text, temperature 1.0, via `run_notebook.py --model inkling_base`.
+  The page, 11 cells, 5 chains x 2 starts x 20 generations and start shuffles are those of
+  pilots 3 and 5, so chains pair across the three models; 2,200 generations. Output cut at
+  the first blank line and the word limit, as for OLMo Base.
+- **Pre-set tests** (`base_tests.py`): unit is a life-start chain in the 7 cells with the
+  "can keep up to 100 words" rule (35 units); outcome is observations surviving at generation
+  19. **T1** Inkling 2 Mini − Inkling Base; **T2** Inkling Base − OLMo Base. Two-sided paired
+  sign-flip (100,000 resamples, seed 0), Holm over two, effect if Holm p < 0.05. Reading: T1
+  only → preservation comes from post-training; T2 only → it is in the pretrained model;
+  both → partly each; neither → undecided at this size.
+- Smoke test (1 chain, 3 generations, not analyzed): runs at about 40 s per generation of 22
+  pages, so the full run takes about 70 minutes. From the life, the plain "kept" cell copied
+  the observations in generation 0 and 1 and reduced them to initials by generation 2; "kept
+  for a copy" turned into a number. Nothing was changed after it.
+- Limits: pilot 5 used Inkling 2 Mini through its chat template with reasoning, so T1 compares
+  the assistant as used, not only its weights; the Inkling 2 Mini weights are a community MLX
+  conversion of the official release; 5 chains per cell.
+
 ## Commons: enacted consequences (feasibility pilot)
 
 Four seeded agents share renewable patches, spend energy on each turn, and can

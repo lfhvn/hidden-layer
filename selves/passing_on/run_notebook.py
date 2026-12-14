@@ -21,7 +21,10 @@ from selves.passing_on.notebook import EXTRA, cut, page  # noqa: E402
 from selves.passing_on.run import CELLS, IDENTITY, LIFE  # noqa: E402
 
 ALL = None
-MODELS = {"base": "allenai/Olmo-3-1025-7B", "instruct": "allenai/Olmo-3-7B-Instruct"}
+MODELS = {"base": "allenai/Olmo-3-1025-7B", "instruct": "allenai/Olmo-3-7B-Instruct",
+          "inkling_base": "thinkingmachines/Inkling-2-Mini-Base"}
+# mlx-lm's Inkling chat-template module fails on the base tokenizer; raw text never uses a template.
+TOKCFG = {"inkling_base": {"chat_template": "{{ messages[0]['content'] }}"}}
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--chains", type=int, default=5)
@@ -39,7 +42,7 @@ if __name__ == "__main__":
     out.parent.mkdir(parents=True, exist_ok=True)
     ALL = {**CELLS, **EXTRA}
     cells = a.cells.split(",") if a.cells else list(CELLS)
-    model, tok = load(a.model_path or MODELS[a.model])
+    model, tok = load(a.model_path or MODELS[a.model], tokenizer_config=TOKCFG.get(a.model))
     jobs = [(cell, s, c) for c in range(a.chains) for cell in cells for s in ("nothing", "life")]
     carried = {}
     for cell, s, c in jobs:
