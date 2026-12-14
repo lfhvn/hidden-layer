@@ -802,6 +802,27 @@ life-start units:
 - Within the limits above, "post-training" includes the chat format and reasoning Inkling 2
   Mini was run with. Which of these carries the preservation is not separated here.
 
+## Passing On, weights or chat format? (pilot 14)
+**Question:** pilot 13 found that post-training makes Inkling keep the notebook page. But the
+assistant was run with its chat template and reasoning, while the base model continued raw
+text. Does the preservation live in the post-trained weights, or in the chat format with
+reasoning?
+- Inkling 2 Mini (same weights as pilot 5), raw text, no chat template, no reasoning
+  channel, temperature 1.0, via `run_notebook.py --model inkling_raw`. Page, cells, chains,
+  starts, shuffles and cutting as in pilot 13; 2,200 generations.
+- **Pre-set tests** (`base_tests.py --raw`): same units (35) and outcome (survival at
+  generation 19). **T1** Inkling 2 Mini raw − Inkling Base; **T2** Inkling 2 Mini (chat,
+  pilot 5) − Inkling 2 Mini raw. Two-sided paired sign-flip (100,000 resamples, seed 0), Holm
+  over two, effect if Holm p < 0.05. Reading: T1 only → the weights carry it, format doesn't
+  matter; T2 only → the chat format with reasoning carries it, the weights alone don't; both
+  → partly each; neither → undecided.
+- Smoke test (1 chain, 3 generations, not analyzed): about 40 s per generation of 22 pages.
+  From the life, the plain "kept" cell copied the observations in generation 0 and 1 and was
+  fragments by generation 2; "kept for a copy" was two words by generation 1. Nothing was
+  changed after it.
+- Limits: the chat condition was run in an earlier session (pilot 5) through a server, not in
+  the same process; "chat format" bundles the template, the reasoning and the assistant turn.
+
 ## Commons: enacted consequences (feasibility pilot)
 
 Four seeded agents share renewable patches, spend energy on each turn, and can

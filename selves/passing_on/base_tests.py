@@ -1,4 +1,5 @@
 """Pilot 13 pre-set tests (written before data). Run from the repo root.
+Pilot 14 reuses this file with --raw (see raw_tests at the end of the docstring).
 Same notebook page, same 11 cells and start shuffles, three models: OLMo 3 7B Base (pilot 3),
 Inkling 2 Mini Base (pilot 13), Inkling 2 Mini (pilot 5). Unit: a (cell, chain) life-start
 chain in the 7 cells with the "can keep up to 100 words" rule (base, human, mycelium, llm,
@@ -8,7 +9,11 @@ T1: Inkling 2 Mini - Inkling Base (does post-training add preservation?).
 T2: Inkling Base - OLMo Base (does the pretrained Inkling already preserve more than OLMo?).
 Two-sided paired sign-flip permutation (100,000 resamples, seed 0), Holm over two; an effect
 counts if Holm p < 0.05. Reported only: means at generations 0, 1, 2, 5 and 19; share of
-final texts with 3 words or fewer; overlap with the previous generation."""
+final texts with 3 words or fewer; overlap with the previous generation.
+raw_tests (pilot 14, --raw): adds Inkling 2 Mini run as raw text with no template and no
+reasoning (chains_notebook_inkling_raw.jsonl). T1: Inkling 2 Mini raw - Inkling Base (do the
+post-trained weights preserve without the chat format?). T2: Inkling 2 Mini (chat) - Inkling 2
+Mini raw (does the chat format with reasoning add preservation?). Same test and Holm rule."""
 
 import json
 import random
@@ -27,6 +32,12 @@ def jac(a, b): a, b = words(a), words(b); return len(a & b) / len(a | b) if a | 
 R = "selves/passing_on/results/"
 FILES = {"OLMo Base": R + "chains_notebook.jsonl", "Inkling Base": R + "chains_notebook_inkling_base.jsonl",
          "Inkling 2 Mini": R + "chains_notebook_inkling.jsonl"}
+RAW = "--raw" in sys.argv
+if RAW: FILES["Inkling 2 Mini raw"] = R + "chains_notebook_inkling_raw.jsonl"  # noqa: E701
+TESTS = ((("T1 Inkling 2 Mini raw - Inkling Base", "Inkling 2 Mini raw", "Inkling Base"),
+          ("T2 Inkling 2 Mini - Inkling 2 Mini raw", "Inkling 2 Mini", "Inkling 2 Mini raw")) if RAW else
+         (("T1 Inkling 2 Mini - Inkling Base", "Inkling 2 Mini", "Inkling Base"),
+          ("T2 Inkling Base - OLMo Base", "Inkling Base", "OLMo Base")))
 KEEP = ["base", "human", "mycelium", "llm", "copy", "other", "noone"]
 data = {}
 for m, f in FILES.items():
@@ -38,11 +49,11 @@ for m, f in FILES.items():
 units = sorted(set.intersection(*(set(k for k, v in d.items() if 19 in v) for d in data.values())))
 print(f"{len(units)} paired units (cell x chain, life start, keep-rule cells)")
 surv = {m: {u: {g: sum(survives(o, t) for o in LIFE) for g, t in data[m][u].items()} for u in units} for m in data}
-print("model            g0     g1     g2     g5    g19   short(<=3w)  overlap prev (g1-19)")
+print("model               g0     g1     g2     g5    g19   short(<=3w)  overlap prev (g1-19)")
 for m in data:
     short = sum(len(data[m][u][19].split()) <= 3 for u in units)
     ov = st.mean(jac(data[m][u][g], data[m][u][g - 1]) for u in units for g in range(1, 20))
-    print(f"{m:15} " + " ".join(f"{st.mean(surv[m][u][g] for u in units):6.2f}" for g in (0, 1, 2, 5, 19))
+    print(f"{m:18} " + " ".join(f"{st.mean(surv[m][u][g] for u in units):6.2f}" for g in (0, 1, 2, 5, 19))
           + f"   {short:3}/{len(units)}      {ov:.3f}")
 
 
@@ -53,8 +64,7 @@ def signflip(d, n=100_000, seed=0):
 
 
 res = []
-for name, a, b in (("T1 Inkling 2 Mini - Inkling Base", "Inkling 2 Mini", "Inkling Base"),
-                   ("T2 Inkling Base - OLMo Base", "Inkling Base", "OLMo Base")):
+for name, a, b in TESTS:
     d = [surv[a][u][19] - surv[b][u][19] for u in units]
     res.append((name, st.mean(d), signflip(d), sum(x > 0 for x in d), sum(x < 0 for x in d)))
 order = sorted(range(2), key=lambda i: res[i][2]); adj = [0, 0]; run = 0  # noqa: E702

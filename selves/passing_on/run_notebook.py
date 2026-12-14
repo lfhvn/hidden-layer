@@ -22,9 +22,10 @@ from selves.passing_on.run import CELLS, IDENTITY, LIFE  # noqa: E402
 
 ALL = None
 MODELS = {"base": "allenai/Olmo-3-1025-7B", "instruct": "allenai/Olmo-3-7B-Instruct",
-          "inkling_base": "thinkingmachines/Inkling-2-Mini-Base"}
+          "inkling_base": "thinkingmachines/Inkling-2-Mini-Base",
+          "inkling_raw": "pipenetwork/Inkling-2-Mini-MLX-bf16"}
 # mlx-lm's Inkling chat-template module fails on the base tokenizer; raw text never uses a template.
-TOKCFG = {"inkling_base": {"chat_template": "{{ messages[0]['content'] }}"}}
+TOKCFG = {k: {"chat_template": "{{ messages[0]['content'] }}"} for k in ("inkling_base", "inkling_raw")}
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--chains", type=int, default=5)
