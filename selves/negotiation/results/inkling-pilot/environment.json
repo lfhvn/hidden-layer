@@ -1,0 +1,13 @@
+{
+  "runner_python": "3.14.0",
+  "machine": "arm64",
+  "packages": {
+    "mlx-lm": "0.32.3.dev28+ge2b5bbd3b",
+    "mlx": "0.32.4"
+  },
+  "cached_model_ref": "795acb02dcc72fc3714eb723e2bb4dff76a7a94e",
+  "server": "existing shared local server, port 8080, decode/prompt concurrency 4",
+  "server_wrapper_sha256": "497029745af1751194d30d5b5080a41f5cfb440c2403f64b829dbdcfb8011f91",
+  "other_active_experiment": "Passing On power run",
+  "server_owned_by_this_task": false
+}

@@ -1,0 +1,11 @@
+{
+  "model": "pipenetwork/Inkling-2-Mini-MLX-bf16",
+  "model_cache_revision": "795acb02dcc72fc3714eb723e2bb4dff76a7a94e",
+  "mlx_lm": "0.32.3.dev28+ge2b5bbd3b",
+  "mlx": "0.32.4",
+  "runner_python": "3.14.0",
+  "machine": "arm64",
+  "server_host": "127.0.0.1",
+  "server_port": 8080,
+  "offline_model_cache": true
+}

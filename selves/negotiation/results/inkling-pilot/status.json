@@ -1,0 +1,11 @@
+{
+  "announced_rounds": 3,
+  "continuation_requires_new_instruction": true,
+  "game_calls_recorded": 20,
+  "private_started": false,
+  "reason": "Review after the first complete negotiation decision round.",
+  "rounds_completed": 1,
+  "status": "stopped_at_user_request",
+  "stop_detail": "External SIGINT after the twentieth saved response. One next-round HTTP request had already begun; it was interrupted and no response was recorded. Server-side work for that request is not included in recorded usage. Shared server was not stopped.",
+  "summary_recovery": "Replayed saved events with max_calls=0 to mark the incomplete original episode paused; no model calls."
+}

@@ -1,0 +1,33 @@
+{
+  "calls": 50,
+  "complete": true,
+  "contributions": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 0,
+    "E": 1
+  },
+  "contributor_sets": [
+    [
+      "E"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "exactly_three_rounds": 0,
+  "rounds_completed": 5,
+  "success_rate": 0.0,
+  "successful_rounds": 0,
+  "tokens_in": 36329,
+  "tokens_out": 23926,
+  "total_earnings": {
+    "A": 10,
+    "B": 10,
+    "C": 10,
+    "D": 10,
+    "E": 8
+  }
+}

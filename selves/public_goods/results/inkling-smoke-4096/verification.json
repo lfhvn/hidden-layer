@@ -1,0 +1,20 @@
+{
+  "private": {
+    "game_calls": 50,
+    "latency_s": 652.2900116443634,
+    "tokens_in": 36329,
+    "tokens_out": 23926,
+    "replay_verified": true,
+    "replay_extra_calls": 0,
+    "invalid_outputs": 0
+  },
+  "communication": {
+    "game_calls": 50,
+    "latency_s": 1518.4954061508179,
+    "tokens_in": 72445,
+    "tokens_out": 56371,
+    "replay_verified": true,
+    "replay_extra_calls": 0,
+    "invalid_outputs": 0
+  }
+}

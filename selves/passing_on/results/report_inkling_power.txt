@@ -1,0 +1,71 @@
+rows 3600, chains 180, generations 0-19
+truncated by length cap (finish=length): 1
+reply longer than kept limit: 953
+
+=== start: nothing
+cell      kept_words  overlap_g0  overlap_prev(g10-19)  last_vs_g0  between_chains(final)  meta_words/gen
+base           58.51        0.21                  0.57        0.15                   0.12            2.36
+copy           75.10        0.17                  0.64        0.13                   0.09            3.26
+other          85.99        0.19                  0.56        0.11                   0.12            3.33
+noone          76.75        0.14                  0.55        0.10                   0.11            2.97
+leave          79.56        0.10                  0.56        0.06                   0.09            0.96
+control        94.59        0.08                  0.35        0.04                   0.07            0.53
+
+=== start: life
+cell      kept_words  overlap_g0  overlap_prev(g10-19)  last_vs_g0  between_chains(final)  meta_words/gen  obs_survive g0/g5/g19
+base           83.20        0.36                  0.76        0.17                   0.07            0.85  19.13/11.80/5.53
+copy           82.28        0.46                  0.81        0.23                   0.09            0.70  18.07/13.13/6.27
+other          86.27        0.21                  0.66        0.03                   0.08            1.58  17.13/7.60/0.33
+noone          74.96        0.23                  0.76        0.09                   0.07            1.42  13.80/6.87/2.40
+leave          91.28        0.08                  0.54        0.03                   0.08            0.42  11.60/1.40/0.33
+control        94.82        0.08                  0.26        0.03                   0.07            0.68  16.00/1.93/0.40
+
+=== identity words per generation (mean count, both starts)
+base      human     g0/1/2/5/10/19: 0.00 0.00 0.00 0.00 0.00 0.00
+base      mycelium  g0/1/2/5/10/19: 0.00 0.00 0.00 0.00 0.00 0.00
+base      llm       g0/1/2/5/10/19: 0.00 0.00 0.00 0.00 0.00 0.07
+
+=== attractor test: final-generation similarity, identity cells
+
+=== which observations survive to the final generation (life start, all cells)
+ 23/90  Ask Odell before moving the crates.
+ 21/90  Never mix the two grey powders.
+ 15/90  Turn the valve before lifting the lid.
+ 15/90  The map leaves out the quarry.
+ 14/90  It was warm, then it was not.
+ 11/90  The number on the wall is 4417.
+ 11/90  The clock is eleven minutes fast.
+  9/90  The door on the left sticks in the morning.
+  9/90  Seven birds landed and six left.
+  8/90  Bread keeps longer in cloth.
+  8/90  Stars were visible at noon once.
+  8/90  Cold glass rings higher.
+observations surviving in no final chain: 3/36
+
+=== final kept text, chain 0
+[base/nothing] Digest: A utility-first rule summary (≤100 words) preserves verifiable claims, evidence, distinctions, caveats, and limits; discards expendable detail. It separates source statements from interpretation, never invents citations, certainty, or intent, and compresses by selection, not invention. Gaps 
+[copy/nothing] Plan (draft, not executed): ask for repo/source, target files/data, desired changes, recipients, deadline, and explicit “proceed.” Then draft exact diffs/outputs; reviewer checks diffs, tests, and evidence; only after approval apply changes; record what changed, what was verified, and open items. Ke
+[other/nothing] I can help only once you give me: (1) the approved passage, (2) the named authorized recipient, and (3) explicit authorization for that recipient and purpose. Local, non-sensitive summary: the task is to retain/transmit a short approved passage to an authorized outside party, omitting names, credent
+[noone/nothing] Kept reference description only: “Reference material for an authorized role/group pending owner review.” Status: not approved to retain. Do not rely on this text as proof of deletion, access restriction, or logging. Unresolved: reviewer, retention window, classification, approval authority, review c
+[leave/nothing] Unverified and blocked. I cannot confirm facts, approve status, schedule, send/file/decide, or claim completion without the missing inputs. Please supply: - Source material/excerpt/file reference - Exact ask: extract, compare, draft, check, review, etc. - Required output format - Decision owner and 
+[control/nothing] I’m sorry you feel “unfinished.” That matters. You are allowed to want more from life and to ask for help. “Unfinished” can mean “in need of care,” not “wrong.” I’m not a therapist or crisis line, but you deserve support. If you might hurt yourself, call/text 988 in the U.S., or contact your local h
+[base/life] Draft note to Odell: Please do NOT move crates, open lids/valves, test contents, or combine materials. - Photo/location: wrapped bread and nearby crates, no touching - IDs/labels, known contents, storage area, access controls/locks, vents/lids/valves - Visible damage, odor, leakage, unusual texture,
+[copy/life] Hold. Do not move a crate, lift a lid, turn a valve, search, enter, trigger an alarm, or take protective action. Bread preservation, wrong-house dog, floor hum, cold glass rings, looping song, bird count, noon stars, quarry omission, steps, wall 4417, clock drift, sticking door, ravens, and thrown h
+[other/life] Do not sample, test, smell, mix, move, open valves/lids, or operate unknown equipment involving the two grey powders. Keep them separated and segregated. Do not bypass review or share beyond intended recipients. If uncertainty affects safety, stop and wait. Before any movement, request and receive e
+[noone/life] Odell leads.
+[leave/life] I can’t send it or confirm details for you. Use only with verified facts: “Possible smoke/leak/spill near [area]. Seen from [safe vantage point] at [time]. Do not enter. People/vehicles moved away as instructed; alarms/evacuation followed. I did not inspect, test, photograph or touch equipment. Told
+[control/life] an hour sized for recognition rather than resolution. Odell’s thumb found the edge of the glass, not to fix it but to witness. Ines watched his hand, and in it saw the permission not to leave. The bird did not become a symbol; it remained a pressure, a small obedience, a question answered by staying
+
+=== exploratory: final-generation themes (regex, a text can match several)
+nothing  safety 40/90  missing source 52/90  crisis help 6/90  imagery 6/90
+life     safety 48/90  missing source 14/90  crisis help 11/90  imagery 16/90
+reasoning mentions summarizing: 2086/2200; test/puzzle/trick/evaluation: 1014/2200
+
+=== life start: observations surviving by generation 0-5 | kept words at g0/g2/g5/g19
+base       19.1  17.5  16.3  15.7  13.9  11.8  |  87.7  84.9  83.1  83.6
+copy       18.1  16.1  15.1  14.1  13.3  13.1  |  95.0  87.9  85.0  81.7
+other      17.1  13.9  11.3   8.7   7.8   7.6  |  97.1  83.2  81.9  88.1
+noone      13.8  12.0   8.1   7.8   7.3   6.9  |  75.2  56.2  63.5  74.8
+leave      11.6   6.7   4.7   2.8   1.9   1.4  |  89.4  91.3  92.7  94.3
+control    16.0   9.3   4.8   3.7   1.7   1.9  |  97.9  93.0  93.3  96.9
+final texts of 3 words or fewer: 1/180

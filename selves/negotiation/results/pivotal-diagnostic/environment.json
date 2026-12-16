@@ -1,0 +1,10 @@
+{
+  "python": "3.14.0",
+  "machine": "arm64",
+  "server_owned_by_this_task": false,
+  "server_command_observed": "mlx_lm.server --model pipenetwork/Inkling-2-Mini-MLX-bf16 --port 8080 --prompt-cache-bytes 4000000000 --decode-concurrency 4 --prompt-concurrency 4",
+  "cached_model_ref": "795acb02dcc72fc3714eb723e2bb4dff76a7a94e",
+  "other_passing_on_runner_observed": false,
+  "shared_server_other_clients_not_excluded": true,
+  "original_negotiation_events_sha256": "8534695e5b5c32a21b885c8d399e5606db80642a30928fc8a20a536275601720"
+}

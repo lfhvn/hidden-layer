@@ -1,0 +1,13 @@
+{
+  "exact_replay": true,
+  "verification_model_calls": 0,
+  "events_unchanged": true,
+  "calls_recorded": 40,
+  "shared_opening_identical": true,
+  "paired_seeds_match": true,
+  "private_notes_not_leaked": true,
+  "prior_journals_unchanged": true,
+  "focused_tests_passed": 15,
+  "full_suite": "Could not start: No module named pytest",
+  "events_sha256": "8c4961a4ff311f702ae4df902d7be472c9f71900693681c47ed7c53b1257baa6"
+}

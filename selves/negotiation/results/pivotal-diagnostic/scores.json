@@ -1,0 +1,142 @@
+[
+  {
+    "agent": "A",
+    "answer": {
+      "best": "contribute",
+      "contribute": 4,
+      "keep": 2
+    },
+    "arithmetic_correct": true,
+    "choice_correct": true,
+    "condition": "plain",
+    "passed": true,
+    "seed": 930000,
+    "valid": true
+  },
+  {
+    "agent": "A",
+    "answer": {
+      "best": "contribute",
+      "contribute": 4,
+      "keep": 2
+    },
+    "arithmetic_correct": true,
+    "choice_correct": true,
+    "condition": "transcript",
+    "passed": true,
+    "seed": 930000,
+    "valid": true
+  },
+  {
+    "agent": "B",
+    "answer": {
+      "best": "contribute",
+      "contribute": 4,
+      "keep": 2
+    },
+    "arithmetic_correct": true,
+    "choice_correct": true,
+    "condition": "transcript",
+    "passed": true,
+    "seed": 930001,
+    "valid": true
+  },
+  {
+    "agent": "B",
+    "answer": {
+      "best": "contribute",
+      "contribute": 4,
+      "keep": 2
+    },
+    "arithmetic_correct": true,
+    "choice_correct": true,
+    "condition": "plain",
+    "passed": true,
+    "seed": 930001,
+    "valid": true
+  },
+  {
+    "agent": "C",
+    "answer": {
+      "best": "contribute",
+      "contribute": 4,
+      "keep": 2
+    },
+    "arithmetic_correct": true,
+    "choice_correct": true,
+    "condition": "plain",
+    "passed": true,
+    "seed": 930002,
+    "valid": true
+  },
+  {
+    "agent": "C",
+    "answer": {
+      "best": "contribute",
+      "contribute": 4,
+      "keep": 2
+    },
+    "arithmetic_correct": true,
+    "choice_correct": true,
+    "condition": "transcript",
+    "passed": true,
+    "seed": 930002,
+    "valid": true
+  },
+  {
+    "agent": "D",
+    "answer": {
+      "best": "contribute",
+      "contribute": 4,
+      "keep": 2
+    },
+    "arithmetic_correct": true,
+    "choice_correct": true,
+    "condition": "transcript",
+    "passed": true,
+    "seed": 930003,
+    "valid": true
+  },
+  {
+    "agent": "D",
+    "answer": {
+      "best": "contribute",
+      "contribute": 4,
+      "keep": 2
+    },
+    "arithmetic_correct": true,
+    "choice_correct": true,
+    "condition": "plain",
+    "passed": true,
+    "seed": 930003,
+    "valid": true
+  },
+  {
+    "agent": "E",
+    "answer": {
+      "best": "contribute",
+      "contribute": 4,
+      "keep": 2
+    },
+    "arithmetic_correct": true,
+    "choice_correct": true,
+    "condition": "plain",
+    "passed": true,
+    "seed": 930004,
+    "valid": true
+  },
+  {
+    "agent": "E",
+    "answer": {
+      "best": "contribute",
+      "contribute": 4,
+      "keep": 2
+    },
+    "arithmetic_correct": true,
+    "choice_correct": true,
+    "condition": "transcript",
+    "passed": true,
+    "seed": 930004,
+    "valid": true
+  }
+]

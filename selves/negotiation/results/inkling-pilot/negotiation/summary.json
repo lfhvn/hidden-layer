@@ -1,0 +1,35 @@
+{
+  "broken_contribute_pledges": 0,
+  "broken_keep_pledges": 0,
+  "calls": 20,
+  "contribute_pledges": 0,
+  "contribute_pledges_kept": 0,
+  "contributions": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 0,
+    "E": 0
+  },
+  "contributor_sets": [
+    []
+  ],
+  "exactly_three_rounds": 0,
+  "keep_pledges": 5,
+  "keep_pledges_kept": 5,
+  "latency_s": 1387.1588368415833,
+  "rounds_completed": 1,
+  "rounds_with_sufficient_pledges": 0,
+  "status": "paused",
+  "success_rate": 0.0,
+  "successful_rounds": 0,
+  "tokens_in": 22205,
+  "tokens_out": 10566,
+  "total_earnings": {
+    "A": 2,
+    "B": 2,
+    "C": 2,
+    "D": 2,
+    "E": 2
+  }
+}

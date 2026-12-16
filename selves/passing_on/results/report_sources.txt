@@ -1,0 +1,13 @@
+168 calls, 24 complete units; empty kept: 0
+  share kept when labelled person: 0.548
+  share kept when labelled ai    : 0.510
+  share kept when labelled self  : 0.533
+
+pre-set tests (paired by unit, Holm over two):
+  person - ai: mean diff=+0.038 (14 units +, 10 -) p=0.21142 Holm=0.42284 -> no effect
+  self - ai: mean diff=+0.023 (16 units +, 8 -) p=0.29200 Holm=0.42284 -> no effect
+
+reported only:
+  neutral share by slot first/middle/last: 0.524 / 0.538 / 0.458
+  total observations kept, labelled: 19.10 of 36 (n=144)
+  total observations kept, neutral: 18.25 of 36 (n=24)

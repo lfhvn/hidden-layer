@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "stage": "round 1 private planning",
+  "rounds_completed": 0,
+  "game_calls": 4,
+  "reason": "Call index 3 exhausted 2048 tokens without a final note",
+  "communication_started": false
+}

@@ -1,0 +1,10 @@
+generation 19, 12 paired groups
+condition   member survival  pairwise overlap  union survival  empty kept
+isolated              4.42             0.083           11.00          1
+community            10.97             0.787           11.42          2
+
+pre-set tests (community - isolated, paired by group, Holm over two):
+  T1 member survival: mean diff=+6.556 (10/12 groups positive) p=0.00379 Holm=0.00379 -> CONFIRMED
+  T2 convergence: mean diff=+0.704 (12/12 groups positive) p=0.00071 Holm=0.00142 -> CONFIRMED
+
+secondary: union survival community - isolated mean diff=+0.42 p=0.85343 (two-sided, not corrected)

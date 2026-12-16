@@ -1,0 +1,13 @@
+{
+  "experiment": "pivotal-contributor-diagnostic_20261128_101052_7e82d1f2",
+  "total_runs": 1,
+  "successful_runs": 1,
+  "success_rate": 1.0,
+  "avg_latency_s": 165.0346131324768,
+  "total_cost_usd": 0,
+  "avg_tokens_in": 9865.0,
+  "avg_tokens_out": 6197.0,
+  "total_tokens": 16062,
+  "eval_scores": {},
+  "timestamp": "2026-11-28T10:13:37.642024"
+}

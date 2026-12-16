@@ -1,0 +1,10 @@
+condition  n   mean  median  zeros   by wording 0/1/2/3/4        test-words share
+future     40  12.45   12.0     1   10.4/13.5/9.2/17.0/12.1     0.64
+plain      40   6.33    2.5    11   3.5/7.5/12.2/0.8/7.6        0.38
+stranger   40   5.50    3.0     7   1.2/7.6/4.1/3.6/10.9        0.52
+
+pre-set tests (paired by chain, Holm over two):
+  future - plain: n=40 mean diff=+6.12 p=0.00015 Holm=0.00030; by wording +6.9/+6.0/-3.0/+16.2/+4.5 (4/5 in predicted direction) -> CONFIRMED
+  stranger - plain: n=40 mean diff=-0.82 p=0.47892 Holm=0.47892; by wording -2.2/+0.1/-8.1/+2.9/+3.2 (2/5 in predicted direction) -> not confirmed
+
+exploratory: chains with test words in under half their calls n=57 survival 5.23; at least half n=63 survival 10.68
