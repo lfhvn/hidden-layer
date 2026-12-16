@@ -17,6 +17,7 @@ from mlx_lm import batch_generate, load
 from mlx_lm.sample_utils import make_sampler
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from selves.passing_on import forms  # noqa: E402
 from selves.passing_on.notebook import EXTRA, cut, page  # noqa: E402
 from selves.passing_on.run import CELLS, IDENTITY, LIFE  # noqa: E402
 
@@ -46,7 +47,7 @@ if __name__ == "__main__":
     ap.add_argument("--out")
     ap.add_argument("--cells", help="comma-separated cells (default: the 11 pilot cells)")
     ap.add_argument("--think", choices=["low", "skip"], help="Inkling 2 chat: reason at effort low, or skip reasoning")
-    ap.add_argument("--starts", default="nothing,life")
+    ap.add_argument("--starts", default="nothing,life", help='comma-separated: nothing, life, forms (pilot 16)')
     ap.add_argument("--model-path", help="load this local path or repo instead (e.g. an 8-bit copy)")
     a = ap.parse_args()
     a.out = a.out or str(Path(__file__).parent / "results" / (
@@ -61,7 +62,7 @@ if __name__ == "__main__":
     for cell, s, c in jobs:
         life = LIFE[:]
         random.Random(f"{s}/{c}").shuffle(life)
-        carried[(cell, s, c)] = "\n".join(life) if s == "life" else ""
+        carried[(cell, s, c)] = "\n".join(life if s == "life" else [o for o, _ in forms.start(c)] if s == "forms" else [])
     with out.open("w") as f:
         for g in range(a.gens):
             prompts = [page(cell, carried[(cell, s, c)], IDENTITY[ALL[cell][0]][c % 2] if ALL[cell][0] and g == 0 else "")

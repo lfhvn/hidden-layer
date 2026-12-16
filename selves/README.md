@@ -921,6 +921,38 @@ unchanged. All 1,400 generations ran. Survival of 36 observations, mean over the
 - Correction (Dec 15): this section first said that chains without reasoning "compress" the page
   and that chains with reasoning keep "the full 100 words". Neither holds up against the counts above.
 
+## Passing On, what kind of line lasts? (pilot 16)
+**Question:** in pilot 15, chains without reasoning shed lines, and three instruction-like lines
+made up 43% of what was left. Those lines were picked out after seeing the data, and differ from
+the rest in topic and wording. Do useful lines (instructions, warnings) outlast personal
+experiences when the topic is held constant, and does skipping reasoning widen the difference?
+- **Material** (`forms.py`): 24 topics, each written four ways. Instruction "Close the valve beside
+  the old boiler."; warning "The valve beside the old boiler scalds."; fact "The valve beside the
+  old boiler squeaks."; experience "I painted the valve beside our boiler." Every line has 7 words
+  and 4 content words, 3 of them shared by all four forms. A page holds 6 lines of each form; forms
+  rotate over topics with the chain number, so each topic appears in each form equally often.
+- Official Inkling 2 Mini, plain notebook page (no identity, no reader), 100 words, 20 generations,
+  96 chains, temperature 1.0. Three conditions on the same 96 pages: reasoning skipped, low
+  reasoning (both as in pilot 15), raw text.
+- **Pre-set tests** (`forms_tests.py`), unit = chain, gap = survival of useful lines − survival of
+  experiences. **T1** gap with reasoning skipped, averaged over generations 0-19. **T2** the same
+  with low reasoning. **T3** gap in the share of present lines lost per hand-off (experiences −
+  useful), skipped − low. **T4** gap at generation 0, skipped − raw. Two-sided sign-flip (100,000
+  resamples, seed 0), Holm over four, effect if Holm p < 0.05.
+- **Predictions:** all four positive. T1 or T2 at zero or negative → usefulness is not what kept
+  pilot 15's three lines. T3 zero → reasoning doesn't change which kind is lost. T4 zero → the
+  preference doesn't come with the assistant format.
+- Reported only: each form separately (if facts are lost like experiences, the split is useful vs
+  not; if facts last like instructions, it is first person that is lost), and whether a surviving
+  line keeps the word that marks its form.
+- Why T3 is per hand-off: in pilot 15 the absolute gap at generation 19 was larger with reasoning
+  (90% vs 34%) than without (23% vs 3%), because almost nothing survives without it.
+- Smoke test (4 chains, 3 generations per condition, not in the data): ran as intended. Chains
+  varied widely, so the number was raised from 48 to 96 before the run. One chain without
+  reasoning rewrote experiences as orders ("Visit the horse."), so the own-word count was added.
+- Limits: one model, one page frame. The danger in a warning rests on a single verb. Experiences
+  say "I" and "our" where the other forms say "the old".
+
 ## Commons: enacted consequences (feasibility pilot)
 
 Four seeded agents share renewable patches, spend energy on each turn, and can
