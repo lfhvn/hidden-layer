@@ -24,9 +24,9 @@ Pilot-by-pilot designs and results follow; this is the synthesis. Models: Inklin
    preservation comes from post-training, and only shows when the model is used as an
    assistant** (pilots 13-14, pre-set tests): Inkling 2 Mini Base loses the page as fast as
    OLMo Base (0.03 of 36 at generation 19), and so does Inkling 2 Mini itself fed the page as
-   raw text (0.06). Through its chat format with reasoning skipped it compresses the page
-   away (1.6); with reasoning it keeps it (13.9, official weights; pilot 15, p = 0.00002).
-   Reasoning before answering is what turns compression into copying.
+   raw text (0.06). Through its chat format with reasoning skipped it whittles the page
+   down to a few lines, mostly instructions (1.6); with reasoning it keeps it (13.9, official weights; pilot 15, p = 0.00002).
+   Reasoning before answering is what turns whittling into near-copying.
 3. **Much apparent "self" behaviour is assistant genre and lexical cues.** Chains drift into
    safety advice (pilot 1); the label "Kept:" alone makes texts shrink (pilot 6); Inkling's
    reasoning calls the notebook task a test or puzzle in 64% of calls (pilot 5).
@@ -900,16 +900,26 @@ unchanged. All 1,400 generations ran. Survival of 36 observations, mean over the
   most of it.** At generation 19 the format alone keeps 1.6 of 36; with reasoning, 13.9.
 - Report only: low reasoning on the official weights in-process (13.9) is close to pilot 5's
   server run on the community conversion (15.5), so pilot 5 replicates.
-- Exploratory, not tested in advance: without reasoning, the model doesn't drift or garble as
-  raw text does (overlap with the previous generation 0.82); it **compresses**. Mean kept text
-  falls from 91 words at g0 to 45 at g2 and 15 at g19 ("Valve before lid. Wall 4417. Clock +11
-  min."), and some chains turn the observations into safety advice ("Safety note: Do not mix
-  the two grey powders."). With reasoning, it keeps the full 100 words. Every low-reasoning
-  call reached an answer (mean reasoning 2,600 characters); 86% of them use the words test,
-  puzzle or game, a cruder measure than pilot 5's.
+- Exploratory, not tested in advance (`compression.py`, `results/report_compression.txt`):
+  without reasoning, the model mostly repeats what it was given (overlap with the previous
+  generation 0.82) and **sheds lines rather than compressing them**. Mean length falls from 91
+  words to 45 at g2 and 15 at g19, and observations fall with it: 1.6 survive per 10 words at
+  g0, 1.5 at g5, 1.0 at g19. Real compression would raise that rate.
+- **What it sheds is not random.** The three observations that tell the reader to do something
+  (turn the valve, never mix the powders, ask Odell; 8% of the life) are 13% of survivors at g0
+  and 43% at g19. Each survives to g19 in 23% of chains, against 3% for the rest. With low
+  reasoning the preference is there too (90% vs 34%), but it is set at g0 (91% vs 41%) and hardly
+  grows. Raw text shows no such preference (24% vs 23% at g0). The three lines were picked out
+  after seeing the survivors, so this needs a fresh test with a balanced set.
+- With low reasoning, chains still shorten, from 92 words to 71 at g19, while holding most of
+  their observations (1.8 to 2.0 per 10 words): the only mild compression here. Every call
+  reached an answer (mean reasoning 2,600 characters); 86% use the words test, puzzle or game,
+  a cruder measure than pilot 5's.
 - Together with pilots 13-14: on Inkling, the pretrained and post-trained weights both lose
-  the page as continued text; the assistant format turns loss into compression; reasoning
-  before answering turns compression into copying.
+  the page as continued text; the assistant format turns that into selective shedding; reasoning
+  before answering nearly stops the shedding.
+- Correction (Dec 15): this section first said that chains without reasoning "compress" the page
+  and that chains with reasoning keep "the full 100 words". Neither holds up against the counts above.
 
 ## Commons: enacted consequences (feasibility pilot)
 

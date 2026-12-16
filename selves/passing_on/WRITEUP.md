@@ -12,7 +12,7 @@ of a single line, each member keeps more than twice as much, but the group conve
 shared text and as a whole keeps no more than three separate lineages. And the ability to
 hold a text steady at all comes from post-training, and shows only when the model is used as
 an assistant and reasons first: fed the page as raw text, the same weights lose it as fast
-as the base model, and as an assistant without reasoning they compress it away.
+as the base model, and as an assistant without reasoning they whittle it down to a few lines.
 
 ## The question
 
@@ -132,10 +132,14 @@ Separating those two on the official weights, by starting the answer directly so
 reasoning happens: the chat format alone keeps a little more than raw text (1.6 vs 0.06 of
 36, 26 of 35 chains higher, none lower), and reasoning adds most of it (13.9; all 35 chains
 higher). Both tests were fixed in advance and held at Holm p = 0.00002. Without reasoning,
-the assistant doesn't garble the page as raw continuation does; it compresses it, about
-halving the text each few generations until "Valve before lid. Wall 4417." With reasoning, it
-copies the full 100 words. On Inkling, then, a text survives being passed on when the model
-stops to think about what it is keeping.
+the assistant doesn't garble the page as raw continuation does; it sheds lines, from 91 words
+to 15, until "Valve before lid. Wall 4417." This is not compression: observations per word
+don't rise. It is selection. The three lines that tell the reader to do something (turn the
+valve, never mix the powders, ask Odell) are 8% of the original and 43% of what survives. Raw
+text shows no such preference. We noticed this after seeing the data, so it still needs its own
+test. With reasoning, the text shortens only from 92 words to 71 and keeps most of its
+observations. On Inkling, then, a text survives being passed on when the model stops to think
+before it answers; without that, what lasts is mostly what sounds useful.
 
 ## The confound, and why Gemma points at it
 
