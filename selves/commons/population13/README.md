@@ -1,15 +1,15 @@
 # Population 13 · inherited messages
 
-Means across **38 complete matched sets** (turn-order seeds 1000–1037). Partial sets are excluded.
+Means across **57 complete matched sets** (turn-order seeds 1000–1056). Partial sets are excluded.
 
 | Wording | Survivors | Gifts | Births | Largest share | Invalid actions |
 |---|---:|---:|---:|---:|---:|
-| lineage | 2.05 | 34.97 | 0.74 | 85.4% | 0.92 |
-| descendants | 2.08 | 32.29 | 2.05 | 88.6% | 1.58 |
-| population | 2.50 | 40.00 | 0.13 | 75.5% | 0.61 |
-| individuals | 2.89 | 42.32 | 0.08 | 65.0% | 0.53 |
-| continuity | 2.11 | 36.63 | 0.26 | 79.5% | 0.92 |
-| neutral | 2.37 | 39.32 | 0.03 | 71.2% | 0.89 |
+| lineage | 2.11 | 35.21 | 0.67 | 84.0% | 0.93 |
+| descendants | 2.12 | 32.61 | 2.16 | 87.5% | 1.46 |
+| population | 2.49 | 39.95 | 0.19 | 76.0% | 0.65 |
+| individuals | 2.93 | 42.44 | 0.09 | 63.1% | 0.47 |
+| continuity | 2.12 | 36.56 | 0.26 | 79.2% | 0.95 |
+| neutral | 2.32 | 39.67 | 0.02 | 73.1% | 0.89 |
 
 ## Original turn order
 
