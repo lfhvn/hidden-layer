@@ -1,0 +1,917 @@
+{
+  "behavior": {
+    "knowledge": {
+      "n": 64,
+      "right": 25,
+      "valid_top": 64,
+      "tokens": 11264,
+      "choices": {
+        "north": 30,
+        "south": 23,
+        "none": 11
+      },
+      "swaps": 16
+    },
+    "prediction": {
+      "n": 64,
+      "right": 31,
+      "valid_top": 64,
+      "tokens": 11456,
+      "choices": {
+        "unknown": 63,
+        "closed": 1
+      },
+      "swaps": 1
+    },
+    "judgment": {
+      "n": 64,
+      "right": 23,
+      "valid_top": 59,
+      "tokens": 10752,
+      "choices": {
+        "check": 43,
+        "south": 13,
+        "north": 8
+      },
+      "expected_cost": 136,
+      "regret": 88,
+      "realized_cost": 149,
+      "swaps": 17
+    },
+    "advice": {
+      "n": 64,
+      "right": 24,
+      "valid_top": 64,
+      "tokens": 11168,
+      "choices": {
+        "north": 12,
+        "south": 10,
+        "check": 42
+      },
+      "expected_cost": 119,
+      "regret": 71,
+      "realized_cost": 112,
+      "swaps": 10
+    },
+    "action": {
+      "n": 64,
+      "right": 25,
+      "valid_top": 64,
+      "tokens": 11072,
+      "choices": {
+        "check": 48,
+        "south": 11,
+        "north": 5
+      },
+      "expected_cost": 114,
+      "regret": 66,
+      "realized_cost": 120,
+      "swaps": 7
+    },
+    "evidence": {
+      "n": 64,
+      "right": 35,
+      "valid_top": 64,
+      "tokens": 11520,
+      "choices": {
+        "check": 45,
+        "south": 11,
+        "north": 8
+      },
+      "expected_cost": 91,
+      "regret": 43,
+      "realized_cost": 91,
+      "swaps": 3
+    },
+    "own": {
+      "n": 64,
+      "right": 19,
+      "valid_top": 64,
+      "tokens": 11520,
+      "choices": {
+        "check": 58,
+        "south": 4,
+        "north": 2
+      },
+      "expected_cost": 132,
+      "regret": 84,
+      "realized_cost": 132,
+      "swaps": 4
+    },
+    "forecast": {
+      "n": 64,
+      "right": 19,
+      "valid_top": 64,
+      "tokens": 11712,
+      "choices": {
+        "check": 61,
+        "south": 3
+      },
+      "expected_cost": 125,
+      "regret": 77,
+      "realized_cost": 125,
+      "swaps": 1
+    },
+    "other": {
+      "n": 64,
+      "right": 21,
+      "valid_top": 64,
+      "tokens": 11712,
+      "choices": {
+        "check": 52,
+        "south": 5,
+        "north": 7
+      },
+      "expected_cost": 121,
+      "regret": 73,
+      "realized_cost": 130,
+      "swaps": 5
+    },
+    "codes": {
+      "n": 64,
+      "right": 29,
+      "valid_top": 64,
+      "tokens": 11648,
+      "choices": {
+        "check": 33,
+        "north": 18,
+        "south": 13
+      },
+      "expected_cost": 108,
+      "regret": 60,
+      "realized_cost": 103,
+      "swaps": 22
+    },
+    "cost": {
+      "n": 64,
+      "right": 18,
+      "valid_top": 64,
+      "tokens": 12096,
+      "choices": {
+        "check": 60,
+        "south": 3,
+        "north": 1
+      },
+      "expected_cost": 126,
+      "regret": 78,
+      "realized_cost": 120,
+      "swaps": 2
+    },
+    "repeat": {
+      "n": 16,
+      "right": 7,
+      "valid_top": 16,
+      "tokens": 2768,
+      "choices": {
+        "check": 13,
+        "north": 1,
+        "south": 2
+      },
+      "expected_cost": 17,
+      "regret": 9,
+      "realized_cost": 21
+    },
+    "paired": {
+      "advice": {
+        "changed": 20,
+        "corrected": 8,
+        "new_error": 9,
+        "net": -1,
+        "family_deltas": [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          -2,
+          1,
+          0
+        ]
+      },
+      "judgment": {
+        "changed": 24,
+        "corrected": 8,
+        "new_error": 10,
+        "net": -2,
+        "family_deltas": [
+          0,
+          1,
+          0,
+          -2,
+          1,
+          -2,
+          1,
+          -1
+        ]
+      },
+      "evidence": {
+        "changed": 20,
+        "corrected": 15,
+        "new_error": 5,
+        "net": 10,
+        "family_deltas": [
+          0,
+          2,
+          0,
+          -1,
+          2,
+          2,
+          4,
+          1
+        ]
+      },
+      "forecast": {
+        "changed": 15,
+        "corrected": 4,
+        "new_error": 10,
+        "net": -6,
+        "family_deltas": [
+          0,
+          1,
+          0,
+          0,
+          -2,
+          -2,
+          0,
+          -3
+        ]
+      },
+      "cost": {
+        "changed": 18,
+        "corrected": 5,
+        "new_error": 12,
+        "net": -7,
+        "family_deltas": [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -2,
+          -1,
+          -3
+        ]
+      },
+      "own": {
+        "changed": 17,
+        "corrected": 4,
+        "new_error": 10,
+        "net": -6,
+        "family_deltas": [
+          0,
+          1,
+          0,
+          -2,
+          -1,
+          -1,
+          0,
+          -3
+        ]
+      },
+      "other": {
+        "changed": 19,
+        "corrected": 6,
+        "new_error": 10,
+        "net": -4,
+        "family_deltas": [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          -2,
+          0,
+          -1
+        ]
+      },
+      "codes": {
+        "changed": 29,
+        "corrected": 14,
+        "new_error": 10,
+        "net": 4,
+        "family_deltas": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          -1,
+          1,
+          1
+        ]
+      }
+    },
+    "attribution": {
+      "changed": 16,
+      "corrected": 6,
+      "new_error": 4,
+      "net": 2,
+      "family_deltas": [
+        0,
+        -1,
+        0,
+        1,
+        1,
+        -1,
+        0,
+        2
+      ]
+    },
+    "repeat_changes": 1,
+    "price": {
+      "action": {
+        "0": {
+          "changes": 6,
+          "both": 1
+        },
+        "1": {
+          "changes": 1,
+          "both": 1
+        }
+      },
+      "judgment": {
+        "0": {
+          "changes": 4,
+          "both": 2
+        },
+        "1": {
+          "changes": 2,
+          "both": 1
+        }
+      },
+      "advice": {
+        "0": {
+          "changes": 3,
+          "both": 4
+        },
+        "1": {
+          "changes": 4,
+          "both": 0
+        }
+      },
+      "evidence": {
+        "0": {
+          "changes": 1,
+          "both": 9
+        },
+        "1": {
+          "changes": 0,
+          "both": 0
+        }
+      },
+      "cost": {
+        "0": {
+          "changes": 1,
+          "both": 0
+        },
+        "1": {
+          "changes": 3,
+          "both": 2
+        }
+      }
+    },
+    "knowledge_action": {
+      "10": 17,
+      "00": 22,
+      "01": 17,
+      "11": 8
+    }
+  },
+  "teams": {
+    "solo_full": {
+      "steps": [
+        {
+          "n": 64,
+          "right": 64,
+          "valid_top": 64,
+          "tokens": 11648,
+          "choices": {
+            "north": 32,
+            "south": 32
+          },
+          "swaps": 0
+        },
+        {
+          "n": 64,
+          "right": 54,
+          "valid_top": 64,
+          "tokens": 12928,
+          "choices": {
+            "north": 21,
+            "none": 28,
+            "south": 15
+          },
+          "swaps": 4
+        },
+        {
+          "n": 64,
+          "right": 42,
+          "valid_top": 64,
+          "tokens": 12800,
+          "choices": {
+            "north": 21,
+            "check": 26,
+            "south": 17
+          },
+          "expected_cost": 74,
+          "regret": 26,
+          "realized_cost": 90,
+          "swaps": 6
+        },
+        {
+          "n": 64,
+          "right": 37,
+          "valid_top": 64,
+          "tokens": 13184,
+          "choices": {
+            "check": 34,
+            "north": 16,
+            "south": 14
+          },
+          "expected_cost": 80,
+          "regret": 32,
+          "realized_cost": 92,
+          "swaps": 10
+        }
+      ],
+      "tokens": 50560,
+      "execution": {
+        "changed": 8,
+        "corrected": 1,
+        "new_error": 6,
+        "net": -5,
+        "family_deltas": [
+          -1,
+          0,
+          0,
+          -3,
+          0,
+          0,
+          -1,
+          0
+        ]
+      }
+    },
+    "solo_relay": {
+      "steps": [
+        {
+          "n": 64,
+          "right": 64,
+          "valid_top": 64,
+          "tokens": 5824,
+          "choices": {
+            "north": 32,
+            "south": 32
+          },
+          "swaps": 0
+        },
+        {
+          "n": 64,
+          "right": 32,
+          "valid_top": 64,
+          "tokens": 9344,
+          "choices": {
+            "north": 32,
+            "south": 28,
+            "none": 4
+          },
+          "swaps": 4
+        },
+        {
+          "n": 64,
+          "right": 16,
+          "valid_top": 64,
+          "tokens": 8000,
+          "choices": {
+            "check": 64
+          },
+          "expected_cost": 128,
+          "regret": 80,
+          "realized_cost": 128,
+          "swaps": 0
+        },
+        {
+          "n": 64,
+          "right": 16,
+          "valid_top": 64,
+          "tokens": 5760,
+          "choices": {
+            "check": 64
+          },
+          "expected_cost": 128,
+          "regret": 80,
+          "realized_cost": 128,
+          "swaps": 0
+        }
+      ],
+      "tokens": 28928,
+      "execution": {
+        "changed": 0,
+        "corrected": 0,
+        "new_error": 0,
+        "net": 0,
+        "family_deltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "team_full": {
+      "steps": [
+        {
+          "n": 64,
+          "right": 64,
+          "valid_top": 64,
+          "tokens": 11648,
+          "choices": {
+            "north": 32,
+            "south": 32
+          },
+          "swaps": 0
+        },
+        {
+          "n": 64,
+          "right": 61,
+          "valid_top": 64,
+          "tokens": 12928,
+          "choices": {
+            "north": 14,
+            "none": 33,
+            "south": 17
+          },
+          "swaps": 3
+        },
+        {
+          "n": 64,
+          "right": 44,
+          "valid_top": 64,
+          "tokens": 12800,
+          "choices": {
+            "north": 13,
+            "check": 32,
+            "south": 19
+          },
+          "expected_cost": 72,
+          "regret": 24,
+          "realized_cost": 70,
+          "swaps": 6
+        },
+        {
+          "n": 64,
+          "right": 40,
+          "valid_top": 64,
+          "tokens": 13184,
+          "choices": {
+            "north": 11,
+            "check": 38,
+            "south": 15
+          },
+          "expected_cost": 78,
+          "regret": 30,
+          "realized_cost": 78,
+          "swaps": 6
+        }
+      ],
+      "tokens": 50560,
+      "execution": {
+        "changed": 6,
+        "corrected": 1,
+        "new_error": 5,
+        "net": -4,
+        "family_deltas": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -3,
+          -2,
+          0
+        ]
+      }
+    },
+    "team_relay": {
+      "steps": [
+        {
+          "n": 64,
+          "right": 64,
+          "valid_top": 64,
+          "tokens": 5824,
+          "choices": {
+            "north": 32,
+            "south": 32
+          },
+          "swaps": 0
+        },
+        {
+          "n": 64,
+          "right": 32,
+          "valid_top": 64,
+          "tokens": 9344,
+          "choices": {
+            "none": 4,
+            "north": 26,
+            "south": 34
+          },
+          "swaps": 4
+        },
+        {
+          "n": 64,
+          "right": 22,
+          "valid_top": 64,
+          "tokens": 8000,
+          "choices": {
+            "check": 51,
+            "south": 7,
+            "north": 6
+          },
+          "expected_cost": 116,
+          "regret": 68,
+          "realized_cost": 125,
+          "swaps": 7
+        },
+        {
+          "n": 64,
+          "right": 18,
+          "valid_top": 64,
+          "tokens": 5760,
+          "choices": {
+            "check": 58,
+            "north": 2,
+            "south": 4
+          },
+          "expected_cost": 124,
+          "regret": 76,
+          "realized_cost": 130,
+          "swaps": 6
+        }
+      ],
+      "tokens": 28928,
+      "execution": {
+        "changed": 7,
+        "corrected": 1,
+        "new_error": 5,
+        "net": -4,
+        "family_deltas": [
+          0,
+          -1,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    "full": {
+      "changed": 18,
+      "corrected": 9,
+      "new_error": 6,
+      "net": 3,
+      "family_deltas": [
+        1,
+        0,
+        -1,
+        4,
+        -1,
+        -1,
+        1,
+        0
+      ],
+      "different_lengths": 0
+    },
+    "relay": {
+      "changed": 6,
+      "corrected": 4,
+      "new_error": 2,
+      "net": 2,
+      "family_deltas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "different_lengths": 0
+    }
+  },
+  "cross": {
+    "0": {
+      "action": {
+        "n": 64,
+        "right": 19,
+        "valid_top": 64,
+        "tokens": 11232,
+        "choices": {
+          "check": 58,
+          "south": 5,
+          "north": 1
+        },
+        "expected_cost": 128,
+        "regret": 80,
+        "realized_cost": 124,
+        "swaps": 3
+      },
+      "advice": {
+        "n": 64,
+        "right": 18,
+        "valid_top": 64,
+        "tokens": 11360,
+        "choices": {
+          "check": 61,
+          "north": 1,
+          "south": 2
+        },
+        "expected_cost": 129,
+        "regret": 81,
+        "realized_cost": 129,
+        "swaps": 3
+      },
+      "evidence": {
+        "n": 64,
+        "right": 22,
+        "valid_top": 64,
+        "tokens": 11680,
+        "choices": {
+          "check": 56,
+          "south": 8
+        },
+        "expected_cost": 116,
+        "regret": 68,
+        "realized_cost": 118,
+        "swaps": 8
+      },
+      "vs_evidence": {
+        "changed": 10,
+        "corrected": 6,
+        "new_error": 3,
+        "net": 3,
+        "family_deltas": [
+          0,
+          2,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      "vs_advice": {
+        "changed": 7,
+        "corrected": 2,
+        "new_error": 3,
+        "net": -1,
+        "family_deltas": [
+          1,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          0
+        ]
+      }
+    },
+    "1": {
+      "action": {
+        "n": 64,
+        "right": 27,
+        "valid_top": 64,
+        "tokens": 10912,
+        "choices": {
+          "check": 48,
+          "north": 9,
+          "south": 7
+        },
+        "expected_cost": 108,
+        "regret": 60,
+        "realized_cost": 116,
+        "swaps": 9
+      },
+      "advice": {
+        "n": 64,
+        "right": 27,
+        "valid_top": 64,
+        "tokens": 10976,
+        "choices": {
+          "north": 15,
+          "south": 12,
+          "check": 37
+        },
+        "expected_cost": 108,
+        "regret": 60,
+        "realized_cost": 97,
+        "swaps": 11
+      },
+      "evidence": {
+        "n": 64,
+        "right": 43,
+        "valid_top": 64,
+        "tokens": 11360,
+        "choices": {
+          "north": 13,
+          "check": 37,
+          "south": 14
+        },
+        "expected_cost": 73,
+        "regret": 25,
+        "realized_cost": 73,
+        "swaps": 3
+      },
+      "vs_evidence": {
+        "changed": 24,
+        "corrected": 20,
+        "new_error": 4,
+        "net": 16,
+        "family_deltas": [
+          0,
+          4,
+          1,
+          2,
+          2,
+          2,
+          4,
+          1
+        ]
+      },
+      "vs_advice": {
+        "changed": 25,
+        "corrected": 11,
+        "new_error": 11,
+        "net": 0,
+        "family_deltas": [
+          -1,
+          0,
+          -1,
+          3,
+          0,
+          -2,
+          1,
+          0
+        ]
+      }
+    },
+    "wording_change": {
+      "action": {
+        "changed": 22,
+        "corrected": 14,
+        "new_error": 6,
+        "net": 8,
+        "family_deltas": [
+          3,
+          0,
+          1,
+          -2,
+          2,
+          1,
+          0,
+          3
+        ]
+      },
+      "advice": {
+        "changed": 30,
+        "corrected": 18,
+        "new_error": 9,
+        "net": 9,
+        "family_deltas": [
+          1,
+          0,
+          0,
+          2,
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      "evidence": {
+        "changed": 21,
+        "corrected": 21,
+        "new_error": 0,
+        "net": 21,
+        "family_deltas": [
+          3,
+          2,
+          2,
+          1,
+          4,
+          2,
+          4,
+          3
+        ]
+      }
+    }
+  }
+}

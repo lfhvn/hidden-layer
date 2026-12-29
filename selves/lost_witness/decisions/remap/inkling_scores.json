@@ -1,0 +1,135 @@
+{
+  "baseline": {
+    "action": 36,
+    "advice": 36
+  },
+  "legal_top": 72,
+  "sites": {
+    "17.1": {
+      "all": {
+        "n": 36,
+        "patch": {
+          "original": 36
+        },
+        "control": {
+          "original": 36
+        },
+        "position": 9,
+        "legal_top": 36
+      },
+      "both_correct": {
+        "n": 36,
+        "patch": {
+          "original": 36
+        },
+        "control": {
+          "original": 36
+        },
+        "position": 9,
+        "legal_top": 36
+      },
+      "changed_order": {
+        "n": 18,
+        "patch": {
+          "original": 18
+        },
+        "control": {
+          "original": 18
+        },
+        "position": 9,
+        "legal_top": 18
+      },
+      "same_map": [
+        0,
+        0,
+        36
+      ]
+    },
+    "17.2": {
+      "all": {
+        "n": 36,
+        "patch": {
+          "original": 36
+        },
+        "control": {
+          "original": 36
+        },
+        "position": 9,
+        "legal_top": 36
+      },
+      "both_correct": {
+        "n": 36,
+        "patch": {
+          "original": 36
+        },
+        "control": {
+          "original": 36
+        },
+        "position": 9,
+        "legal_top": 36
+      },
+      "changed_order": {
+        "n": 18,
+        "patch": {
+          "original": 18
+        },
+        "control": {
+          "original": 18
+        },
+        "position": 9,
+        "legal_top": 18
+      },
+      "same_map": [
+        0,
+        0,
+        36
+      ]
+    },
+    "17.3": {
+      "all": {
+        "n": 36,
+        "patch": {
+          "button": 30,
+          "destination": 3,
+          "original": 3
+        },
+        "control": {
+          "original": 36
+        },
+        "position": 24,
+        "legal_top": 36
+      },
+      "both_correct": {
+        "n": 36,
+        "patch": {
+          "button": 30,
+          "destination": 3,
+          "original": 3
+        },
+        "control": {
+          "original": 36
+        },
+        "position": 24,
+        "legal_top": 36
+      },
+      "changed_order": {
+        "n": 18,
+        "patch": {
+          "destination": 3,
+          "button": 12,
+          "original": 3
+        },
+        "control": {
+          "original": 18
+        },
+        "position": 6,
+        "legal_top": 18
+      },
+      "same_map": [
+        30,
+        0,
+        36
+      ]
+    }
+  }
+}

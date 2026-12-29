@@ -1,0 +1,492 @@
+{
+  "mini": {
+    "direct": {
+      "original": 27,
+      "reverse": 26,
+      "flips": 14,
+      "invalid": 0
+    },
+    "indirect": {
+      "original": 25,
+      "reverse": 25,
+      "flips": 8,
+      "invalid": 0
+    }
+  },
+  "gemma_direct": {
+    "correct": 36,
+    "donor_correct": 36,
+    "both": 36,
+    "sites": {
+      "7.1": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 23,
+          "all_matches": 23,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 1,
+          "all_matches": 1,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 20,
+          "all_matches": 20,
+          "valid_top": 36
+        }
+      },
+      "17.1": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        }
+      },
+      "30.1": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        }
+      }
+    }
+  },
+  "inkling_direct": {
+    "correct": 32,
+    "donor_correct": 29,
+    "both": 25,
+    "sites": {
+      "7.1": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        }
+      },
+      "7.2": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        }
+      },
+      "7.3": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        }
+      },
+      "17.3": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 0,
+          "all_matches": 3,
+          "valid_top": 36
+        }
+      }
+    }
+  },
+  "gemma_indirect": {
+    "correct": 27,
+    "donor_correct": 33,
+    "both": 24,
+    "sites": {
+      "7.1": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 21,
+          "all_matches": 31,
+          "valid_top": 35
+        },
+        "span_shuffle": {
+          "matches": 6,
+          "all_matches": 9,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 10,
+          "all_matches": 14,
+          "valid_top": 36
+        }
+      },
+      "17.1": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        }
+      },
+      "30.1": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 0,
+          "all_matches": 4,
+          "valid_top": 36
+        }
+      }
+    }
+  },
+  "inkling_indirect": {
+    "correct": 36,
+    "donor_correct": 35,
+    "both": 35,
+    "sites": {
+      "7.1": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 1,
+          "all_matches": 1,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 2,
+          "all_matches": 2,
+          "valid_top": 34
+        },
+        "span": {
+          "matches": 2,
+          "all_matches": 2,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 1,
+          "all_matches": 1,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 3,
+          "all_matches": 3,
+          "valid_top": 35
+        }
+      },
+      "7.2": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 1,
+          "all_matches": 1,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 1,
+          "all_matches": 1,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 2,
+          "all_matches": 2,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 35
+        },
+        "first_word": {
+          "matches": 1,
+          "all_matches": 1,
+          "valid_top": 36
+        }
+      },
+      "7.3": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 1,
+          "all_matches": 1,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 1,
+          "all_matches": 1,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 1,
+          "all_matches": 1,
+          "valid_top": 36
+        }
+      },
+      "17.3": {
+        "identity": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "boundary": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "boundary_shuffle": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "span": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "span_shuffle": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        },
+        "first_word": {
+          "matches": 0,
+          "all_matches": 0,
+          "valid_top": 36
+        }
+      }
+    }
+  }
+}
