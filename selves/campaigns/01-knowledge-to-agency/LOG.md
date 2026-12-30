@@ -114,3 +114,13 @@ There is an important wording effect. Asking whether the reported route could st
 **Next test.** Separate a forecast of the route's probability from a choice between explicitly stated expected costs. Match the same records to a forced choice between a sure loss and a gamble. Vary the cost while holding phrasing fixed and check whether the willingness to pay for information tracks the forecast.
 
 [Plan and research context](../../lost_witness/decisions/before/continuous/uncertainty.md) · [Grouped counts](../../lost_witness/decisions/before/continuous/uncertainty_summary.json)
+
+## December 30 · Explicit expected costs eliminate Inkling's errors in a two-action task
+
+With the same 32 evidence records, Inkling chose optimally in **118/192 decisions when it had to derive expected costs and 192/192 when shown those costs**. Flipping the order of the two actions changed 36/96 choices without the display and zero with it. At price 3, the right action depends on the sensor. Inkling switched correctly in 7/32 paired comparisons unaided and 32/32 with costs shown.
+
+The raw forecast score was misleading. Inkling gave both probabilities correctly on every random record but on no exact record. It answered “half” on 61/64 questions. Gemma 4 gave both probabilities correctly on 25/32 records, yet always chose check without the display. Displaying costs improved Gemma from 96/192 to 143/192 correct actions. Summed excess cost fell from 122 to zero for Inkling and from 160 to 49 for Gemma.
+
+This is an intervention on the information supplied to the operator. The experimenter provided correct expected costs, effectively performing the hard step. The binary choice also removed the option of shipping to the reported route. These results do not establish calibrated confidence or explain the earlier three-option failures. The models used different output interfaces. Next test whether a fallible second agent can calculate those costs and whether a receiver detects a wrong calculation.
+
+[Design and scoring](../../lost_witness/decisions/before/continuous/value.md) · [Inkling](../../lost_witness/decisions/before/continuous/value_inkling.json) · [Gemma 4](../../lost_witness/decisions/before/continuous/value_gemma4.json)
