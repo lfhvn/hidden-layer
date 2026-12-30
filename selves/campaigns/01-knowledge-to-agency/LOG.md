@@ -20,3 +20,27 @@ Overall JSON scored 4,917 and plain 4,598. On 7,260 jointly valid pairs the coun
 **Transfer check.** In blocks 0–107, Gemma 3 had 1,378 of 3,888 pairs correct when restricted to legal buttons. On those pairs, full-span replacement at the first tested layer produced 1,353 donor choices versus 500 shuffled. At layer 7 it was 982 versus 229, and the boundary alone was 13 versus 13. Inkling had 2,303 clean pairs and only 115 versus 39 full-span matches at site 7.1. Identity checks passed. Gemma's unrestricted top token was legal in only 2,859 cases. Early copying remains sufficient to explain much of the signal. No claim of a shared abstract plan.
 
 **Decision.** [Test renamed locations and explicit keys](../../lost_witness/decisions/before/continuous/initials.md) with the same decoder. [Scoring script](../../lost_witness/decisions/before/continuous/review.py) takes mode, worker directory, block count and optional formats. Use mini with 216 structured plain, mini with 108 for all three formats, and mac with 108. Related menus are descriptive contrasts.
+
+## December 30 · A correct initial was specific to the prompt
+
+The [registered test](../../lost_witness/decisions/before/continuous/initials.md) did **not** generalize. The renamed docks yielded zero correct initials in 432 implicit-key trials. Even with compass names, the original concentration in exclusion prompts disappeared. All 18 correct initials now occurred with direct instructions and XYZ keys, 16 for east. The wording and the set of named places changed together from the opening study. This narrows the finding to particular prompts, with no evidence here for a general tendency to emit a destination initial.
+
+Explicit keys eliminated invalid outputs (36/864 down to zero) while correct actions slipped from 617 to 607 out of 864. No generation hit the token ceiling. [Counts by target, position and key set](../../lost_witness/decisions/before/continuous/initials_counts.txt) · [Scorer](../../lost_witness/decisions/before/continuous/score_initials.py)
+
+The original explanation condition produced 4,742 invalid responses out of 7,776. Of 2,972 cases valid in all three formats, explanations yielded 2,910 correct choices. That subset selects for successful completion. The original worker did not save termination reasons, so we cannot separate truncation from other failures. Do not claim a reasoning benefit.
+
+**Decision.** Retire the initials branch. Move to a [prospective policy test](../../lost_witness/decisions/before/continuous/policy_trial.md) that measures the cost of decisions given the very same report.
+
+### Completed transfer controls
+
+All 15,552 case files passed stimulus and identity checks. Among pairs where both original choices were correct under legal-button scoring, Gemma 3 followed the donor on 2,918/2,973 full-span transfers after layer 0 versus 1,102 shuffled. Layer 7 produced 2,198 versus 463. Its last pre-menu token alone yielded 25 versus 23. Inkling's first layer 7 visit gave 228/4,880 versus 73 for the span, and 67 versus 69 for the boundary. Inkling scored higher on the unmodified task (5,866 versus 4,699 correct out of 7,776 each). Ease of transfer therefore does not rank task ability. Inkling's repeated layer visits make a single intervention difficult to compare directly with Gemma.
+
+The unrestricted top token was legal on 5,990 Gemma and 7,527 Inkling trials. Both favored correct answers in the last printed position. Early replacement can supply enough input to recompute the answer. These interventions do not isolate a reusable plan. [Full counts](../../lost_witness/decisions/before/continuous/transfer_counts.txt) show all pairs then both-correct pairs, each ordered as full span, shuffled span, boundary, shuffled boundary and first differing token. Shuffling permutes coordinates of the activation difference.
+
+### A correct report still led to a costly check
+
+The [prospective trial](../../lost_witness/decisions/before/continuous/policy_trial.py) supports the fixed rule on mean excess cost. It saved 1.5 cost units per scenario (0.75 versus 2.25) and selected the optimal action in 320/512 versus 160/512 scenarios. These are replays of 32 reader and 96 unique operator prompts, with prices and menu order crossed. No independent 512-trial inference is warranted.
+
+The reader never said unknown. It was right on all 16 reliable records and wrong on all 16 faulty ones. Supplying the correct state directly reduced model excess cost only to 2.20. Across the 64 unique operator prompts with a known open route, it bought a check 48 times despite free delivery to a guaranteed destination. It picked the correct route only eight times. On 16 matched unknown-state price pairs it switched action three times, optimally each time.
+
+**Important reversal.** With faulty reports the cautious model incurred 0.50 excess cost versus the rule's 1.50. A rule that trusts a mistaken handoff can amplify the mistake. Reading correctness and evidence reliability coincide here, so this trial cannot separate their effects. The result concerns this prompt and model. Next test whether renaming check and explicitly displaying outcome costs changes the preference for verification. [Counts](../../lost_witness/decisions/before/continuous/policy_counts.txt) give scenario count, optimal count and mean excess cost. Correct and incorrect refer to the original reader even in oracle rows.
