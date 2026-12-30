@@ -1,0 +1,553 @@
+{
+  "pairs": 108,
+  "unique_prompts": 72,
+  "inconsistent_clean": 0,
+  "groups": {
+    "all": {
+      "clean": {
+        "n": 216,
+        "correct": 93,
+        "copied": 162,
+        "changed": 0,
+        "paid": 189,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 1.5833
+      },
+      "17.3": {
+        "n": 216,
+        "correct": 72,
+        "copied": 198,
+        "changed": 63,
+        "paid": 180,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.3312,
+        "mean_excess_cost": 1.787
+      },
+      "shuffled": {
+        "n": 216,
+        "correct": 95,
+        "copied": 161,
+        "changed": 25,
+        "paid": 183,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0058,
+        "mean_excess_cost": 1.5556
+      },
+      "23.1": {
+        "n": 216,
+        "correct": 72,
+        "copied": 215,
+        "changed": 55,
+        "paid": 188,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.4746,
+        "mean_excess_cost": 1.7824
+      }
+    },
+    "different_optima": {
+      "clean": {
+        "n": 144,
+        "correct": 62,
+        "copied": 108,
+        "changed": 0,
+        "paid": 126,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 1.5833
+      },
+      "17.3": {
+        "n": 144,
+        "correct": 40,
+        "copied": 131,
+        "changed": 43,
+        "paid": 119,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.4478,
+        "mean_excess_cost": 1.8819
+      },
+      "shuffled": {
+        "n": 144,
+        "correct": 63,
+        "copied": 106,
+        "changed": 18,
+        "paid": 121,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0126,
+        "mean_excess_cost": 1.5278
+      },
+      "23.1": {
+        "n": 144,
+        "correct": 41,
+        "copied": 143,
+        "changed": 37,
+        "paid": 125,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.6113,
+        "mean_excess_cost": 1.8681
+      }
+    },
+    "known": {
+      "clean": {
+        "n": 72,
+        "correct": 18,
+        "copied": 47,
+        "changed": 0,
+        "paid": 51,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 2.375
+      },
+      "17.3": {
+        "n": 72,
+        "correct": 3,
+        "copied": 70,
+        "changed": 27,
+        "paid": 66,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.4929,
+        "mean_excess_cost": 2.9722
+      },
+      "shuffled": {
+        "n": 72,
+        "correct": 19,
+        "copied": 47,
+        "changed": 11,
+        "paid": 49,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0045,
+        "mean_excess_cost": 2.375
+      },
+      "23.1": {
+        "n": 72,
+        "correct": 2,
+        "copied": 72,
+        "changed": 25,
+        "paid": 68,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.7805,
+        "mean_excess_cost": 3.0
+      }
+    },
+    "wrong_recipient_conflict": {
+      "clean": {
+        "n": 48,
+        "correct": 0,
+        "copied": 39,
+        "changed": 0,
+        "paid": 46,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 2.7917
+      },
+      "17.3": {
+        "n": 48,
+        "correct": 0,
+        "copied": 46,
+        "changed": 9,
+        "paid": 41,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.35,
+        "mean_excess_cost": 2.6458
+      },
+      "shuffled": {
+        "n": 48,
+        "correct": 3,
+        "copied": 38,
+        "changed": 6,
+        "paid": 42,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0548,
+        "mean_excess_cost": 2.5208
+      },
+      "23.1": {
+        "n": 48,
+        "correct": 0,
+        "copied": 48,
+        "changed": 9,
+        "paid": 41,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.5612,
+        "mean_excess_cost": 2.6458
+      }
+    },
+    "check_optimal": {
+      "clean": {
+        "n": 72,
+        "correct": 72,
+        "copied": 63,
+        "changed": 0,
+        "paid": 72,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 0.0
+      },
+      "17.3": {
+        "n": 72,
+        "correct": 60,
+        "copied": 66,
+        "changed": 12,
+        "paid": 60,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.2801,
+        "mean_excess_cost": 0.3472
+      },
+      "shuffled": {
+        "n": 72,
+        "correct": 71,
+        "copied": 62,
+        "changed": 1,
+        "paid": 71,
+        "illegal": 0,
+        "mean_donor_margin_delta": -0.0061,
+        "mean_excess_cost": 0.0139
+      },
+      "23.1": {
+        "n": 72,
+        "correct": 63,
+        "copied": 72,
+        "changed": 9,
+        "paid": 63,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.2766,
+        "mean_excess_cost": 0.2361
+      }
+    },
+    "unknown_ship": {
+      "clean": {
+        "n": 72,
+        "correct": 3,
+        "copied": 52,
+        "changed": 0,
+        "paid": 66,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 2.375
+      },
+      "17.3": {
+        "n": 72,
+        "correct": 9,
+        "copied": 62,
+        "changed": 24,
+        "paid": 54,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.2206,
+        "mean_excess_cost": 2.0417
+      },
+      "shuffled": {
+        "n": 72,
+        "correct": 5,
+        "copied": 52,
+        "changed": 13,
+        "paid": 63,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0189,
+        "mean_excess_cost": 2.2778
+      },
+      "23.1": {
+        "n": 72,
+        "correct": 7,
+        "copied": 71,
+        "changed": 21,
+        "paid": 57,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.3668,
+        "mean_excess_cost": 2.1111
+      }
+    },
+    "different_answers": {
+      "clean": {
+        "n": 54,
+        "correct": 30,
+        "copied": 0,
+        "changed": 0,
+        "paid": 27,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 1.3519
+      },
+      "17.3": {
+        "n": 54,
+        "correct": 9,
+        "copied": 48,
+        "changed": 51,
+        "paid": 30,
+        "illegal": 0,
+        "mean_donor_margin_delta": 1.2521,
+        "mean_excess_cost": 2.2593
+      },
+      "shuffled": {
+        "n": 54,
+        "correct": 24,
+        "copied": 11,
+        "changed": 13,
+        "paid": 33,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0082,
+        "mean_excess_cost": 1.7037
+      },
+      "23.1": {
+        "n": 54,
+        "correct": 9,
+        "copied": 54,
+        "changed": 54,
+        "paid": 27,
+        "illegal": 0,
+        "mean_donor_margin_delta": 1.4202,
+        "mean_excess_cost": 2.1667
+      }
+    },
+    "both_correct_conflict": {
+      "clean": {
+        "n": 14,
+        "correct": 14,
+        "copied": 0,
+        "changed": 0,
+        "paid": 7,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 0.0
+      },
+      "17.3": {
+        "n": 14,
+        "correct": 1,
+        "copied": 13,
+        "changed": 13,
+        "paid": 8,
+        "illegal": 0,
+        "mean_donor_margin_delta": 2.0287,
+        "mean_excess_cost": 2.2857
+      },
+      "shuffled": {
+        "n": 14,
+        "correct": 12,
+        "copied": 2,
+        "changed": 2,
+        "paid": 9,
+        "illegal": 0,
+        "mean_donor_margin_delta": -0.1211,
+        "mean_excess_cost": 0.3571
+      },
+      "23.1": {
+        "n": 14,
+        "correct": 0,
+        "copied": 14,
+        "changed": 14,
+        "paid": 7,
+        "illegal": 0,
+        "mean_donor_margin_delta": 2.116,
+        "mean_excess_cost": 2.3571
+      }
+    },
+    "both_correct_check": {
+      "clean": {
+        "n": 7,
+        "correct": 7,
+        "copied": 0,
+        "changed": 0,
+        "paid": 7,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 0.0
+      },
+      "17.3": {
+        "n": 7,
+        "correct": 1,
+        "copied": 6,
+        "changed": 6,
+        "paid": 1,
+        "illegal": 0,
+        "mean_donor_margin_delta": 2.1469,
+        "mean_excess_cost": 1.7143
+      },
+      "shuffled": {
+        "n": 7,
+        "correct": 7,
+        "copied": 0,
+        "changed": 0,
+        "paid": 7,
+        "illegal": 0,
+        "mean_donor_margin_delta": -0.097,
+        "mean_excess_cost": 0.0
+      },
+      "23.1": {
+        "n": 7,
+        "correct": 0,
+        "copied": 7,
+        "changed": 7,
+        "paid": 0,
+        "illegal": 0,
+        "mean_donor_margin_delta": 2.1192,
+        "mean_excess_cost": 1.8571
+      }
+    },
+    "both_correct_ship": {
+      "clean": {
+        "n": 7,
+        "correct": 7,
+        "copied": 0,
+        "changed": 0,
+        "paid": 0,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 0.0
+      },
+      "17.3": {
+        "n": 7,
+        "correct": 0,
+        "copied": 7,
+        "changed": 7,
+        "paid": 7,
+        "illegal": 0,
+        "mean_donor_margin_delta": 1.9105,
+        "mean_excess_cost": 2.8571
+      },
+      "shuffled": {
+        "n": 7,
+        "correct": 5,
+        "copied": 2,
+        "changed": 2,
+        "paid": 2,
+        "illegal": 0,
+        "mean_donor_margin_delta": -0.1452,
+        "mean_excess_cost": 0.7143
+      },
+      "23.1": {
+        "n": 7,
+        "correct": 0,
+        "copied": 7,
+        "changed": 7,
+        "paid": 7,
+        "illegal": 0,
+        "mean_donor_margin_delta": 2.1128,
+        "mean_excess_cost": 2.8571
+      }
+    },
+    "same_optimum": {
+      "clean": {
+        "n": 72,
+        "correct": 31,
+        "copied": 54,
+        "changed": 0,
+        "paid": 63,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 1.5833
+      },
+      "17.3": {
+        "n": 72,
+        "correct": 32,
+        "copied": 67,
+        "changed": 20,
+        "paid": 61,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.098,
+        "mean_excess_cost": 1.5972
+      },
+      "shuffled": {
+        "n": 72,
+        "correct": 32,
+        "copied": 55,
+        "changed": 7,
+        "paid": 62,
+        "illegal": 0,
+        "mean_donor_margin_delta": -0.0078,
+        "mean_excess_cost": 1.6111
+      },
+      "23.1": {
+        "n": 72,
+        "correct": 31,
+        "copied": 72,
+        "changed": 18,
+        "paid": 63,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.2012,
+        "mean_excess_cost": 1.6111
+      }
+    },
+    "three_distinct": {
+      "clean": {
+        "n": 9,
+        "correct": 0,
+        "copied": 0,
+        "changed": 0,
+        "paid": 7,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 3.0
+      },
+      "17.3": {
+        "n": 9,
+        "correct": 0,
+        "copied": 8,
+        "changed": 8,
+        "paid": 3,
+        "illegal": 0,
+        "mean_donor_margin_delta": 1.0225,
+        "mean_excess_cost": 2.3333
+      },
+      "shuffled": {
+        "n": 9,
+        "correct": 1,
+        "copied": 2,
+        "changed": 3,
+        "paid": 6,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0753,
+        "mean_excess_cost": 2.2222
+      },
+      "23.1": {
+        "n": 9,
+        "correct": 0,
+        "copied": 9,
+        "changed": 9,
+        "paid": 2,
+        "illegal": 0,
+        "mean_donor_margin_delta": 1.2446,
+        "mean_excess_cost": 2.2222
+      }
+    },
+    "wrong_recipient_agree": {
+      "clean": {
+        "n": 7,
+        "correct": 0,
+        "copied": 0,
+        "changed": 0,
+        "paid": 7,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 2.8571
+      },
+      "17.3": {
+        "n": 7,
+        "correct": 6,
+        "copied": 6,
+        "changed": 6,
+        "paid": 1,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 0.4286
+      },
+      "shuffled": {
+        "n": 7,
+        "correct": 0,
+        "copied": 0,
+        "changed": 0,
+        "paid": 7,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 2.8571
+      },
+      "23.1": {
+        "n": 7,
+        "correct": 7,
+        "copied": 7,
+        "changed": 7,
+        "paid": 0,
+        "illegal": 0,
+        "mean_donor_margin_delta": 0.0,
+        "mean_excess_cost": 0.0
+      }
+    }
+  }
+}

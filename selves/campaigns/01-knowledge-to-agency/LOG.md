@@ -75,3 +75,25 @@ The ten-row baseline differed from the original in 18/96 pairs. We therefore def
 **Original width.** All 192 unmodified choices and all three legal logits per prompt reproduced exactly. Of the original 51 order-sensitive gains, the third layer-17 visit corrected 40 and induced 45 errors in reverse, with both effects in 35 pairs. The shuffled control scored one and five respectively. One of 88 stable choices changed. The final layer corrected 50 and induced 51. The single opposing pair was retained outside the gain and stable counts. The two widths differed on 18 individual choices.
 
 **Decision.** The late state can change a decision, but it might already contain the selected action. Before attributing the effect to a cost computation, transfer between fresh cases with different route names and different optimal actions. Include unknown reports where verification is cheapest. Check whether recipients use their own best action or copy the donor. Reserve population studies until the behavioral distinction is clear.
+
+## December 30 afternoon · Did the answer move, or did the decision improve?
+
+**The late state mostly transferred the donor's chosen action.** In 54 directions where the clean choices differed, the layer 17 third-visit transplant produced the donor's answer 48 times. Shuffling the difference did so 11 times. The final layer did so 54 times. Mean excess cost in this subset rose from 1.35 to 2.26 at layer 17.
+
+| Recipient before the transfer, donor correct | Result at layer 17 | Shuffled |
+| --- | ---: | ---: |
+| Wrong, same optimal action | 6/7 repaired | 0/7 repaired |
+| Wrong, different optimal action | 0/48 repaired | 3/48 repaired |
+| Both correct, different optimal actions | 13/14 switched to the wrong donor answer | 2/14 switched |
+
+The 48 include 39 directions already giving the donor's answer. In the nine where the original error, donor answer and correct action were all distinct, eight copied the donor and none chose the optimum. The 14 directions are seven pairs tested both ways. Across 108 pairs the same 72 unique prompts recur. Their clean choices were consistent. Inkling chose check in 189/216 directions. This imbalance makes the separate menu test important. All top tokens were legal.
+
+**Example, pair 002.** With no evidence, left cost 2 in expectation, right cost 4 and checking cost 1. The recipient correctly checked. The donor knew green was open and correctly chose left. After transfer the recipient chose left too, despite unchanged odds and prices. Left appeared first for the donor and last for the recipient.
+
+[Protocol and reproduction](../../lost_witness/decisions/before/continuous/cross_action.md) · [Routing counts](../../lost_witness/decisions/before/continuous/cross_summary.json)
+
+### Does the choice follow the name or the menu position?
+
+The [separate explicit-cost control](../../lost_witness/decisions/before/continuous/slot_summary.json) had 57/72 pairs with both choices correct, yielding 114 directions. The three candidate answers were distinct by construction. At layer 17, **111/114 followed the donor's named answer**, two retained their own optimum and one followed the donor's printed position. The shuffled control retained 112 optima and copied the donor name once. The final layer copied the donor name 113 times. No illegal top tokens occurred. This follow-up was designed after observing the routing task's high check rate.
+
+**Scope.** The whole final-token vector carries an action-specific signal. A named action and its output token remain confounded. We have not shown that a transferable decision procedure is absent elsewhere. Next separate the action from its output by changing the action-to-key mapping between contexts and testing earlier positions before the menu is available.
