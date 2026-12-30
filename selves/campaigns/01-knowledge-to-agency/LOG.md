@@ -124,3 +124,30 @@ The raw forecast score was misleading. Inkling gave both probabilities correctly
 This is an intervention on the information supplied to the operator. The experimenter provided correct expected costs, effectively performing the hard step. The binary choice also removed the option of shipping to the reported route. These results do not establish calibrated confidence or explain the earlier three-option failures. The models used different output interfaces. Next test whether a fallible second agent can calculate those costs and whether a receiver detects a wrong calculation.
 
 [Design and scoring](../../lost_witness/decisions/before/continuous/value.md) · [Inkling](../../lost_witness/decisions/before/continuous/value_inkling.json) · [Gemma 4](../../lost_witness/decisions/before/continuous/value_gemma4.json)
+
+## December 30 · A reliable comparison of unreliable numbers
+
+**Inkling chose the cheaper displayed action on all 128 decisions using a model analyst's cost table, including all 64 for which that action was wrong.** The receiver also had the original evidence. A perfect table gave 64/64 optimal actions, but either analyst's table gave 32/64. No team advantage emerged in this task.
+
+The test crossed 32 evidence records with two menu orders. A working sensor made shipping to the opposite route a certain failure. A random sensor made failure equally likely as success. Checking cost three quarters of the failure penalty. Both analysts predicted half on all 32 records. Each calculated the correct shipping cost in 16/32. Neither had access to the check price.
+
+| Correct actions out of 64 | Inkling operator | Gemma 4 operator |
+| --- | ---: | ---: |
+| Unaided | 32 | 32 |
+| Three-call solo reconsideration | 30 | 32 |
+| Inkling analyst note | 33 | 32 |
+| Gemma 4 analyst note | 33 | 32 |
+| Perfect analyst note | 34 | 32 |
+| Perfect side-by-side costs | 64 | 43 |
+| Inkling side-by-side costs | 32 | 31 |
+| Gemma 4 side-by-side costs | 32 | 32 |
+
+The three-call controls match the number of answers, not exact token counts. Gemma chose check on every unaided case and ship on every solo reconsideration. The same score hid a complete reversal. Inkling fixed 28 and spoiled 27 unaided choices with each model's note.
+
+**Error audit.** Both receivers rejected all 32 correct plain analyst notes and all 32 probability-only and 32 arithmetic-only errors. They also rejected all false-premise notes, but accepted only 2/32 (Inkling) or 0/32 (Gemma) of the matching true-premise notes at either confidence level. Thus rejection alone gave no useful evidence of discrimination. High versus low confidence changed four Inkling actions on false premises, two on true premises and zero Gemma actions. No reliable confidence effect follows. Audit answers were elicited independently and never shown to the deciding operator.
+
+**Exploratory format check.** In correct notes, repeating the check price beside the shipping estimate raised Inkling from 34 to 49 correct with the analyst heading, and from 43 to 55 without it. The concise table also removed the probability and changed wording. Its 64/64 result cannot be attributed to the heading alone. The receiver could use the display without validating it. These are two fixed model configurations, related records and one stylized task. The results address neither general trust nor population-level specialization.
+
+**Next decision.** Separate reliability from presentation. On fresh records, deliberately vary the accuracy of a fixed-format cost table and give receivers feedback about outcomes. Compare against always following the table and always ignoring it before interpreting any change as learned trust.
+
+[Protocol](../../lost_witness/decisions/before/continuous/advice.md) · [Main counts](../../lost_witness/decisions/before/continuous/advice_summary.json) · [Display follow-up](../../lost_witness/decisions/before/continuous/advice_display.md) · [Display counts](../../lost_witness/decisions/before/continuous/advice_display_summary.json) · [Offline scoring replay](../../lost_witness/decisions/before/continuous/advice_replay.py)
