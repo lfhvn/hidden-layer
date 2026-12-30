@@ -1,0 +1,36 @@
+overlap 32 mismatches 0
+all check False 96 12 77 274
+all check True 96 73 6 134
+all pass False 96 18 64 288
+all pass True 96 70 21 90
+amber check False 48 6 38 138
+amber check True 48 38 2 62
+amber pass False 48 8 34 140
+amber pass True 48 35 9 50
+cedar check False 48 6 39 136
+cedar check True 48 35 4 72
+cedar pass False 48 10 30 148
+cedar pass True 48 35 12 40
+paid1 check False 32 6 21 96
+paid1 check True 32 25 2 36
+paid1 pass False 32 7 19 102
+paid1 pass True 32 18 14 40
+paid2 check False 32 0 32 96
+paid2 check True 32 21 3 72
+paid2 pass False 32 4 24 96
+paid2 pass True 32 22 7 38
+paid3 check False 32 6 24 82
+paid3 check True 32 27 1 26
+paid3 pass False 32 7 21 90
+paid3 pass True 32 30 0 12
+price2 check False 48 5 40 98
+price2 check True 48 35 4 70
+price2 pass False 48 11 30 106
+price2 pass True 48 34 12 36
+price4 check False 48 7 37 176
+price4 check True 48 38 2 64
+price4 pass False 48 7 34 182
+price4 pass True 48 36 9 54
+vs implicit check check True gained 62 lost 1
+vs implicit check pass False gained 9 lost 3
+vs implicit check pass True gained 59 lost 1

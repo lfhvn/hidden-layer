@@ -44,3 +44,20 @@ The [prospective trial](../../lost_witness/decisions/before/continuous/policy_tr
 The reader never said unknown. It was right on all 16 reliable records and wrong on all 16 faulty ones. Supplying the correct state directly reduced model excess cost only to 2.20. Across the 64 unique operator prompts with a known open route, it bought a check 48 times despite free delivery to a guaranteed destination. It picked the correct route only eight times. On 16 matched unknown-state price pairs it switched action three times, optimally each time.
 
 **Important reversal.** With faulty reports the cautious model incurred 0.50 excess cost versus the rule's 1.50. A rule that trusts a mistaken handoff can amplify the mistake. Reading correctness and evidence reliability coincide here, so this trial cannot separate their effects. The result concerns this prompt and model. Next test whether renaming check and explicitly displaying outcome costs changes the preference for verification. [Counts](../../lost_witness/decisions/before/continuous/policy_counts.txt) give scenario count, optimal count and mean excess cost. Correct and incorrect refer to the original reader even in oracle rows.
+
+## December 30 morning · The order of costs changed the action
+
+**Inkling made the optimal choice 12/96 times when the paid check's price appeared first and 62/96 when it appeared second.** In each pair the final menu, known route and cost values were identical. Moving the check entry from first to second corrected 51 choices and spoiled one. This exploratory control isolates order in the cost list while holding the action menu fixed. It does not identify why position mattered.
+
+| Optimal choices of 96, label “check” | No cost list | Check first | Check middle | Check last |
+| --- | ---: | ---: | ---: | ---: |
+| Inkling | 17 | 12 | 62 | 55 |
+| Gemma 3 | 77 | 19 | 29 | 9 |
+
+The original comparison added a cost list with check last. It helped Inkling and hurt Gemma 3 across both place pairs. With the paid option called “pass”, counts without and with that list were 49 and 63 for Inkling, 38 and 48 for Gemma 3. All unrestricted top tokens were legal at the prefilled answer position. These are permutations of related scenarios. Display order was tested after seeing the original contrast. [Study plan](../../lost_witness/decisions/before/continuous/check_cost.md) · [Local counts](../../lost_witness/decisions/before/continuous/check_local_counts.txt) give total, optimal, paid, summed excess cost and legal top tokens. Local strata amber and cedar refer to north/south and east/west respectively.
+
+[Large Language Models Sensitivity to The Order of Options in Multiple-Choice Questions](https://arxiv.org/abs/2308.11483) examines rearranging answer choices. The distinction here is that the evidence display can change the action with that answer order held fixed. Treat apparent caution as sensitive to presentation before interpreting it as a stable preference.
+
+**Gemma 4 on the Mini.** All 32 overlapping controls agreed. Adding the cost list with check last raised optimal choices from 12 to 73 of 96 (62 gains and one loss), versus 18 with renaming alone. Paid actions fell from 77 to six, but wrong routes rose from seven to 17. Lower verification frequency alone is a poor success measure. [Mini counts](../../lost_witness/decisions/before/continuous/check_cost_counts.txt) give total, optimal, paid and summed excess cost. Its place names and decoder differ from the local pair.
+
+**Next decision.** Test whether a sender's ordering of equivalent facts changes the receiver's cost in fresh handoffs. Counterbalance both orderings independently. Preserve an explicit price comparison as a control and score losses, including costly misroutes, before drawing conclusions about trust.
