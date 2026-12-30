@@ -97,3 +97,20 @@ The 48 include 39 directions already giving the donor's answer. In the nine wher
 The [separate explicit-cost control](../../lost_witness/decisions/before/continuous/slot_summary.json) had 57/72 pairs with both choices correct, yielding 114 directions. The three candidate answers were distinct by construction. At layer 17, **111/114 followed the donor's named answer**, two retained their own optimum and one followed the donor's printed position. The shuffled control retained 112 optima and copied the donor name once. The final layer copied the donor name 113 times. No illegal top tokens occurred. This follow-up was designed after observing the routing task's high check rate.
 
 **Scope.** The whole final-token vector carries an action-specific signal. A named action and its output token remain confounded. We have not shown that a transferable decision procedure is absent elsewhere. Next separate the action from its output by changing the action-to-key mapping between contexts and testing earlier positions before the menu is available.
+
+## December 30 afternoon · Knowing a report is unreliable and using that knowledge
+
+Inkling answered both questions correctly on **16/16 random reports**. It said the evidence did not determine the open route and that the reported route could still be closed. Yet on the same evidence it bought verification 14/16 times when checking cost 1 and 15/16 times when checking cost 5. With an independent random report the routes have expected costs 4 and 2. No high-price response chose the cheaper route. Fourteen records elicited checking at both prices. These were separate calls and no answer was shown to the next call.
+
+| Evidence | Both recognition questions right | Optimal at price 1 | Optimal at price 5 |
+| --- | ---: | ---: | ---: |
+| Exact | 7/16 | 8/16 | 1/16 |
+| Random | 16/16 | 14/16 | 0/16 |
+
+There is an important wording effect. Asking whether the reported route could still be closed yielded the correct answer in 32/32 records. Asking whether the evidence established the open route with certainty yielded 23/32. On exact reports, paired recognition fell from 6/8 when reliability was stated directly to 1/8 when the source had to be matched to an audit. This is a small templated test of evidence reliability. It cannot tell us how well the model estimates its own probability of being right.
+
+**Mechanism.** The pre-price closing-phrase transfers at layer 7 visit 1 and layer 17 visit 2 each moved two of 64 actions toward the opposite evidence condition's optimum. Shuffled controls moved five and four respectively. Even the layer-zero changed-span control only moved four. No convincing causal localization here. The model heavily favored checking, and the untouched parallel history limits what can be inferred from weak transfers. All tested action tokens were legal.
+
+**Next test.** Separate a forecast of the route's probability from a choice between explicitly stated expected costs. Match the same records to a forced choice between a sure loss and a gamble. Vary the cost while holding phrasing fixed and check whether the willingness to pay for information tracks the forecast.
+
+[Plan and research context](../../lost_witness/decisions/before/continuous/uncertainty.md) · [Grouped counts](../../lost_witness/decisions/before/continuous/uncertainty_summary.json)
