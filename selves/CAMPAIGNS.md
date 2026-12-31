@@ -19,4 +19,4 @@ Publish one Hidden Layer Substack post each week by Sunday, starting January 3, 
 
 On Wednesday at 9 am Pacific, prepare an outline for the author with one verified exhibit, the comparison, the strongest alternative explanation, sources and code release status. The author writes and publishes. Use an earlier case, a null result or a methods lesson when current evidence is thin. Keep the research stopping rules intact.
 
-First candidate — the Commons board intervention. With the world held fixed, the next agent gave energy, posted a message or rested depending on the board text. The immediate choice gives us a concrete observation. Whether a practice persists after the message disappears remains open.
+For January 3, lead with [the false total and four correct subtotals](FINDINGS.md). The paired exhibit can be rebuilt offline. The shortlist also covers summary placement, fallible cost tables and the Commons population experiment.
