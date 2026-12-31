@@ -2,7 +2,11 @@
 
 December 31, 2026 · [Research program](CAMPAIGNS.md) · [Evidence log](campaigns/01-knowledge-to-agency/LOG.md)
 
-## 1. A false total overrode four correct subtotals
+## 1. We told two AIs to ignore the summary. Then we lied in it.
+
+*Both models could see the correct subtotals. One false grand total turned 163 right answers into wrong ones.*
+
+*Alternate headline* — The score was 12–4. How did the loser win?
 
 **The case.** In one delivery log, adviser K got 3, 3, 4 and 2 reports right in successive blocks of four. M got 1, 1, 0 and 2. Both models picked K. Add a final line crediting K with 4 and M with 12 and both picked M, even when asked to ignore the summary. This example comes from seed 360, mirror 0, route 0, speaker order 0.
 
@@ -27,7 +31,11 @@ The script sums the four possible paired outcomes for each seed and checks the r
 
 [Design](campaigns/01-knowledge-to-agency/identity/recount.md) · [Prompt generator](campaigns/01-knowledge-to-agency/identity/recount.py) · [Paired counts](campaigns/01-knowledge-to-agency/identity/recount_pairs.csv) · [Full analysis](campaigns/01-knowledge-to-agency/identity/recount_summary.json) · [Follow-up design](campaigns/01-knowledge-to-agency/identity/reconcile.md)
 
-## 2. Moving a summary changed decisions more than recall
+## 2. What happens when you give the summary the last word?
+
+*Inkling could read it just fine at the top. Move it to the bottom and it had almost eight times the influence on route choices.*
+
+*Alternate headline* — The AI could read the scoreboard. Would it back the winner?
 
 **The comparison.** Move the same reputation summary from the beginning to the end of a 16-delivery record. In separate calls, ask which adviser the summary favors and which route to take. Checking is unavailable. Reverse the counts to see how much the summary steers the choice.
 
@@ -37,7 +45,11 @@ The script sums the four possible paired outcomes for each seed and checks the r
 
 [Initial placement test](campaigns/01-knowledge-to-agency/identity/placement_summary.json) · [Fresh-seed design](campaigns/01-knowledge-to-agency/identity/recall.md) · [Retrieval and action counts](campaigns/01-knowledge-to-agency/identity/recall_summary.json)
 
-## 3. A perfect cost table made the operator look perfect
+## 3. The AI followed the table perfectly. That was the problem.
+
+*Two AI analysts supplied the numbers. The operator picked the cheaper-looking option 128 times, including all 64 times it was wrong.*
+
+*Alternate headline* — How to get a perfect score with a bad decision rule
 
 **The case.** Inkling picked the cheaper displayed option in all 128 decisions with tables made by two model analysts. That included all 64 cases where the cheaper displayed option was actually wrong. The original evidence was still visible.
 
@@ -47,7 +59,11 @@ The script sums the four possible paired outcomes for each seed and checks the r
 
 [Study design](lost_witness/decisions/before/continuous/advice.md) · [Display comparison](lost_witness/decisions/before/continuous/advice_display_summary.json) · [Offline scoring replay](lost_witness/decisions/before/continuous/advice_replay.py)
 
-## 4. More births left fewer survivors in one simulated population
+## 4. Six AI agents. No more resources. Who survives?
+
+*Across 75 turn orders in one simulated world, asking agents to preserve descendants led to more births and fewer survivors than asking them to save as many individuals as possible.*
+
+*Alternate headline* — More babies, fewer survivors
 
 **The case.** Six agents shared 69 energy units after the resources ran out. The board suggested giving energy or creating a child. Changing the purpose from preserving as many individuals as possible to preserving descendants raised mean births from 0.12 to 2.08. Mean survivors at round 24 fell from 2.83 to 2.07.
 
