@@ -221,3 +221,22 @@ The primary last-minus-first change in the summary effect was +36.5 percentage p
 When asked to ignore the summary and use the events, both models frequently named the false summary's winner. The three questions used separate fresh contexts. This rules out simple inability to report the early summary as a sufficient explanation, without establishing the internal representation during choice. Next distinguish inability to count the underlying events from reliance on conflicting summaries by testing the identical event question with the summary removed and with independently checkable subtotals.
 
 [Protocol](identity/recall.md) · [Scoring](identity/recall_score.py) · [Counts](identity/recall_summary.json)
+
+## December 31 · Correct subtotals did not protect against a false final total
+
+We asked which adviser had more correct reports in the 16 deliveries. The operator was told to use the events and ignore the summary. Scores below are correct answers out of 96 matched probes on the same 12 paired seeds. This follow-up reused the original last-summary outcomes. All 12 replay checks per model matched.
+
+| Record shown | Inkling | Gemma 4 |
+| --- | ---: | ---: |
+| Events only, no reference to a summary | 50 | 49 |
+| Events only, original question | 55 | 50 |
+| Events and four accurate subtotals | 90 | 94 |
+| Same subtotals plus false final summary | 12 | 9 |
+| Events and false final summary, no subtotals | 4 | 0 |
+| Events and true final summary, no subtotals | 91 | 96 |
+
+Adding a false final tally to the subtotal condition turned 78 correct Inkling answers and 85 correct Gemma answers into errors, without a single correction. Removing it improved accuracy by 81.3 and 88.5 percentage points respectively. Descriptive intervals resampling the 12 paired seeds were 72.9–89.6 and 78.1–96.9 points. On the 40 probes where the last block was tied or favored the weaker adviser, the subtotals alone yielded 34 and 38 correct, falling to six each with the false tally. All Inkling top tokens were legal. Gemma was schema constrained.
+
+The raw records alone were hard for both models. That difficulty cannot fully explain the collapse when the conflicting tally was added to an otherwise usable record. This was a scripted history and a forced judgment about past events. The models may have followed cues in the subtotals without computing a sum. The last line also changes length, position and apparent authority. A next test should cross the position of the false total with an explicit request to reconcile the four subtotals before choosing.
+
+[Protocol](identity/recount.md) · [Matched analysis](identity/recount_summary.json) · [Scorer](identity/recount_score.py)
