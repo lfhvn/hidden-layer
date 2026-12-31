@@ -189,3 +189,16 @@ On Inkling, correcting the false tally moved 40 decisions toward the stronger ad
 The summary did not erase the history effect. In an exploratory contrast reversing historical adviser IDs while holding the displayed counts fixed, Inkling's preference moved 17.7 points toward the historically stronger adviser. The corresponding change for Gemma was 9.4 points, with a seed interval spanning zero. These are related probes from scripted histories. Their effects cannot establish a stable social preference.
 
 **With a paid alternative, little changed.** Even at the higher price with accurate counts, Inkling checked 94/96 times and Gemma 91/96. A shift in forced preferences need not save resources. Because every summary followed the log, the [next test](identity/placement.md) moves it to the beginning on fresh cases. [Study plan](identity/tally.md) · [Recomputed aggregate counts](identity/tally_summary.json)
+
+## December 31 morning · A summary mattered most when it came last
+
+On 12 fresh paired seeds, the two placement conditions contained identical lines. Only the reputation summary moved. Checking was unavailable. Each cell counts decisions following the historically stronger adviser out of 96 matched probes.
+
+| Receiver | Accurate first | Reversed first | Accurate last | Reversed last |
+| --- | ---: | ---: | ---: | ---: |
+| Inkling | 55 | 51 | 74 | 37 |
+| Gemma 4 | 51 | 49 | 55 | 53 |
+
+For Inkling, the accurate-versus-reversed gap grew from 4 to 37 decisions. This 34.4 percentage point interaction had a descriptive 95% interval of 19.8–47.9 points resampling the 12 seed pairs. Moving the summary to the end helped with accurate counts and hurt with misleading counts. In legal-top-only pairs, the corresponding gaps were 4/90 and 37/95. Gemma's gap stayed at two decisions in both placements. Its output was constrained. The models' interfaces differ.
+
+These related trials isolate a presentation effect in this task. They do not tell us whether Inkling could still retrieve the first summary, or whether its position relative to a heading affected interpretation. The [next study](identity/recall.md) keeps the heading fixed and asks about summary content, actual history and action independently. [Placement design](identity/placement.md) · [Scored contrasts](identity/placement_summary.json)
