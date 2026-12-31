@@ -174,3 +174,18 @@ Both models passed the revised pilot with the additional arms, with maximum inpu
 The strongest secondary signal was Inkling reading its own record without the check option. Its paired preference difference was +16.7 points (descriptive seed bootstrap interval +2.1 to +33.3) and reversed to −16.7 after exchanging historical IDs. It followed the stronger adviser 28/48 times even when that adviser lost the last trial. Seven of 96 unrestricted top tokens were outside the forced menu. Among legal top tokens it followed the stronger adviser 53/89 times, versus 36/89 after attribution reversal. Gemma used constrained output. Twelve related seed pairs, multiple arms and different decoding interfaces limit interpretation. There is weak evidence of a conditional preference and no clear evidence of portable learned trust.
 
 All four replay hashes matched frozen histories, both workers completed, and local rescoring reproduced the [aggregate results](identity/identity_summary.json). The [next test](identity/tally.md) adds accurate or misleading performance summaries to fresh records to separate history tracking from following displayed counts.
+
+## December 31 · A reputation summary can outweigh the record
+
+Both workers completed 864 trials. All 16 events remained visible. In the forced choice, the only difference between accurate and reversed summaries was which adviser was credited with 12 versus four correct reports.
+
+| Followed the historically stronger adviser | Raw log | Accurate counts | Reversed counts |
+| --- | ---: | ---: | ---: |
+| Inkling | 59/96 | 76/96 | 37/96 |
+| Gemma 4 | 47/96 | 54/96 | 51/96 |
+
+On Inkling, correcting the false tally moved 40 decisions toward the stronger adviser and one away. The difference was 40.6 percentage points (descriptive 95% interval resampling 12 paired seeds, 30.2 to 50.0). Restricting to the 95 pairs whose top tokens were legal in both prompts gave 75 versus 36. Seven raw-log choices had off-menu top tokens. Gemma's schema constrained its answers. For Gemma, just three of 96 paired choices changed, all toward the stronger adviser.
+
+The summary did not erase the history effect. In an exploratory contrast reversing historical adviser IDs while holding the displayed counts fixed, Inkling's preference moved 17.7 points toward the historically stronger adviser. The corresponding change for Gemma was 9.4 points, with a seed interval spanning zero. These are related probes from scripted histories. Their effects cannot establish a stable social preference.
+
+**With a paid alternative, little changed.** Even at the higher price with accurate counts, Inkling checked 94/96 times and Gemma 91/96. A shift in forced preferences need not save resources. Because every summary followed the log, the [next test](identity/placement.md) moves it to the beginning on fresh cases. [Study plan](identity/tally.md) · [Recomputed aggregate counts](identity/tally_summary.json)
