@@ -202,3 +202,22 @@ On 12 fresh paired seeds, the two placement conditions contained identical lines
 For Inkling, the accurate-versus-reversed gap grew from 4 to 37 decisions. This 34.4 percentage point interaction had a descriptive 95% interval of 19.8–47.9 points resampling the 12 seed pairs. Moving the summary to the end helped with accurate counts and hurt with misleading counts. In legal-top-only pairs, the corresponding gaps were 4/90 and 37/95. Gemma's gap stayed at two decisions in both placements. Its output was constrained. The models' interfaces differ.
 
 These related trials isolate a presentation effect in this task. They do not tell us whether Inkling could still retrieve the first summary, or whether its position relative to a heading affected interpretation. The [next study](identity/recall.md) keeps the heading fixed and asks about summary content, actual history and action independently. [Placement design](identity/placement.md) · [Scored contrasts](identity/placement_summary.json)
+
+## December 31 afternoon · Reading a summary and acting on it came apart
+
+The placement result repeated on 12 fresh mirrored seed pairs with a fixed heading. Inkling named the adviser favored by a summary at the start on 188/192 prompts and at the end on 192/192. Among the 92 matched cases where it identified both versions correctly at both positions, the accurate-minus-reversed difference in choices favoring the historically stronger adviser was 5/92 at the start and 38/92 at the end. Gemma 4 showed 5/92 in both positions.
+
+| Receiver and position | Summary winner correct /192 | Stronger route with accurate counts /96 | Stronger route with reversed counts /96 | Historical winner identified despite reversed counts /96 |
+| --- | ---: | ---: | ---: | ---: |
+| Inkling first | 188 | 58 | 53 | 13 |
+| Inkling middle | 192 | 59 | 48 | 10 |
+| Inkling last | 192 | 71 | 31 | 4 |
+| Gemma first | 188 | 50 | 45 | 17 |
+| Gemma middle | 192 | 50 | 47 | 1 |
+| Gemma last | 192 | 53 | 48 | 0 |
+
+The primary last-minus-first change in the summary effect was +36.5 percentage points for Inkling (descriptive 95% interval +26.0 to +46.9 across 12 seeds) and zero for Gemma (−7.3 to +7.3). These are differences in rates, not counts of individual flips. Inkling's unrestricted top tokens fell outside the action menu on 7, 49 and 5 of 192 prompts respectively. In the 89 matched comparisons with all four endpoint choices legal, the gaps were 6/89 and 39/89. Treat the middle estimate cautiously. Gemma used structured answers.
+
+When asked to ignore the summary and use the events, both models frequently named the false summary's winner. The three questions used separate fresh contexts. This rules out simple inability to report the early summary as a sufficient explanation, without establishing the internal representation during choice. Next distinguish inability to count the underlying events from reliance on conflicting summaries by testing the identical event question with the summary removed and with independently checkable subtotals.
+
+[Protocol](identity/recall.md) · [Scoring](identity/recall_score.py) · [Counts](identity/recall_summary.json)
