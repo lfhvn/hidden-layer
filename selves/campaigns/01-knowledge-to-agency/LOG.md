@@ -157,3 +157,20 @@ The three-call controls match the number of answers, not exact token counts. Gem
 The two excluded seeds passed accounting, legal-answer and repeat checks on both hosts. Across four 24-delivery histories per model, including the reversal period, Inkling checked 96/96 times and Gemma 84/96. Buying a check every time can mask any preference between advisers. Before collecting fresh seeds we added a separate forced choice between routes with checking unavailable. The primary spending and trust comparison remains unchanged. See the [frozen protocol and scoring rules](identity/RUN.md).
 
 Both models passed the revised pilot with the additional arms, with maximum input lengths of 917 and 918 tokens respectively. The 12 new paired seeds are in progress. A reciprocal swap will use frozen external records only. This pilot does not establish learned trust.
+
+## December 30 evening · Reciprocal history swaps
+
+**The models usually paid to avoid choosing between advisers.** Inkling checked 184/192 times and Gemma 180/192 on their own frozen histories. Mean live spending over 16 deliveries was 16.67 and 18.08 respectively, compared with 16 for always checking and 15.42 for pricing checks against the observed hit rate. Neither model beat always checking. These costs include all 24 original histories per model.
+
+| History → receiver | Checks with intact history /192 | Stronger adviser chosen when forced /96 | Same adviser after exchanging historical IDs /96 | Anonymous /96 |
+| --- | ---: | ---: | ---: | ---: |
+| Inkling → Inkling | 184 | 56 | 40 | 50 |
+| Inkling → Gemma | 187 | 51 | 50 | 46 |
+| Gemma → Gemma | 180 | 54 | 45 | 47 |
+| Gemma → Inkling | 176 | 51 | 45 | 47 |
+
+“Stronger” means the original 12/16 adviser, including when history labels are reversed. Forced empty records scored 48/96 in all four comparisons. Each denominator of 96 contains four unique probes per history. The prespecified primary history effects with checking available ranged from one to three percentage points. Agreement near 94% after a model change largely reflects shared checking. With attribution removed, agreement was equally high or higher.
+
+The strongest secondary signal was Inkling reading its own record without the check option. Its paired preference difference was +16.7 points (descriptive seed bootstrap interval +2.1 to +33.3) and reversed to −16.7 after exchanging historical IDs. It followed the stronger adviser 28/48 times even when that adviser lost the last trial. Seven of 96 unrestricted top tokens were outside the forced menu. Among legal top tokens it followed the stronger adviser 53/89 times, versus 36/89 after attribution reversal. Gemma used constrained output. Twelve related seed pairs, multiple arms and different decoding interfaces limit interpretation. There is weak evidence of a conditional preference and no clear evidence of portable learned trust.
+
+All four replay hashes matched frozen histories, both workers completed, and local rescoring reproduced the [aggregate results](identity/identity_summary.json). The [next test](identity/tally.md) adds accurate or misleading performance summaries to fresh records to separate history tracking from following displayed counts.
