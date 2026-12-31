@@ -151,3 +151,9 @@ The three-call controls match the number of answers, not exact token counts. Gem
 **Next decision.** Separate reliability from presentation. On fresh records, deliberately vary the accuracy of a fixed-format cost table and give receivers feedback about outcomes. Compare against always following the table and always ignoring it before interpreting any change as learned trust.
 
 [Protocol](../../lost_witness/decisions/before/continuous/advice.md) · [Main counts](../../lost_witness/decisions/before/continuous/advice_summary.json) · [Display follow-up](../../lost_witness/decisions/before/continuous/advice_display.md) · [Display counts](../../lost_witness/decisions/before/continuous/advice_display_summary.json) · [Offline scoring replay](../../lost_witness/decisions/before/continuous/advice_replay.py)
+
+## December 30 evening · Same-model identity pilot
+
+The two excluded seeds passed accounting, legal-answer and repeat checks on both hosts. Across four 24-delivery histories per model, including the reversal period, Inkling checked 96/96 times and Gemma 84/96. Buying a check every time can mask any preference between advisers. Before collecting fresh seeds we added a separate forced choice between routes with checking unavailable. The primary spending and trust comparison remains unchanged. See the [frozen protocol and scoring rules](identity/RUN.md).
+
+Both models passed the revised pilot with the additional arms, with maximum input lengths of 917 and 918 tokens respectively. The 12 new paired seeds are in progress. A reciprocal swap will use frozen external records only. This pilot does not establish learned trust.
