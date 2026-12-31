@@ -21,3 +21,7 @@ Approved from December 29, 2026 at 15:07 through January 5, 2027 at 15:07 Pacifi
 Start with the [balanced menu study](../../lost_witness/decisions/before/continuous/stimuli.py). The MacBook tests transfer before the menu. The Mini tests response format independently. Score invalid outputs separately, retain all pairs and report clean pairs alongside them. Group related permutations by underlying problem. Check identity, masking, donor accuracy and shuffle controls before interpretation. Stop a failing branch.
 
 If transfer survives controls, test held-out descriptions with the same meaning and different wording. If input copying explains it, prioritize the frozen policy test. Either result should inform a consequential group decision. Avoid expanding the menu grid solely to fill time.
+
+## Next paired studies
+
+[What survives a change of model?](IDENTITY.md) first measures whether agents with identical weights respond differently to different histories. It then exchanges frozen records between Inkling and Gemma in both directions, with memory and name controls. Both stages are planned. The second stage's interpretation depends on the first.
