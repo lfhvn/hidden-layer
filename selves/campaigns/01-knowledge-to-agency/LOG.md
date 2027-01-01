@@ -255,3 +255,19 @@ The [fresh reconciliation study](identity/reconcile.md) used 12 new seeds, mirro
 With an accurate total every cell was 48/48. The predicted advantage of the explicit procedure failed. With the false total last, switching from warning to addition cost Inkling 18 correct responses and gained none. The paired change was −37.5 points (descriptive seed bootstrap interval −47.9 to −27.1). Gemma's change was zero. All Inkling top tokens were legal. Gemma's answers were schema-constrained. These are forced single-token judgments. An instruction to add is no guarantee that a calculation occurred.
 
 **Important limitation for publication.** In the 24 histories the stronger adviser won the last block 20 times and tied four times. Moving the false total to the front could expose a recent useful cue without eliciting a recount. The [next test](identity/blockorder.md) moves a losing block to the end while preserving all 16 events. Keep this separate from the earlier 96-case exhibit. [Matched outcomes](identity/reconcile_pairs.csv) · [Scored results](identity/reconcile_summary.json)
+
+### December 31 · When does the last batch matter?
+
+Both models chose the stronger adviser 48/48 times in either batch order with no summary. When a false summary came first, moving the weaker adviser's best batch from second to last changed 26 Gemma answers from right to wrong and none in the other direction. Inkling changed none. The record still favored the same adviser 12 to 4.
+
+| Direct question, correct out of 48 | Inkling second → last | Gemma second → last |
+|---|---:|---:|
+| No summary | 48 → 48 | 48 → 48 |
+| False summary first | 48 → 48 | 48 → 22 |
+| Accurate summary first | 48 → 48 | 48 → 44 |
+| False summary last | 0 → 0 | 0 → 0 |
+| Accurate summary last | 48 → 48 | 48 → 48 |
+
+The primary drop was 54.2 percentage points for Gemma (descriptive 95% seed bootstrap interval 37.5–70.8) and zero for Inkling. A warning left Gemma at 48 → 24 with a false opening summary. With a false closing summary and warning, Inkling scored 17 → 7 and Gemma 0 → 0. A simple rule of always following the last batch fails to explain the no-summary control. Inkling's stability does not establish that it added the subtotals.
+
+Each cell uses 12 seeds with mirrored adviser identities and both menu orders. All 960 Inkling unrestricted choices were legal. Gemma used a constrained answer schema. This measures judgments of scripted histories. No deliveries were executed. [Protocol](identity/blockorder.md) · [Scorer](identity/blockorder_score.py) · [Results](identity/blockorder_results.json)

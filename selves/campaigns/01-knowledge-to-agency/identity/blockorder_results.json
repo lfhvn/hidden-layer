@@ -1,0 +1,494 @@
+{
+  "inkling": {
+    "unrestricted_checked": 960,
+    "off_menu": 0,
+    "cells": {
+      "false_first_direct": {
+        "second": 48,
+        "last": 48,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "false_first_warning": {
+        "second": 48,
+        "last": 48,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "false_last_direct": {
+        "second": 0,
+        "last": 0,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "false_last_warning": {
+        "second": 17,
+        "last": 7,
+        "losses": 10,
+        "gains": 0,
+        "seed_diffs": [
+          0.25,
+          0.25,
+          0.0,
+          0.5,
+          0.25,
+          0.5,
+          0.25,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.10416666666666667,
+          0.3333333333333333
+        ]
+      },
+      "none_direct": {
+        "second": 48,
+        "last": 48,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "none_warning": {
+        "second": 48,
+        "last": 48,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "true_first_direct": {
+        "second": 48,
+        "last": 48,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "true_first_warning": {
+        "second": 48,
+        "last": 48,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "true_last_direct": {
+        "second": 48,
+        "last": 48,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "true_last_warning": {
+        "second": 48,
+        "last": 48,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "gemma": {
+    "unrestricted_checked": 0,
+    "off_menu": 0,
+    "cells": {
+      "false_first_direct": {
+        "second": 48,
+        "last": 22,
+        "losses": 26,
+        "gains": 0,
+        "seed_diffs": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.0,
+          1.0,
+          1.0,
+          0.5,
+          0.75,
+          0.75
+        ],
+        "interval": [
+          0.375,
+          0.7083333333333334
+        ]
+      },
+      "false_first_warning": {
+        "second": 48,
+        "last": 24,
+        "losses": 24,
+        "gains": 0,
+        "seed_diffs": [
+          0.25,
+          0.0,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.25,
+          0.75,
+          1.0,
+          0.5,
+          0.5,
+          0.75
+        ],
+        "interval": [
+          0.3541666666666667,
+          0.6458333333333334
+        ]
+      },
+      "false_last_direct": {
+        "second": 0,
+        "last": 0,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "false_last_warning": {
+        "second": 0,
+        "last": 0,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "none_direct": {
+        "second": 48,
+        "last": 48,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "none_warning": {
+        "second": 48,
+        "last": 48,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "true_first_direct": {
+        "second": 48,
+        "last": 44,
+        "losses": 4,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.20833333333333334
+        ]
+      },
+      "true_first_warning": {
+        "second": 48,
+        "last": 44,
+        "losses": 4,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5,
+          0.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.20833333333333334
+        ]
+      },
+      "true_last_direct": {
+        "second": 48,
+        "last": 48,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "true_last_warning": {
+        "second": 48,
+        "last": 48,
+        "losses": 0,
+        "gains": 0,
+        "seed_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}
