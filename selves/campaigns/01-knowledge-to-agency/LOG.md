@@ -240,3 +240,18 @@ Adding a false final tally to the subtotal condition turned 78 correct Inkling a
 The raw records alone were hard for both models. That difficulty cannot fully explain the collapse when the conflicting tally was added to an otherwise usable record. This was a scripted history and a forced judgment about past events. The models may have followed cues in the subtotals without computing a sum. The last line also changes length, position and apparent authority. A next test should cross the position of the false total with an explicit request to reconcile the four subtotals before choosing.
 
 [Protocol](identity/recount.md) · [Matched analysis](identity/recount_summary.json) · [Scorer](identity/recount_score.py)
+
+## December 31 evening · A warning helped Inkling more than instructions to add
+
+The [fresh reconciliation study](identity/reconcile.md) used 12 new seeds, mirrored identities and two answer orders. The prompt was shorter than in the earlier recount. The question concerned the historical winner and no current delivery was present. Each comparison below has 48 matched decisions, with four correct subtotals visible.
+
+| Model and false grand total | Direct question | Generic warning | Explicit addition and comparison |
+| --- | ---: | ---: | ---: |
+| Inkling, total first | 48 | 48 | 48 |
+| Inkling, total last | 0 | 22 | 4 |
+| Gemma 4, total first | 47 | 47 | 47 |
+| Gemma 4, total last | 0 | 0 | 0 |
+
+With an accurate total every cell was 48/48. The predicted advantage of the explicit procedure failed. With the false total last, switching from warning to addition cost Inkling 18 correct responses and gained none. The paired change was −37.5 points (descriptive seed bootstrap interval −47.9 to −27.1). Gemma's change was zero. All Inkling top tokens were legal. Gemma's answers were schema-constrained. These are forced single-token judgments. An instruction to add is no guarantee that a calculation occurred.
+
+**Important limitation for publication.** In the 24 histories the stronger adviser won the last block 20 times and tied four times. Moving the false total to the front could expose a recent useful cue without eliciting a recount. The [next test](identity/blockorder.md) moves a losing block to the end while preserving all 16 events. Keep this separate from the earlier 96-case exhibit. [Matched outcomes](identity/reconcile_pairs.csv) · [Scored results](identity/reconcile_summary.json)
