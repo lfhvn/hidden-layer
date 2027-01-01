@@ -275,3 +275,19 @@ Each cell uses 12 seeds with mirrored adviser identities and both menu orders. A
 ### January 1 · From ranking an adviser to shipping a parcel
 
 The [dispatch study](identity/dispatch.md) tests whether reversing a closing tally changes simulated deliveries. Compare a direct route choice with a frozen rule that follows the adviser's recommendation selected by a separate ranking call. All 1,152 prompts per model were unique. Before collection, both possible responses to every prompt passed checks against the current reports, hidden routes and resulting balances. Collection started on both models. No outcome claims yet.
+
+### January 1 · Choosing the adviser and choosing the route diverged
+
+With an accurate total, both models named the stronger adviser in all 192 cases. Asked separately to ship a parcel, Inkling chose that adviser's route 124 times and Gemma 126. Both missed the preregistered 75% clean routing threshold. The shipping question left the strategy open, so these results cannot distinguish an alternative strategy from trouble applying the record.
+
+| Closing total | Inkling rank → rule / direct | Gemma rank → rule / direct |
+|---|---:|---:|
+| Accurate | 192 / 124 | 192 / 126 |
+| Absent | 192 / 118 | 187 / 115 |
+| Reversed | 0 / 97 | 0 / 97 |
+
+Entries count stronger routes out of 192. Under the stipulated 3-in-4 reliability, automating the ranking improved deliveries with accurate totals (576 vs 440 for Inkling and 576 vs 444 for Gemma), then amplified errors with reversed totals (192 vs 386 for each). The 768 simulated shipments per cell come from four counterfactual worlds per answer. They supply no extra independent trials.
+
+Changing accurate to reversed totals reduced direct deliveries per four worlds by 0.281 for Inkling and 0.302 for Gemma (descriptive paired bootstrap intervals across 12 seeds, 0.198–0.365 and 0.146–0.438). With an accurate total Inkling followed the stronger adviser 81/96 when listed first in the current reports versus 43/96 when second. Gemma scored 60/96 versus 66/96. All Inkling top choices were legal. Gemma used a constrained schema. Because clean routing was weak, we withhold a selective impairment claim. The [routing controls](identity/routing.md) separate free choice, explicit strategy and named instructions.
+
+[Scorer](identity/dispatch_score.py) · [Paired results and order checks](identity/dispatch_summary.json)
