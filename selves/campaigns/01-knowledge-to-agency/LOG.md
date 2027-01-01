@@ -271,3 +271,7 @@ Both models chose the stronger adviser 48/48 times in either batch order with no
 The primary drop was 54.2 percentage points for Gemma (descriptive 95% seed bootstrap interval 37.5–70.8) and zero for Inkling. A warning left Gemma at 48 → 24 with a false opening summary. With a false closing summary and warning, Inkling scored 17 → 7 and Gemma 0 → 0. A simple rule of always following the last batch fails to explain the no-summary control. Inkling's stability does not establish that it added the subtotals.
 
 Each cell uses 12 seeds with mirrored adviser identities and both menu orders. All 960 Inkling unrestricted choices were legal. Gemma used a constrained answer schema. This measures judgments of scripted histories. No deliveries were executed. [Protocol](identity/blockorder.md) · [Scorer](identity/blockorder_score.py) · [Results](identity/blockorder_results.json)
+
+### January 1 · From ranking an adviser to shipping a parcel
+
+The [dispatch study](identity/dispatch.md) tests whether reversing a closing tally changes simulated deliveries. Compare a direct route choice with a frozen rule that follows the adviser's recommendation selected by a separate ranking call. All 1,152 prompts per model were unique. Before collection, both possible responses to every prompt passed checks against the current reports, hidden routes and resulting balances. Collection started on both models. No outcome claims yet.
