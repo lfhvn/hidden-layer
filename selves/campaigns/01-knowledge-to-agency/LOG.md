@@ -291,3 +291,20 @@ Entries count stronger routes out of 192. Under the stipulated 3-in-4 reliabilit
 Changing accurate to reversed totals reduced direct deliveries per four worlds by 0.281 for Inkling and 0.302 for Gemma (descriptive paired bootstrap intervals across 12 seeds, 0.198–0.365 and 0.146–0.438). With an accurate total Inkling followed the stronger adviser 81/96 when listed first in the current reports versus 43/96 when second. Gemma scored 60/96 versus 66/96. All Inkling top choices were legal. Gemma used a constrained schema. Because clean routing was weak, we withhold a selective impairment claim. The [routing controls](identity/routing.md) separate free choice, explicit strategy and named instructions.
 
 [Scorer](identity/dispatch_score.py) · [Paired results and order checks](identity/dispatch_summary.json)
+
+### January 1 · Naming the adviser still leaves room for error
+
+All 192 historical judgments per model identified the stronger adviser without a summary. Explicitly telling the model to follow the better adviser raised Inkling's stronger-route choices by 13 and Gemma's by 8. Even naming the adviser directly failed the preregistered requirement of 90% compliance in each direction.
+
+| Test, out of 192 | Inkling | Gemma |
+|---|---:|---:|
+| Free shipment, chose stronger route | 126 | 106 |
+| Follow the more accurate adviser, chose stronger route | 139 | 114 |
+| Named stronger adviser, followed instruction | 145 | 175 |
+| Named weaker adviser, followed instruction | 89 | 158 |
+
+For explicit policy versus free shipment the changes were +6.8 percentage points for Inkling (21 gains, 8 losses, descriptive seed bootstrap interval +2.1 to +11.5) and +4.2 for Gemma (18 gains, 10 losses, −2.6 to +9.4). Simulated deliveries went from 444 to 470 and 404 to 420 respectively, out of 768 constructed outcomes apiece. Each comparison uses 12 independent history seeds with crossed variants. All Inkling top choices were legal. Gemma used a constrained schema.
+
+In matched cases where only the instructed name changed, Inkling followed both instructions in 46 pairs and chose the opposite both times in 4. Gemma followed both in 141 pairs and reversed both in zero. The remaining pairs kept the same route. This leaves open whether the model struggled to connect names to routes, relied on history, or resisted a costly instruction. The [next diagnostic](identity/overlap.md) changes historical names and route words while preserving the current command. We defer claims about combining reasoning steps.
+
+[Protocol](identity/routing.md) · [Scorer](identity/routing_score.py) · [Outcomes by condition](identity/routing_summary.json) (the weak arm records stronger choices, so compliance is 192 minus that count).
