@@ -325,3 +325,20 @@ The predicted improvement from changing both held on all 12 seeds for each model
 Changing just the old names narrowed Inkling's gap between following the historically stronger and weaker adviser from 144 versus 87 to 122 versus 124, each out of 192. In renamed histories those labels refer only to the original pair. Old names and old route words appear to affect different aspects of behavior. These are instruction scores, with no reward for defying the named adviser in the scoring rule.
 
 The current menu was always north/south. A [held-out crossover](identity/compass.md) tests whether the effect reverses when the current menu becomes east/west. This matters because the old words might differ in salience regardless of overlap. [Protocol](identity/overlap.md) · [Scorer](identity/overlap_score.py) · [Results](identity/overlap_summary.json)
+
+### January 2 · The advantage reversed with the current menu
+
+Both models followed the named adviser more often when earlier deliveries used different route words. Switching the current shipment from north/south to east/west reversed which history helped. This weakens the explanation that east/west is simply easier to read in a record.
+
+| Current routes | Model | Same historical words | Different historical words |
+|---|---|---:|---:|
+| North/south | Inkling | 236/384 | 321/384 |
+| East/west | Inkling | 239/384 | 316/384 |
+| North/south | Gemma | 325/384 | 348/384 |
+| East/west | Gemma | 314/384 | 368/384 |
+
+Averaging the two directions within each of 12 fresh seeds, Inkling improved by 21.1 percentage points (descriptive 95% seed bootstrap interval 16.5 to 25.4) and Gemma by 10.0 (6.3 to 14.2). Both passed the directional criterion and scored 48/48 on each no-history menu. Every full record measured 373 tokens for Inkling and 349 for Gemma. All Inkling top choices were legal. Gemma used a constrained schema.
+
+This establishes a behavioral effect for these two compass pairs. Changing the vocabulary may signal that earlier deliveries are less relevant. The study cannot distinguish that explanation from interference during retrieval. The [shipment follow-up](identity/carry.md) removes the supplied name and tests whether a dispatcher can still use the historical record to improve simulated outcomes.
+
+[Protocol](identity/compass.md) · [Scorer](identity/compass_score.py) · [Results by seed and order](identity/compass_summary.json)
