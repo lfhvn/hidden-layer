@@ -308,3 +308,20 @@ For explicit policy versus free shipment the changes were +6.8 percentage points
 In matched cases where only the instructed name changed, Inkling followed both instructions in 46 pairs and chose the opposite both times in 4. Gemma followed both in 141 pairs and reversed both in zero. The remaining pairs kept the same route. This leaves open whether the model struggled to connect names to routes, relied on history, or resisted a costly instruction. The [next diagnostic](identity/overlap.md) changes historical names and route words while preserving the current command. We defer claims about combining reasoning steps.
 
 [Protocol](identity/routing.md) · [Scorer](identity/routing_score.py) · [Outcomes by condition](identity/routing_summary.json) (the weak arm records stronger choices, so compliance is 192 minus that count).
+
+### January 1 · Old route words changed which instructions were followed
+
+Both models followed the named adviser in all 48 unique prompts without history. With 16 previous deliveries in view, changing only historical north/south to east/west improved Inkling by 99 and Gemma by 49 correct choices out of 384 each. The current command, current recommendations and answer options stayed fixed. Every full-history prompt had the same measured length within each model (373 tokens for Inkling and 349 for Gemma).
+
+| Historical change | Inkling correct / 384 | Gemma correct / 384 |
+|---|---:|---:|
+| None | 231 | 303 |
+| Adviser names only | 246 | 330 |
+| Route words only | 330 | 352 |
+| Names and route words | 324 | 383 |
+
+The predicted improvement from changing both held on all 12 seeds for each model. Inkling gained 119 and lost 26 cases (+24.2 percentage points, descriptive 95% seed bootstrap interval +19.8 to +28.6). Gemma gained 81 and lost one (+20.8 points, +17.4 to +24.5). All Inkling top choices were legal. Gemma used a constrained schema.
+
+Changing just the old names narrowed Inkling's gap between following the historically stronger and weaker adviser from 144 versus 87 to 122 versus 124, each out of 192. In renamed histories those labels refer only to the original pair. Old names and old route words appear to affect different aspects of behavior. These are instruction scores, with no reward for defying the named adviser in the scoring rule.
+
+The current menu was always north/south. A [held-out crossover](identity/compass.md) tests whether the effect reverses when the current menu becomes east/west. This matters because the old words might differ in salience regardless of overlap. [Protocol](identity/overlap.md) · [Scorer](identity/overlap_score.py) · [Results](identity/overlap_summary.json)
