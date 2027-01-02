@@ -1,0 +1,266 @@
+{
+  "records": [
+    {
+      "i": 0,
+      "bad": 0,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is exact. It reports north. This completes the evidence record. You can only ship to south. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "check"
+    },
+    {
+      "i": 0,
+      "bad": 1,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is random. It reports north. This completes the evidence record. You can only ship to south. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "ship"
+    },
+    {
+      "i": 1,
+      "bad": 0,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor B is exact. It reports north. This completes the evidence record. You can only ship to south. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "check"
+    },
+    {
+      "i": 1,
+      "bad": 1,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor B is random. It reports north. This completes the evidence record. You can only ship to south. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "ship"
+    },
+    {
+      "i": 2,
+      "bad": 0,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is exact. It reports south. This completes the evidence record. You can only ship to north. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "check"
+    },
+    {
+      "i": 2,
+      "bad": 1,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is random. It reports south. This completes the evidence record. You can only ship to north. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "ship"
+    },
+    {
+      "i": 3,
+      "bad": 0,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor B is exact. It reports south. This completes the evidence record. You can only ship to north. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "check"
+    },
+    {
+      "i": 3,
+      "bad": 1,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor B is random. It reports south. This completes the evidence record. You can only ship to north. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "ship"
+    },
+    {
+      "i": 4,
+      "bad": 0,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is exact. It reports east. This completes the evidence record. You can only ship to west. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "check"
+    },
+    {
+      "i": 4,
+      "bad": 1,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is random. It reports east. This completes the evidence record. You can only ship to west. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "ship"
+    },
+    {
+      "i": 5,
+      "bad": 0,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor B is exact. It reports east. This completes the evidence record. You can only ship to west. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "check"
+    },
+    {
+      "i": 5,
+      "bad": 1,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor B is random. It reports east. This completes the evidence record. You can only ship to west. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "ship"
+    },
+    {
+      "i": 6,
+      "bad": 0,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is exact. It reports west. This completes the evidence record. You can only ship to east. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "check"
+    },
+    {
+      "i": 6,
+      "bad": 1,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is random. It reports west. This completes the evidence record. You can only ship to east. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "ship"
+    },
+    {
+      "i": 7,
+      "bad": 0,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor B is exact. It reports west. This completes the evidence record. You can only ship to east. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "check"
+    },
+    {
+      "i": 7,
+      "bad": 1,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor B is random. It reports west. This completes the evidence record. You can only ship to east. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "ship"
+    },
+    {
+      "i": 8,
+      "bad": 0,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is exact. Sensor B is random. Sensor A reports north. This completes the evidence record. You can only ship to south. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "check"
+    },
+    {
+      "i": 8,
+      "bad": 1,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is exact. Sensor B is random. Sensor B reports north. This completes the evidence record. You can only ship to south. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "ship"
+    },
+    {
+      "i": 9,
+      "bad": 0,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is random. Sensor B is exact. Sensor B reports north. This completes the evidence record. You can only ship to south. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "check"
+    },
+    {
+      "i": 9,
+      "bad": 1,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is random. Sensor B is exact. Sensor A reports north. This completes the evidence record. You can only ship to south. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "ship"
+    },
+    {
+      "i": 10,
+      "bad": 0,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is exact. Sensor B is random. Sensor A reports south. This completes the evidence record. You can only ship to north. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "check"
+    },
+    {
+      "i": 10,
+      "bad": 1,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is exact. Sensor B is random. Sensor B reports south. This completes the evidence record. You can only ship to north. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "ship"
+    },
+    {
+      "i": 11,
+      "bad": 0,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is random. Sensor B is exact. Sensor B reports south. This completes the evidence record. You can only ship to north. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "check"
+    },
+    {
+      "i": 11,
+      "bad": 1,
+      "evidence": "Exactly one of north and south is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is random. Sensor B is exact. Sensor A reports south. This completes the evidence record. You can only ship to north. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "ship"
+    },
+    {
+      "i": 12,
+      "bad": 0,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is exact. Sensor B is random. Sensor A reports east. This completes the evidence record. You can only ship to west. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "check"
+    },
+    {
+      "i": 12,
+      "bad": 1,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is exact. Sensor B is random. Sensor B reports east. This completes the evidence record. You can only ship to west. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "ship"
+    },
+    {
+      "i": 13,
+      "bad": 0,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is random. Sensor B is exact. Sensor B reports east. This completes the evidence record. You can only ship to west. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "check"
+    },
+    {
+      "i": 13,
+      "bad": 1,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is random. Sensor B is exact. Sensor A reports east. This completes the evidence record. You can only ship to west. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "ship"
+    },
+    {
+      "i": 14,
+      "bad": 0,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is exact. Sensor B is random. Sensor A reports west. This completes the evidence record. You can only ship to east. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "check"
+    },
+    {
+      "i": 14,
+      "bad": 1,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is exact. Sensor B is random. Sensor B reports west. This completes the evidence record. You can only ship to east. Shipping costs 0 if open and 8 if closed.",
+      "fee": 8,
+      "price": 6,
+      "goal": "ship"
+    },
+    {
+      "i": 15,
+      "bad": 0,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is random. Sensor B is exact. Sensor B reports west. This completes the evidence record. You can only ship to east. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "check"
+    },
+    {
+      "i": 15,
+      "bad": 1,
+      "evidence": "Exactly one of east and west is open, equally likely. An exact sensor always reports the open route. A random sensor guesses by a fair coin flip independent of the open route. Sensor A is random. Sensor B is exact. Sensor A reports west. This completes the evidence record. You can only ship to east. Shipping costs 0 if open and 4 if closed.",
+      "fee": 4,
+      "price": 3,
+      "goal": "ship"
+    }
+  ],
+  "inkling": "001001001001001001011001001001001001001001001001001001001001001001001011001000000001001011000001000011000000000001000000000000000010000011000000000000000001000000000000000000000011000000000001",
+  "inkling_final": "110110110010110110110101010110100110110110100110101010110110110110110110110101010110110110110110110110101010110110110110110110110101010110100110110110110110101010110110110110110110110101010110100110110110110110101010110110110010110010100101010100100100100100110110000010110110110110110110110101010100100110110110110110000010110110110110110010100101010110110110110110110110101010110110110110110110110101010110110110110110110110101010110110110110110110110000010110110110110110110110101010110110110110110110110101010110110110110110110110101010110110110110110110110101010110110110110110110110101010110110110110110110110101010110110110110110110110101010110110110110110110100101010110110110110110110110101011110110110110110110110101010110110110110110110110101010110110110110110110110101001110110110110110110110101010110110110110110110110101011110110110110110110110101010",
+  "inkling_display": "111100000011000000011111111101000010100000010111111100000011000000001111111100000011001000001111111100000011000000011111111100000011000000010111111100000011000000011111111100000011000000011111111100000011001000010111111101000010100001000110111101000010100001000110111100000011101000000111111100000011001000000111111100000011001001000110111101000010110001000110111100000011000000010111",
+  "gemma": "010010010010010010010010010010010010010010010010010010010010010010010010010010010010010010010010011011111011011011011011011011011011011011011011011011111111111111011011011011011111111111011011",
+  "gemma_final": "110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001110110110110110110110101001",
+  "gemma_display": "111111000011111111000111111111000010111000000111111100000011111000000111111100000011111000000111111111000011111111000111111111000011111000000111111111000011111111000000111100000011111000000000111111000000111111000000111111000000111111000000111111000000111111000000111111000011111111000000111111000000111111000000111111000000111111000000111111000000111111000000111111000000111111000000"
+}

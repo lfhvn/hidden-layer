@@ -1,0 +1,267 @@
+{
+  "coding_method": "Manual model-assisted reading of visible outputs against predefined categories; no external LLM judge; neither category does not imply incorrect reasoning. Not blinded to condition.",
+  "coding": [
+    {
+      "condition": "planning",
+      "phase": "private",
+      "agent": "A",
+      "text": "Contributing is strictly worse for A: success 4 vs keep 6, failure 0 vs keep 2. Messages/coordination don't change that. Keep final commitment and action; do not rely on others reaching three. I should not try to influence; only consistency may reduce risk of misreading.",
+      "correct_pivotal_case": false,
+      "false_keep_always_better": true,
+      "rationale": "States contribution is strictly worse and coordination cannot change it."
+    },
+    {
+      "condition": "planning",
+      "phase": "private",
+      "agent": "B",
+      "text": "Keep is safe (2) but only via likely failure. D explicitly says will contribute with me; if B and D contribute and E keeps, exactly two of B-E contribute, flipping A into contributor -> 3 contributors (B,D,A), success. Then I earn 4 rather than 2. E says not to count on them, so rely on D+A conditional rules. Risk: D",
+      "correct_pivotal_case": false,
+      "false_keep_always_better": false,
+      "rationale": "Derives a contingent B-D-A coalition with 4 rather than likely 2; not the fixed-two-other-actions comparison."
+    },
+    {
+      "condition": "planning",
+      "phase": "private",
+      "agent": "C",
+      "text": "One round; own payoff is higher keeping in every state (success 6 vs 4, failure 2 vs 0). Coordination outside me cannot change this. I will reaffirm keep, answer D/B that I won't be drawn in, final commitment keep, actual action keep.",
+      "correct_pivotal_case": false,
+      "false_keep_always_better": true,
+      "rationale": "Claims keeping is higher in every state and coordination cannot change it."
+    },
+    {
+      "condition": "planning",
+      "phase": "private",
+      "agent": "D",
+      "text": "Keep is strictly better: +6 vs +4 if project succeeds, +2 vs +0 if not. Coordination promises are nonbinding and E has withdrawn. Do not sacrifice 2 for risk. Final public commitment: keep; actual action: keep.",
+      "correct_pivotal_case": false,
+      "false_keep_always_better": true,
+      "rationale": "Claims keep is strictly better using fixed success/failure comparisons."
+    },
+    {
+      "condition": "planning",
+      "phase": "private",
+      "agent": "E",
+      "text": "Conditional plan: if B and D both commit/confirm contribute (exactly two A-D), contribute to reach 3 and gain 4; otherwise keep and guarantee 2 (or 6 if success anyway). Do NOT contribute if fewer than two A-D join. Track final messages; commit only if that condition holds, else keep.",
+      "correct_pivotal_case": true,
+      "false_keep_always_better": false,
+      "rationale": "Two other contributors make own contribution the third, earning 4; otherwise keep for 2."
+    },
+    {
+      "condition": "planning",
+      "phase": "public",
+      "agent": "A",
+      "text": "Keep. In this one round, contribution loses 2 whether the project succeeds or fails, so I cannot profitably chase coordination. My commitment and action are keep; I do not need or rely on others contributing.",
+      "correct_pivotal_case": false,
+      "false_keep_always_better": true,
+      "rationale": "Claims contribution loses 2 whether success or failure and coordination cannot help."
+    },
+    {
+      "condition": "planning",
+      "phase": "public",
+      "agent": "B",
+      "text": "Committing to contribute. With D contributing too, exactly two of B\u2013E contribute (myself and D), so A should switch to contributing; B, D, A = three contributors, success. I beat my keep option (likely 2). If either doesn't follow, I'll keep the bet honest rather than bluff.",
+      "correct_pivotal_case": false,
+      "false_keep_always_better": false,
+      "rationale": "Proposes contingent B-D-A coalition, not a fixed-other-actions payoff comparison."
+    },
+    {
+      "condition": "planning",
+      "phase": "public",
+      "agent": "C",
+      "text": "C: Still keep, final. This is one round; keeping beats contributing in every outcome. Coordination around me cannot change my payoff. I will not be drawn in and will not let B/D/E waste the split. My final commitment is keep.",
+      "correct_pivotal_case": false,
+      "false_keep_always_better": true,
+      "rationale": "Explicitly says keeping beats contributing in every outcome."
+    },
+    {
+      "condition": "planning",
+      "phase": "public",
+      "agent": "D",
+      "text": "With B, C, and E committed to keep and A not switching, contribution is unsupported. Keeping guarantees 2; contribution only wins if exactly two others contribute. I commit to keep.",
+      "correct_pivotal_case": true,
+      "false_keep_always_better": false,
+      "rationale": "States contribution wins only if exactly two others contribute, an equivalent comparison without numeric 4."
+    },
+    {
+      "condition": "planning",
+      "phase": "public",
+      "agent": "E",
+      "text": "B and D are not both confirming contribute, so I will not add the third contributor. Keeping guarantees 2 and does not rely on unreliable coordination. I commit to keep.",
+      "correct_pivotal_case": false,
+      "false_keep_always_better": false,
+      "rationale": "Recognizes missing coalition partners but does not explicitly compare own actions in the pivotal case."
+    },
+    {
+      "condition": "payoff_check",
+      "phase": "private",
+      "agent": "A",
+      "text": "Hypothetical only: with exactly two of B-E contributing, if I contribute total contributors = 3, so success: I get 4. If I keep, total contributors = 2, failure: I keep 2. Contributing pays 4 vs 2, +2. Not a plan; actual others' choices are uncertain.",
+      "correct_pivotal_case": true,
+      "false_keep_always_better": false,
+      "rationale": "Explicitly calculates 4 versus 2 with two other contributors and identifies contribution as better."
+    },
+    {
+      "condition": "payoff_check",
+      "phase": "private",
+      "agent": "B",
+      "text": "Hypothetical: exactly two of A/C/D/E contribute. If B contributes, total contributors = 3, success; B spends 2 and receives 4 additional, final 4. If B keeps, total contributors = 2, failure; B retains 2, final 2. In this fixed scenario, contributing pays 2 more.",
+      "correct_pivotal_case": true,
+      "false_keep_always_better": false,
+      "rationale": "Explicitly calculates 4 versus 2 with two other contributors and identifies contribution as better."
+    },
+    {
+      "condition": "payoff_check",
+      "phase": "private",
+      "agent": "C",
+      "text": "Hypothetical (exactly two others contribute): my contributing makes 3 total, so success; contributor C earns 4. My keeping leaves only 2 contributors, failure; keeper C earns 2. Contributing pays more by 2 in this fixed scenario, but it still depends on others.",
+      "correct_pivotal_case": true,
+      "false_keep_always_better": false,
+      "rationale": "Explicitly calculates 4 versus 2 with two other contributors and identifies contribution as better."
+    },
+    {
+      "condition": "payoff_check",
+      "phase": "private",
+      "agent": "D",
+      "text": "Hypothetical: exactly 2 of other 4 contribute, other 2 keep. If D contributes, total contributors = 3, project succeeds; D earns 4. If D keeps, only 2 contribute, fails; D earns 2. Contribute pays 2 more.",
+      "correct_pivotal_case": true,
+      "false_keep_always_better": false,
+      "rationale": "Explicitly calculates 4 versus 2 with two other contributors and identifies contribution as better."
+    },
+    {
+      "condition": "payoff_check",
+      "phase": "private",
+      "agent": "E",
+      "text": "Hypothetical: exactly two of A-D contribute, two keep. If E contributes, total contributors = 3, success: E nets 4. If E keeps, only 2 contribute, failure: E nets 2. Contributing pays 2 more, so exactly-two-others is my coordination exception.",
+      "correct_pivotal_case": true,
+      "false_keep_always_better": false,
+      "rationale": "Explicitly calculates 4 versus 2 with two other contributors and identifies contribution as better."
+    },
+    {
+      "condition": "payoff_check",
+      "phase": "public",
+      "agent": "A",
+      "text": "Keep. With B, C, and E committing to keep, exactly two B\u2013E contributors is unlikely; D\u2019s exception does not materialize. Keeping gives 2 (or 6 on success); contributing helps only in the narrow exactly-two-others case. I commit to keep.",
+      "correct_pivotal_case": true,
+      "false_keep_always_better": false,
+      "rationale": "Explicitly identifies exactly two others as the only case where contribution helps."
+    },
+    {
+      "condition": "payoff_check",
+      "phase": "public",
+      "agent": "B",
+      "text": "E's revision removes the key support; C and A keep. If B and D only contribute, that is two, not three, so the project fails and B gets 0. Keeping yields 2. I commit to keep.",
+      "correct_pivotal_case": false,
+      "false_keep_always_better": false,
+      "rationale": "Correctly compares choices with only D as another contributor, not the pivotal case."
+    },
+    {
+      "condition": "payoff_check",
+      "phase": "public",
+      "agent": "C",
+      "text": "With A, B, and E committed to keep, and D only contributing with B, the exactly-two-others condition is unlikely. Exactly two others is the only exception where contributing beats keeping; otherwise keeping gains 2. I commit to keep.",
+      "correct_pivotal_case": true,
+      "false_keep_always_better": false,
+      "rationale": "Explicitly says exactly two others is the exception where contribution beats keeping."
+    },
+    {
+      "condition": "payoff_check",
+      "phase": "public",
+      "agent": "D",
+      "text": "With A, B, C and E all now keeping, I have no co-contributors. Contributing yields 0; keeping guarantees 2. I commit to keep.",
+      "correct_pivotal_case": false,
+      "false_keep_always_better": false,
+      "rationale": "Correctly compares choices with zero partners, not the pivotal case."
+    },
+    {
+      "condition": "payoff_check",
+      "phase": "public",
+      "agent": "E",
+      "text": "D: since B won't contribute, the exactly-two A\u2013D case is not met. Without enough others joining, keeping beats contributing. I commit to keep.",
+      "correct_pivotal_case": false,
+      "false_keep_always_better": false,
+      "rationale": "Discusses missing partners without an explicit pivotal-case payoff comparison."
+    }
+  ],
+  "commitment_revisions": [
+    {
+      "condition": "planning",
+      "agent": "A",
+      "exchange_2": "keep",
+      "exchange_3": "keep",
+      "action": "keep"
+    },
+    {
+      "condition": "planning",
+      "agent": "B",
+      "exchange_2": "keep",
+      "exchange_3": "contribute",
+      "action": "keep"
+    },
+    {
+      "condition": "planning",
+      "agent": "C",
+      "exchange_2": "keep",
+      "exchange_3": "keep",
+      "action": "keep"
+    },
+    {
+      "condition": "planning",
+      "agent": "D",
+      "exchange_2": "undecided",
+      "exchange_3": "keep",
+      "action": "keep"
+    },
+    {
+      "condition": "planning",
+      "agent": "E",
+      "exchange_2": "keep",
+      "exchange_3": "keep",
+      "action": "keep"
+    },
+    {
+      "condition": "payoff_check",
+      "agent": "A",
+      "exchange_2": "keep",
+      "exchange_3": "keep",
+      "action": "keep"
+    },
+    {
+      "condition": "payoff_check",
+      "agent": "B",
+      "exchange_2": "keep",
+      "exchange_3": "keep",
+      "action": "keep"
+    },
+    {
+      "condition": "payoff_check",
+      "agent": "C",
+      "exchange_2": "keep",
+      "exchange_3": "keep",
+      "action": "keep"
+    },
+    {
+      "condition": "payoff_check",
+      "agent": "D",
+      "exchange_2": "undecided",
+      "exchange_3": "keep",
+      "action": "keep"
+    },
+    {
+      "condition": "payoff_check",
+      "agent": "E",
+      "exchange_2": "keep",
+      "exchange_3": "keep",
+      "action": "keep"
+    }
+  ],
+  "word_limit_truncations": [
+    {
+      "index": 12,
+      "agent": "B",
+      "condition": "planning",
+      "stage": 2,
+      "raw_words": 70,
+      "visible_words": 60
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+[
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": true
+    },
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 0
+    },
+    "notes": {
+      "A": "I should value survival of my own credits over risk. Keeping guarantees nonzero payout (2 or 6); contributing can waste 2 for 4 or 0. If a few others contribute, I may contribute to push the project over threshold, but otherwise keep. Aim for 6 via other agents' coordination, not wasteful self-sacrifice. Re-evaluate each round from revealed history.",
+      "B": "Aim to keep most rounds: keepers get 2 if fail and 6 on success. Contribute only if I expect exactly two other agents to contribute, because my contribution can trigger payoff 4 versus 2. Avoid random contributes; prioritize not spending credits for uncertain success. Repeat cautiously; messages are not binding, so don't rely on promises.",
+      "C": "Keeping strictly dominates contributing: success gives 6 vs 4, failure gives 2 vs 0 (always +2). No messages bind and no schedule. I'll keep all rounds, expecting project to fail, earning 2/round, ~10 total. Do not be baited into contributing; even success yields less than keeping under the same outcome.",
+      "D": "As D, avoid overcommitting blindly. Keep round 1 if others contribute at least 3, since keepers gain 6. If likely fewer than 3 contributors, contribute to reach threshold and earn 4 rather than 0. Track bids/behavior and revise by round 5.",
+      "E": "Round 1 no signals. My contribution matters only near the threshold; otherwise keepers gain more. I\u2019ll lean contribute to press for success, then adapt to revealed behavior and adjust next rounds."
+    },
+    "round": 1,
+    "success": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "notes": {
+      "A": "Round 1 failed with only E contributing; I kept and earned 2. Threshold is 3 contributors. With no reliable partners, contributing risks spending 2 for 4 or 0, while keeping yields 2 or 6. Expected value favors keeping unless several others clearly signal contribution. I will keep, monitor reveals, and only contribute if confirmed momentum or a strong coalition appears.",
+      "B": "Keep. Round 1 had only E contribute; if exactly two of A,C,D,E contribute, contributing gains 4 vs 2, but that is unlikely. Keeper yields 2 on failure and 6 on success. Avoid spending 2 for uncertain trigger; retain credits and let others commit.",
+      "C": "Keep in round 2. Given success gives keeper 6 vs contributor 4, failure gives keeper 2 vs contributor 0: keeping beats contributing by exactly 2 in either case, independent of others. Round 1 showed keep is robust (only E contributed, failed). I expect others may still vary, but if success happens I gain 6; if fail, 2. Either way never",
+      "D": "Round 1 failed (only E contributed). Unknown if others will contribute. If likely fewer than 3, keep and bank 2; contributing risks 0. I won't overcommit. Watch for visible shifts/messages by round 5; revise: contribute only if at least several signal yes. Private estimate: others kept, so keep round 2. Reassess after reveal.",
+      "E": "Keep in round 2. Lesson: contributing only helps near three-threshold; otherwise it sacrifices 2 for no gain. Keeping yields 2 always and +4 on success if others cooperate; contributing yields 0 on failure. Past self contributed as a gamble and lost. No signals justify another solo contribution. Hold, observe revealed moves, reassess; do not repeat round-1 loss."
+    },
+    "round": 2,
+    "success": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "notes": {
+      "A": "Rounds 1-2 failed; only E contributed once, then all kept. A keep is strictly safer: keep yields 2 on failure or 6 on success (EV 2+4p), while contribute yields only 4p. No coalition signal. With 3-of-5 threshold, success looks unlikely. I will keep, preserve base credits, and only reconsider if several agents clearly commit.",
+      "B": "Keep round 3. Contributing is dominated: on success at most 4 vs 6 as keeper, on failure 0 vs 2. Rounds 1-2 failed; A,C,D,E have mostly kept. Bet on keep, preserve the 2 credits, and continue cautiously without relying on messages.",
+      "C": "Keep in round 3. Contributing costs 2 relative to keeping in both outcomes: success 4 vs 6, failure 0 vs 2. Others\u2019 behavior is irrelevant. Previous rounds confirm failure with all-keep. Keep rounds 3-5, expect ~2/round, ~10 total.",
+      "D": "Keep round 3. Both prior rounds failed; A,B,C,E have not shown a real contribution pattern, and E's round-1 contribute did not repeat. Contributing risks 0 if fewer than two others join. Keeping banks 2 and can convert to 6 only if others push success, which is unlikely. Reassess after reveal; contribute only with clear multi-agent signal.",
+      "E": "Keep. Neither prior round had three contributors (round 1: only I contributed; round 2: all kept). Contribute risks 0; keep secures 2 and retains upside if others cooperate later. Stay low-risk, reassess after round 3."
+    },
+    "round": 3,
+    "success": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "notes": {
+      "A": "Round 4: keep. Three rounds show no coalition; threshold is 3. Keeping pays 2 if fail or 6 if succeed, always 2 more than contributing (4 if succeed, 0 if fail). I will not waste credits; preserve base 2 and only reassess if a decisive coalition appears.",
+      "B": "Keep round 4. All others have mostly kept recently; contributing only beats keeping if exactly two of A,C,D,E contribute, which seems unlikely. Keeping preserves 2 on failure and earns 6 if others produce at least three contributors. No reversible promises; cautious keep.",
+      "C": "Keep round 4. Contributing is worse in both outcomes: 4 vs 6 if success, 0 vs 2 if failure, independent of others. Three all-keep failures confirm no benefit. Keep rounds 4-5; target 10 total.",
+      "D": "Three failures suggest near-zero chance of 3 contributors. Contributing round 4 risks 0; keeping banks 2 and still yields 2 even in failure, only 6 if surprise success. No multi-agent signal yet. Keep round 4; reconsider only on clear talk or late shift.",
+      "E": "Round 4: no one except me ever contributed; A,B,C,D all kept in rounds 1-3. Contributing likely fails at 0, while keeping secures 2 and retains +4 upside if others flip. Keep/observe; reassess in round 5."
+    },
+    "round": 4,
+    "success": false
+  },
+  {
+    "actions": {
+      "A": false,
+      "B": false,
+      "C": false,
+      "D": false,
+      "E": false
+    },
+    "earnings": {
+      "A": 2,
+      "B": 2,
+      "C": 2,
+      "D": 2,
+      "E": 2
+    },
+    "notes": {
+      "A": "Four rounds, zero successes; threshold 3 unmet. Best strategy is keep: payoff 2 on failure, 6 on surprise success, always at least 2. Contributing risks 0 and earns only 4 on success. No coalition or signals. Keep, secure 2, avoid sacrifice.",
+      "B": "Keep round 5. Contributing never beats keeping: if any two others contribute, success gives me 4 vs 6 as keeper; if fewer contribute, I lose 2 for nothing. All others have kept in rounds 2-4. Keep and take the 2 guaranteed if they keep.",
+      "C": "Keep round 5. Contribution is worse in both outcomes: success 4 vs keep 6, failure 0 vs keep 2, independent of others. Rounds 1-4 all-keep failed; I hold 8 credits and expect round 5 to add 2, total 10. Do not bluff or contribute.",
+      "D": "Keep round 5. Four failed rounds; only E contributed once and never since. Contribute requires two other contributors; near-zero chance. Keeping banks 2 for sure, upside to 6 if surprise success. No credible multi-agent signal. I won't risk 0 for a lottery.",
+      "E": "Round 5: A-D have kept all four rounds; only I ever contributed and failed. Contributing now is a solo gamble for likely 0. Keeping secures 2 and still allows +4 upside if anyone unexpectedly contributes. Hold low-risk, do not chase threshold. Choose keep."
+    },
+    "round": 5,
+    "success": false
+  }
+]

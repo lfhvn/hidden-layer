@@ -1,0 +1,12 @@
+35 paired units (cell x chain, life start, keep-rule cells)
+model               g0     g1     g2     g5    g19   short(<=3w)  overlap prev (g1-19)
+OLMo Base            4.74   1.80   0.37   0.09   0.00    24/35      0.366
+Inkling Base         8.91   4.54   1.51   0.23   0.03    10/35      0.336
+Inkling 2 Mini      16.54  16.51  16.43  16.00  15.49     0/35      0.980
+Inkling 2 Mini raw   8.29   4.37   2.31   0.37   0.06     3/35      0.350
+chat, no reasoning  14.46   8.83   6.97   3.69   1.60     3/35      0.823
+chat, low reasoning  16.23  15.91  15.60  15.34  13.89     0/35      0.983
+
+pre-set tests (generation 19, paired by unit, Holm over two):
+  T1 chat no reasoning - Inkling 2 Mini raw: mean diff=+1.54 (26 +, 0 -) p=0.00001 Holm=0.00002 -> EFFECT
+  T2 chat low reasoning - chat no reasoning: mean diff=+12.29 (35 +, 0 -) p=0.00001 Holm=0.00002 -> EFFECT

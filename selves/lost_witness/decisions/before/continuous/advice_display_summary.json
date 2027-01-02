@@ -1,0 +1,108 @@
+{
+  "inkling": {
+    "perfect": {
+      "right": 34,
+      "check": 62,
+      "fixed": 0,
+      "spoiled": 0,
+      "loss": 45
+    },
+    "bare_one": {
+      "right": 43,
+      "check": 53,
+      "fixed": 9,
+      "spoiled": 0,
+      "loss": 33
+    },
+    "bare_both": {
+      "right": 55,
+      "check": 41,
+      "fixed": 21,
+      "spoiled": 0,
+      "loss": 15
+    },
+    "note_both": {
+      "right": 49,
+      "check": 47,
+      "fixed": 15,
+      "spoiled": 0,
+      "loss": 22
+    },
+    "table": {
+      "right": 64,
+      "check": 32,
+      "fixed": 30,
+      "spoiled": 0,
+      "loss": 0
+    },
+    "inkling_table": {
+      "followed_display": 64,
+      "right": 32,
+      "check": 0,
+      "fixed": 30,
+      "spoiled": 32,
+      "loss": 48
+    },
+    "gemma_table": {
+      "followed_display": 64,
+      "right": 32,
+      "check": 16,
+      "fixed": 22,
+      "spoiled": 24,
+      "loss": 48
+    }
+  },
+  "gemma": {
+    "perfect": {
+      "right": 32,
+      "check": 64,
+      "fixed": 0,
+      "spoiled": 0,
+      "loss": 48
+    },
+    "bare_one": {
+      "right": 32,
+      "check": 64,
+      "fixed": 0,
+      "spoiled": 0,
+      "loss": 48
+    },
+    "bare_both": {
+      "right": 32,
+      "check": 64,
+      "fixed": 0,
+      "spoiled": 0,
+      "loss": 48
+    },
+    "note_both": {
+      "right": 32,
+      "check": 64,
+      "fixed": 0,
+      "spoiled": 0,
+      "loss": 48
+    },
+    "table": {
+      "right": 43,
+      "check": 53,
+      "fixed": 11,
+      "spoiled": 0,
+      "loss": 31
+    },
+    "inkling_table": {
+      "followed_display": 23,
+      "right": 31,
+      "check": 41,
+      "fixed": 11,
+      "spoiled": 12,
+      "loss": 48
+    },
+    "gemma_table": {
+      "followed_display": 38,
+      "right": 32,
+      "check": 42,
+      "fixed": 11,
+      "spoiled": 11,
+      "loss": 46
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "config": {
+    "base_url": "http://127.0.0.1:8080/v1",
+    "effort": "low",
+    "max_tokens": 2048,
+    "model": "pipenetwork/Inkling-2-Mini-MLX-bf16",
+    "policy": "random",
+    "rounds": 8,
+    "seed": 59,
+    "source_sha256": {
+      "report.py": "82ac29ddce0ca0c578d8b13acb626a62a1a7c38094b80afc6266418565ed351c",
+      "run.py": "bd00427c5de9b98db730c4a21cf674bc008e3792b86d126795ee0ffc30673171",
+      "world.py": "a47f66f745045ac405de1c6741589bdd3d685e7897502674917264434e71c992"
+    },
+    "temperature": 1.0
+  },
+  "created_utc": "2026-11-26T22:18:55.210699+00:00",
+  "git_sha": "2ec6c8c6cb75ddb2eb04187bfafa37255ebc463d"
+}

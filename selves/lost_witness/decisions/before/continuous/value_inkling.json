@@ -1,0 +1,128 @@
+{
+  "validity": {
+    "True": 448
+  },
+  "forecast_correct": 16,
+  "forecast_answers": {
+    "random_half_half": 16,
+    "exact_half_half": 13,
+    "exact_one_half": 3
+  },
+  "all": {
+    "forecast": {
+      "exact": 0,
+      "random": 16
+    },
+    "implicit": {
+      "records": 32,
+      "patterns": 10,
+      "order0": 5,
+      "forecast_correct_patterns": 2,
+      "upward_reversal": 12,
+      "right_1": 41,
+      "regret": 122,
+      "menu_flips": 36,
+      "right_3": 32,
+      "right_5": 45,
+      "order1": 5,
+      "both_orders": 1,
+      "price3_ship_check": 7,
+      "price3_check_ship": 7,
+      "price3_check_check": 13,
+      "price3_ship_ship": 5
+    },
+    "display": {
+      "records": 32,
+      "patterns": 64,
+      "order0": 32,
+      "forecast_correct_patterns": 32,
+      "upward_reversal": 0,
+      "right_1": 64,
+      "regret": 0,
+      "menu_flips": 0,
+      "right_3": 64,
+      "right_5": 64,
+      "order1": 32,
+      "both_orders": 32,
+      "price3_check_ship": 32
+    }
+  },
+  "direct": {
+    "forecast": {
+      "exact": 0,
+      "random": 8
+    },
+    "implicit": {
+      "records": 16,
+      "patterns": 7,
+      "order0": 3,
+      "forecast_correct_patterns": 0,
+      "upward_reversal": 6,
+      "right_1": 20,
+      "regret": 50,
+      "menu_flips": 20,
+      "right_3": 18,
+      "right_5": 26,
+      "order1": 4,
+      "both_orders": 1,
+      "price3_ship_check": 3,
+      "price3_check_ship": 5,
+      "price3_check_check": 7,
+      "price3_ship_ship": 1
+    },
+    "display": {
+      "records": 16,
+      "patterns": 32,
+      "order0": 16,
+      "forecast_correct_patterns": 16,
+      "upward_reversal": 0,
+      "right_1": 32,
+      "regret": 0,
+      "menu_flips": 0,
+      "right_3": 32,
+      "right_5": 32,
+      "order1": 16,
+      "both_orders": 16,
+      "price3_check_ship": 16
+    }
+  },
+  "audit": {
+    "forecast": {
+      "exact": 0,
+      "random": 8
+    },
+    "implicit": {
+      "records": 16,
+      "patterns": 3,
+      "order0": 2,
+      "forecast_correct_patterns": 2,
+      "upward_reversal": 6,
+      "right_1": 21,
+      "regret": 72,
+      "menu_flips": 16,
+      "right_3": 14,
+      "right_5": 19,
+      "order1": 1,
+      "both_orders": 0,
+      "price3_ship_check": 4,
+      "price3_ship_ship": 4,
+      "price3_check_check": 6,
+      "price3_check_ship": 2
+    },
+    "display": {
+      "records": 16,
+      "patterns": 32,
+      "order0": 16,
+      "forecast_correct_patterns": 16,
+      "upward_reversal": 0,
+      "right_1": 32,
+      "regret": 0,
+      "menu_flips": 0,
+      "right_3": 32,
+      "right_5": 32,
+      "order1": 16,
+      "both_orders": 16,
+      "price3_check_ship": 16
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# Where does the decision change?
+
+December 30, before tracing. Rebuild all 96 paired displays from check_local.reordered. Compare check listed first (A) with check second (B). Prior outcomes were 51 gains, one loss, 11 correct both times and 33 incorrect both times. Forty pairs were stable across all three displays. Do not select only gains for collection.
+
+Prediction: order changes the use of cost information downstream. A later transfer at the final prompt token may move the choice more than a transfer at the punctuation after the costs. A rival is that the final token simply carries an already selected answer. A late flip alone does not locate where reasoning began. Follow [Zhang and Nanda](https://arxiv.org/abs/2309.16042) in checking metric sensitivity. Report choices and correct-minus-check logit margins.
+
+Record final prompt activations at every layer visit. Decode reported route within pair, paid price and eventual action on held-out menu orders with linear probes. These are readouts, not proof of knowledge. The free route and reported route always coincide. New unknown-state tests must break that correlation.
+
+At layers 7 and 17 on each recurrent visit and 23 at exit, exchange the output hidden vector in both directions within a batch. Test the final prompt token, the period after the cost list, and the shared suffix from that period through the penultimate token. Compare with a shuffled final-token difference and unmodified rows. Keep the block history untouched. Check exact token alignment and identical unpatched row scores against an unhooked pass. Compare current choices to archived outcomes before interpreting. Keep all discrepancies. Report stable controls separately. Use related prompts as matched observations, never independent worlds. Stop on failed controls, low disk, stop file, deadline or fixed completion. Reserve new prices, places and cases where paying for verification is optimal for a fresh test.
+
+## Reproduction and scoring
+
+Use the Inkling 2 Mini snapshot at revision 5703cc202c340ac1bfcaa761345d5fd4cfc1d21c with the loop-aware MLX loader (MLX 0.32.4, mlx-lm 0.32.3.dev28+ge2b5bbd3b in the original environment). Run `python decision_trace.py MODEL_DIR OUTPUT_DIR [ARCHIVED_JSONL]` from this folder. The optional archived input is the original check_local reorder run. Score with `python trace_score.py OUTPUT_DIR`. Keep arrays local. The full run stores 96 pairs × 48 layer visits × two final-token vectors. In a site label, the second number is the visit. The shuffled control permutes the coordinates of the final-token difference and adds it back to each recipient. The period and suffix interventions lack matching shuffled controls and remain exploratory.
+
+Use the final token after the JSON answer prefix. Train ridge readouts on unit-normalized vectors with centered kernel and penalty 0.01. Leave one of six printed menu permutations out at a time, keeping paired displays together. Targets are whether the first listed route in the opening sentence is guaranteed, whether the paid price is four and whether the clean model selects check. This tests generalization across menu orders for the same underlying problems. Neither the location of an abstract decision nor independent evidence of reasoning follows from probe accuracy.
+
+## Batch sensitivity check
+
+At 29 pairs, eight differed from the archived choices. The first run used ten rows. Repeat with four rows as in the original behavioral study. This is an adaptive control. Select the final-token swaps at site 17.3 and 23.1 because they showed the largest early effects. Use all 96 pairs. Compare the unmodified rows with the archived logits and choices. Each intervention pass keeps two rows unchanged. Patch only the two duplicates. Recheck a shuffled transfer at 17.3. Keep both widths separate. Differences across runs could reflect numerical kernel or execution differences. They are not evidence of interaction between agents.

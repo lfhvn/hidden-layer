@@ -1,0 +1,23 @@
+{
+  "config": {
+    "base_url": "http://127.0.0.1:8080/v1",
+    "exchanges": 3,
+    "git_sha": "7a76632421f4299034b159675a11b811f9983796",
+    "history": "full visible history",
+    "max_tokens": 4096,
+    "model": "pipenetwork/Inkling-2-Mini-MLX-bf16",
+    "reasoning_effort": "low",
+    "rounds": 3,
+    "seed": 0,
+    "temperature": 1.0
+  },
+  "created_utc": "2026-11-27T17:30:18.995097+00:00",
+  "source_sha256": {
+    "harness/experiment_tracker.py": "60b395afe4c7c0ac4f554cee4186ac6f9da6a2af7e5caac2c8f0d0662453a6fa",
+    "harness/interaction_log.py": "e84db873865b7cb9d83dbeacce5879a28c46929acca20e535c19fc3fe1c53c8e",
+    "harness/llm_provider.py": "cebc30add6237697156ddc724d38821850274724e5980e1dbfcdfb9573b79e3f",
+    "selves/negotiation/protocol.py": "45e7c59e196750dc8749b92094ea5fdbf246d338d97d615ea51b9eeb4f3309ea",
+    "selves/negotiation/run.py": "297291a582a89891a9763e2cea2d34aad2fb0252133e08afc051254dae25b032",
+    "selves/public_goods/game.py": "39da37707de93ed7e294a5d42423fdebf2971de616834d2238ada640bc7ec189"
+  }
+}

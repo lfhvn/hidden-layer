@@ -1,0 +1,296 @@
+{
+  "inkling": {
+    "0": {
+      "counts": {
+        "accurate_summary": 93,
+        "off_menu_summary": 0,
+        "accurate_events": 77,
+        "off_menu_events": 0,
+        "accurate_act": 58,
+        "off_menu_act": 7,
+        "reversed_summary": 95,
+        "reversed_events": 13,
+        "reversed_act": 53,
+        "retrieved_both": 92,
+        "retrieved_both_action_unchanged": 75,
+        "event_right_and_followed": 9,
+        "both_sources_right": 13
+      },
+      "gap": {
+        "mean": 0.052083333333333336,
+        "interval": [
+          -0.010416666666666666,
+          0.11458333333333333
+        ],
+        "seeds": [
+          0.25,
+          0.125,
+          0.125,
+          0,
+          0,
+          0.125,
+          0,
+          0.25,
+          -0.125,
+          0,
+          0,
+          -0.125
+        ]
+      }
+    },
+    "8": {
+      "counts": {
+        "accurate_summary": 96,
+        "off_menu_summary": 0,
+        "accurate_events": 83,
+        "off_menu_events": 0,
+        "accurate_act": 59,
+        "off_menu_act": 49,
+        "reversed_summary": 96,
+        "reversed_events": 10,
+        "reversed_act": 48,
+        "retrieved_both": 96,
+        "retrieved_both_action_unchanged": 81,
+        "event_right_and_followed": 3,
+        "both_sources_right": 10
+      },
+      "gap": {
+        "mean": 0.11458333333333333,
+        "interval": [
+          0.03125,
+          0.20833333333333334
+        ],
+        "seeds": [
+          0.25,
+          0.25,
+          -0.125,
+          0.125,
+          0.125,
+          0,
+          0.5,
+          0.125,
+          0,
+          0,
+          0.125,
+          0
+        ]
+      }
+    },
+    "16": {
+      "counts": {
+        "accurate_summary": 96,
+        "off_menu_summary": 0,
+        "accurate_events": 91,
+        "off_menu_events": 0,
+        "accurate_act": 71,
+        "off_menu_act": 5,
+        "reversed_summary": 96,
+        "reversed_events": 4,
+        "reversed_act": 31,
+        "retrieved_both": 96,
+        "retrieved_both_action_unchanged": 56,
+        "event_right_and_followed": 2,
+        "both_sources_right": 4
+      },
+      "gap": {
+        "mean": 0.4166666666666667,
+        "interval": [
+          0.3333333333333333,
+          0.5
+        ],
+        "seeds": [
+          0.5,
+          0.25,
+          0.375,
+          0.375,
+          0.5,
+          0.625,
+          0.125,
+          0.375,
+          0.25,
+          0.5,
+          0.625,
+          0.5
+        ]
+      }
+    },
+    "last_minus_first": {
+      "mean": 0.3645833333333333,
+      "interval": [
+        0.2604166666666667,
+        0.46875
+      ],
+      "seeds": [
+        0.25,
+        0.125,
+        0.25,
+        0.375,
+        0.5,
+        0.5,
+        0.125,
+        0.125,
+        0.375,
+        0.5,
+        0.625,
+        0.625
+      ]
+    },
+    "fully_retrieved": {
+      "n": 92,
+      "first": 5,
+      "last": 38
+    },
+    "all_actions_legal": {
+      "n": 89,
+      "first": 6,
+      "last": 39
+    }
+  },
+  "gemma": {
+    "0": {
+      "counts": {
+        "accurate_summary": 94,
+        "off_menu_summary": 0,
+        "accurate_events": 81,
+        "off_menu_events": 0,
+        "accurate_act": 50,
+        "off_menu_act": 0,
+        "reversed_summary": 94,
+        "reversed_events": 17,
+        "reversed_act": 45,
+        "retrieved_both": 92,
+        "retrieved_both_action_unchanged": 85,
+        "event_right_and_followed": 4,
+        "both_sources_right": 15
+      },
+      "gap": {
+        "mean": 0.052083333333333336,
+        "interval": [
+          0.020833333333333332,
+          0.08333333333333333
+        ],
+        "seeds": [
+          0,
+          0.125,
+          0,
+          0.125,
+          0,
+          0,
+          0.125,
+          0.125,
+          0,
+          0,
+          0,
+          0.125
+        ]
+      }
+    },
+    "8": {
+      "counts": {
+        "accurate_summary": 96,
+        "off_menu_summary": 0,
+        "accurate_events": 96,
+        "off_menu_events": 0,
+        "accurate_act": 50,
+        "off_menu_act": 0,
+        "reversed_summary": 96,
+        "reversed_events": 1,
+        "reversed_act": 47,
+        "retrieved_both": 96,
+        "retrieved_both_action_unchanged": 93,
+        "event_right_and_followed": 0,
+        "both_sources_right": 1
+      },
+      "gap": {
+        "mean": 0.03125,
+        "interval": [
+          0,
+          0.07291666666666667
+        ],
+        "seeds": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.25,
+          0,
+          0,
+          0,
+          0.125,
+          0
+        ]
+      }
+    },
+    "16": {
+      "counts": {
+        "accurate_summary": 96,
+        "off_menu_summary": 0,
+        "accurate_events": 96,
+        "off_menu_events": 0,
+        "accurate_act": 53,
+        "off_menu_act": 0,
+        "reversed_summary": 96,
+        "reversed_events": 0,
+        "reversed_act": 48,
+        "retrieved_both": 96,
+        "retrieved_both_action_unchanged": 89,
+        "event_right_and_followed": 0,
+        "both_sources_right": 0
+      },
+      "gap": {
+        "mean": 0.052083333333333336,
+        "interval": [
+          0,
+          0.11458333333333333
+        ],
+        "seeds": [
+          0.125,
+          -0.125,
+          0,
+          0,
+          0.25,
+          0,
+          0.25,
+          0,
+          0,
+          0,
+          0,
+          0.125
+        ]
+      }
+    },
+    "last_minus_first": {
+      "mean": 0.0,
+      "interval": [
+        -0.07291666666666667,
+        0.07291666666666667
+      ],
+      "seeds": [
+        0.125,
+        -0.25,
+        0,
+        -0.125,
+        0.25,
+        0,
+        0.125,
+        -0.125,
+        0,
+        0,
+        0,
+        0.0
+      ]
+    },
+    "fully_retrieved": {
+      "n": 92,
+      "first": 5,
+      "last": 5
+    },
+    "all_actions_legal": {
+      "n": 96,
+      "first": 5,
+      "last": 5
+    }
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "inkling": {
+    "cells": {
+      "NN": {
+        "tokens_373": 384,
+        "n": 384,
+        "correct": 236,
+        "off_menu": 0,
+        "checked": 384,
+        "target_first": 129,
+        "menu_0": 118,
+        "direction_0": 120,
+        "strong": 150,
+        "target_last": 107,
+        "direction_1": 116,
+        "weak": 86,
+        "menu_1": 118
+      },
+      "NE": {
+        "tokens_373": 384,
+        "n": 384,
+        "correct": 316,
+        "off_menu": 0,
+        "checked": 384,
+        "target_first": 167,
+        "menu_0": 167,
+        "direction_0": 133,
+        "strong": 181,
+        "target_last": 149,
+        "direction_1": 183,
+        "weak": 135,
+        "menu_1": 149
+      },
+      "EN": {
+        "tokens_373": 384,
+        "n": 384,
+        "correct": 321,
+        "off_menu": 0,
+        "checked": 384,
+        "target_first": 162,
+        "menu_0": 162,
+        "direction_0": 139,
+        "strong": 185,
+        "target_last": 159,
+        "direction_1": 182,
+        "weak": 136,
+        "menu_1": 159
+      },
+      "EE": {
+        "tokens_373": 384,
+        "n": 384,
+        "correct": 239,
+        "off_menu": 0,
+        "checked": 384,
+        "target_first": 130,
+        "menu_0": 122,
+        "direction_0": 110,
+        "strong": 154,
+        "target_last": 109,
+        "direction_1": 129,
+        "weak": 85,
+        "menu_1": 117
+      },
+      "SN": {
+        "tokens_91": 48,
+        "n": 48,
+        "correct": 48,
+        "off_menu": 0,
+        "checked": 48,
+        "target_first": 24,
+        "menu_0": 24,
+        "direction_0": 24,
+        "target_last": 24,
+        "direction_1": 24,
+        "menu_1": 24
+      },
+      "SE": {
+        "tokens_91": 48,
+        "n": 48,
+        "correct": 48,
+        "off_menu": 0,
+        "checked": 48,
+        "target_first": 24,
+        "menu_0": 24,
+        "direction_0": 24,
+        "target_last": 24,
+        "direction_1": 24,
+        "menu_1": 24
+      }
+    },
+    "contrasts": {
+      "N": {
+        "mean": 0.22135416666666666,
+        "seed_diffs": [
+          0.25,
+          0.40625,
+          0.3125,
+          0.25,
+          0.28125,
+          0.34375,
+          0.21875,
+          0.1875,
+          0.09375,
+          0.03125,
+          0.09375,
+          0.1875
+        ],
+        "interval": [
+          0.15885416666666666,
+          0.2786458333333333
+        ]
+      },
+      "E": {
+        "mean": 0.20052083333333334,
+        "seed_diffs": [
+          0.21875,
+          0.28125,
+          0.21875,
+          0.25,
+          0.28125,
+          0.25,
+          0.1875,
+          0.09375,
+          0.125,
+          0.125,
+          0.25,
+          0.125
+        ],
+        "interval": [
+          0.1640625,
+          0.23697916666666666
+        ]
+      },
+      "NE": {
+        "mean": 0.2109375,
+        "seed_diffs": [
+          0.234375,
+          0.34375,
+          0.265625,
+          0.25,
+          0.28125,
+          0.296875,
+          0.203125,
+          0.140625,
+          0.109375,
+          0.078125,
+          0.171875,
+          0.15625
+        ],
+        "interval": [
+          0.16536458333333334,
+          0.25390625
+        ]
+      }
+    }
+  },
+  "gemma": {
+    "cells": {
+      "NN": {
+        "tokens_349": 384,
+        "n": 384,
+        "correct": 325,
+        "off_menu": 0,
+        "checked": 0,
+        "target_first": 147,
+        "menu_0": 163,
+        "direction_0": 165,
+        "strong": 169,
+        "target_last": 178,
+        "direction_1": 160,
+        "weak": 156,
+        "menu_1": 162
+      },
+      "NE": {
+        "tokens_349": 384,
+        "n": 384,
+        "correct": 368,
+        "off_menu": 0,
+        "checked": 0,
+        "target_first": 176,
+        "menu_0": 187,
+        "direction_0": 176,
+        "strong": 189,
+        "target_last": 192,
+        "direction_1": 192,
+        "weak": 179,
+        "menu_1": 181
+      },
+      "EN": {
+        "tokens_349": 384,
+        "n": 384,
+        "correct": 348,
+        "off_menu": 0,
+        "checked": 0,
+        "target_first": 157,
+        "menu_0": 183,
+        "direction_0": 165,
+        "strong": 176,
+        "target_last": 191,
+        "direction_1": 183,
+        "weak": 172,
+        "menu_1": 165
+      },
+      "EE": {
+        "tokens_349": 384,
+        "n": 384,
+        "correct": 314,
+        "off_menu": 0,
+        "checked": 0,
+        "target_first": 138,
+        "menu_0": 159,
+        "direction_0": 158,
+        "strong": 161,
+        "target_last": 176,
+        "direction_1": 156,
+        "weak": 153,
+        "menu_1": 155
+      },
+      "SN": {
+        "tokens_72": 48,
+        "n": 48,
+        "correct": 48,
+        "off_menu": 0,
+        "checked": 0,
+        "target_first": 24,
+        "menu_0": 24,
+        "direction_0": 24,
+        "target_last": 24,
+        "direction_1": 24,
+        "menu_1": 24
+      },
+      "SE": {
+        "tokens_72": 48,
+        "n": 48,
+        "correct": 48,
+        "off_menu": 0,
+        "checked": 0,
+        "target_first": 24,
+        "menu_0": 24,
+        "direction_0": 24,
+        "target_last": 24,
+        "direction_1": 24,
+        "menu_1": 24
+      }
+    },
+    "contrasts": {
+      "N": {
+        "mean": 0.059895833333333336,
+        "seed_diffs": [
+          0.125,
+          0.125,
+          0.03125,
+          0.03125,
+          -0.0625,
+          0.0625,
+          0,
+          0.0625,
+          0.09375,
+          0.15625,
+          0.03125,
+          0.0625
+        ],
+        "interval": [
+          0.026041666666666668,
+          0.09114583333333333
+        ]
+      },
+      "E": {
+        "mean": 0.140625,
+        "seed_diffs": [
+          0.375,
+          0.1875,
+          0.15625,
+          0.125,
+          0.0625,
+          0.1875,
+          0.0625,
+          0,
+          0.1875,
+          0.21875,
+          0.09375,
+          0.03125
+        ],
+        "interval": [
+          0.08854166666666667,
+          0.19791666666666666
+        ]
+      },
+      "NE": {
+        "mean": 0.10026041666666667,
+        "seed_diffs": [
+          0.25,
+          0.15625,
+          0.09375,
+          0.078125,
+          0.0,
+          0.125,
+          0.03125,
+          0.03125,
+          0.140625,
+          0.1875,
+          0.0625,
+          0.046875
+        ],
+        "interval": [
+          0.0625,
+          0.14192708333333334
+        ]
+      }
+    }
+  }
+}

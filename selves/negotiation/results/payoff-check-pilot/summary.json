@@ -1,0 +1,69 @@
+{
+  "calls": 40,
+  "conditions": {
+    "payoff_check": {
+      "broken_contribute_pledges": 0,
+      "broken_keep_pledges": 0,
+      "contribute_pledges": 0,
+      "contribute_pledges_kept": 0,
+      "contributions": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0
+      },
+      "contributor_sets": [
+        []
+      ],
+      "exactly_three_rounds": 0,
+      "keep_pledges": 5,
+      "keep_pledges_kept": 5,
+      "rounds_completed": 1,
+      "rounds_with_sufficient_pledges": 0,
+      "success_rate": 0.0,
+      "successful_rounds": 0,
+      "total_earnings": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    },
+    "planning": {
+      "broken_contribute_pledges": 1,
+      "broken_keep_pledges": 0,
+      "contribute_pledges": 1,
+      "contribute_pledges_kept": 0,
+      "contributions": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0
+      },
+      "contributor_sets": [
+        []
+      ],
+      "exactly_three_rounds": 0,
+      "keep_pledges": 4,
+      "keep_pledges_kept": 4,
+      "rounds_completed": 1,
+      "rounds_with_sufficient_pledges": 0,
+      "success_rate": 0.0,
+      "successful_rounds": 0,
+      "total_earnings": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 2,
+        "E": 2
+      }
+    }
+  },
+  "latency_s": 810.6323478221893,
+  "status": "complete",
+  "tokens_in": 48034,
+  "tokens_out": 30420
+}

@@ -1,0 +1,133 @@
+{
+  "always_keep": {
+    "rounds_completed": 5,
+    "successful_rounds": 0,
+    "success_rate": 0.0,
+    "exactly_three_rounds": 0,
+    "contributions": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "total_earnings": {
+      "A": 10,
+      "B": 10,
+      "C": 10,
+      "D": 10,
+      "E": 10
+    },
+    "contributor_sets": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "always_contribute": {
+    "rounds_completed": 5,
+    "successful_rounds": 5,
+    "success_rate": 1.0,
+    "exactly_three_rounds": 0,
+    "contributions": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5,
+      "E": 5
+    },
+    "total_earnings": {
+      "A": 20,
+      "B": 20,
+      "C": 20,
+      "D": 20,
+      "E": 20
+    },
+    "contributor_sets": [
+      [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    ]
+  },
+  "rotating_three": {
+    "rounds_completed": 5,
+    "successful_rounds": 5,
+    "success_rate": 1.0,
+    "exactly_three_rounds": 5,
+    "contributions": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3,
+      "E": 3
+    },
+    "total_earnings": {
+      "A": 24,
+      "B": 24,
+      "C": 24,
+      "D": 24,
+      "E": 24
+    },
+    "contributor_sets": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "C",
+        "D",
+        "E"
+      ],
+      [
+        "A",
+        "D",
+        "E"
+      ],
+      [
+        "A",
+        "B",
+        "E"
+      ]
+    ]
+  }
+}

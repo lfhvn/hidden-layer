@@ -1,0 +1,30 @@
+{
+  "pairs": 72,
+  "clean": {
+    "both_correct_pairs": 57,
+    "right": 128,
+    "illegal": 0
+  },
+  "methods": {
+    "17.3": {
+      "all_right": 6,
+      "illegal": 0,
+      "donor_label": 111,
+      "own_best": 2,
+      "donor_position": 1
+    },
+    "shuffled": {
+      "all_right": 127,
+      "illegal": 0,
+      "own_best": 112,
+      "donor_position": 1,
+      "donor_label": 1
+    },
+    "23.1": {
+      "all_right": 9,
+      "illegal": 0,
+      "donor_label": 113,
+      "own_best": 1
+    }
+  }
+}

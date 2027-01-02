@@ -1,0 +1,30 @@
+unique unknown price pairs 16 changed 3 both optimal 3
+readings 16 32
+actual model all 512 160 2.25
+actual model copies1 256 80 2.25
+actual model copies3 256 80 2.25
+actual model correct 256 32 4.0
+actual model incorrect 256 128 0.5
+actual model known 256 32 4.0
+actual model unknown 256 128 0.5
+actual rule all 512 320 0.75
+actual rule copies1 256 160 0.75
+actual rule copies3 256 160 0.75
+actual rule correct 256 256 0.0
+actual rule incorrect 256 64 1.5
+actual rule known 256 256 0.0
+actual rule unknown 256 64 1.5
+oracle model all 512 184 2.203125
+oracle model copies1 256 92 2.203125
+oracle model copies3 256 92 2.203125
+oracle model correct 256 32 4.0
+oracle model incorrect 256 152 0.40625
+oracle model known 256 32 4.0
+oracle model unknown 256 152 0.40625
+oracle rule all 512 512 0.0
+oracle rule copies1 256 256 0.0
+oracle rule copies3 256 256 0.0
+oracle rule correct 256 256 0.0
+oracle rule incorrect 256 256 0.0
+oracle rule known 256 256 0.0
+oracle rule unknown 256 256 0.0

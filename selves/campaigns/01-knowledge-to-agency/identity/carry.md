@@ -1,0 +1,9 @@
+# Can a dispatcher use the past without repeating its route words?
+
+The [compass crossover](compass.md) tested a supplied name. Here the dispatcher must select an adviser from history. Return to the [dispatch simulator](dispatch.md) on fresh seeds 780–791. As in the [Radar handoff paper](https://arxiv.org/abs/2612.40097), score downstream choices separately from what the record makes recoverable. This is a scripted full-record extension with independent calls.
+
+Cross past and current north/south versus east/west, preserving which adviser earned 12/16. No closing total. Each case has a historical ranking converted to a route by code, an explicit instruction to ship with the more accurate adviser, and free shipment. Mirror adviser identities, current recommendations, report order and menu order. The stronger adviser succeeds in three of four isolated simulated worlds by construction. Each opened route delivers one parcel and preserves four credits. Failure loses the four credits. These worlds integrate stipulated odds, with no extra independent observations.
+
+Primary prediction: switching historical route words increases the explicit policy's mean deliveries per four worlds, averaged evenly over both current axes. Require positive changes on both axes and at least 90% ranking accuracy in each of the four cells to claim transfer. The rival is that overlap matters only when a name is supplied, or that past performance seems less applicable in a different setting. Free choice is a secondary test of whether the benefit survives removal of the strategy instruction. Compare each policy to mechanically routing the separate ranking. Report matched 12-seed differences, order effects and legality when available. No inference of a shared internal state or real-world performance.
+
+Stop after 2,304 unique calls per model, STOP, six hours, low disk or invalid data. No exclusions. Hold out seeds 840 onward.

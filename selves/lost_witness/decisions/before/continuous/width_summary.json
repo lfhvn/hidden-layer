@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "archived_pair_matches": 96,
+    "width_choice_changes": 18,
+    "clean_legal": 192,
+    "gain": 51,
+    "stable": 44
+  },
+  "max_archived_logit_difference": 0,
+  "tests": {
+    "17.3": {
+      "illegal": 0,
+      "rescued": 40,
+      "induced_check": 45,
+      "both": 35,
+      "stable_changed": 1
+    },
+    "shuffled": {
+      "illegal": 0,
+      "rescued": 1,
+      "induced_check": 5,
+      "both": 0,
+      "stable_changed": 3
+    },
+    "23.1": {
+      "illegal": 0,
+      "rescued": 50,
+      "induced_check": 51,
+      "both": 50,
+      "stable_changed": 0
+    }
+  }
+}

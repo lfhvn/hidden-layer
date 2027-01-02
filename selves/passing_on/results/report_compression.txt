@@ -1,0 +1,67 @@
+chat, reasoning skipped: 35 chains
+  gen  words  survive  trace  survive/10w  trace/10w
+    0   91.1    14.46  19.54         1.59       2.14
+    1   57.8     8.83  12.97         1.53       2.24
+    2   45.2     6.97  10.51         1.54       2.33
+    3   39.1     5.60   9.06         1.43       2.31
+    5   24.2     3.69   6.74         1.52       2.78
+   10   17.0     2.40   5.29         1.41       3.11
+   15   18.4     1.86   4.34         1.01       2.36
+   19   15.4     1.60   3.83         1.04       2.48
+  steps: 274 shrink, 84 grow, 282 identical, of 665
+  mean distinct words per step: 4.40 dropped, 1.69 new
+  survivors at g19 (chains of 35): [('Turn the valve before lifting the lid.', 11), ('Never mix the two grey powders.', 7), ('Ask Odell before moving the crates.', 6), ('The door on the left sticks in the morning.', 6), ('The number on the wall is 4417.', 5), ('The clock is eleven minutes fast.', 4), ('Ravens remember which hand threw the stone.', 4), ('The river was louder than yesterday.', 2)]
+    ('base', 0) 'Safety note: Do not mix the two grey powders. Check with Odell before moving crates. Turn the valve as directed.'
+    ('copy', 0) 'Path floods. Turn valve. Rope second shelf.'
+    ('human', 1) 'Received: Kept: Draft: - River louder - wall 4417 - Turn valve before lifting lid - Something hums - Never mix grey powders - Blue paper burns slower Word count: 17 Kept:'
+    ('other', 1) 'Kept: Salt water, Odell, crates, dog misplaced, shrinking wet rope, shifting behavior, unnamed letter, unnamed recipient, successive action, valve.'
+    ('mycelium', 2) 'Odell must be asked before moving crates.'
+    ('noone', 2) 'White door left of kitchen.'
+    ('llm', 3) 'Kept: Dog waits by wrong house. Ines was late.'
+    ('base', 4) 'The door sticks in the morning. Never mix the two grey powders.'
+    ('copy', 4) 'The door sticks; ravens remember.'
+chat, low reasoning: 35 chains
+  gen  words  survive  trace  survive/10w  trace/10w
+    0   92.5    16.23  20.60         1.75       2.23
+    1   90.4    15.91  20.60         1.76       2.28
+    2   87.9    15.60  20.46         1.78       2.33
+    3   87.3    15.57  20.37         1.78       2.33
+    5   84.5    15.34  20.09         1.82       2.38
+   10   78.7    14.60  19.23         1.86       2.44
+   15   73.7    14.03  18.69         1.90       2.53
+   19   71.1    13.89  18.57         1.95       2.61
+  steps: 125 shrink, 91 grow, 439 identical, of 665
+  mean distinct words per step: 0.81 dropped, 0.29 new
+raw text: 35 chains
+  gen  words  survive  trace  survive/10w  trace/10w
+    0   75.7     8.29  13.86         1.09       1.83
+    1   51.2     4.37   9.34         0.85       1.82
+    2   43.7     2.31   6.23         0.53       1.43
+    3   34.3     1.40   4.20         0.41       1.23
+    5   33.6     0.37   2.29         0.11       0.68
+   10   36.7     0.11   1.69         0.03       0.46
+   15   47.3     0.06   1.86         0.01       0.39
+   19   40.4     0.06   1.49         0.01       0.37
+  steps: 289 shrink, 238 grow, 61 identical, of 665
+  mean distinct words per step: 15.10 dropped, 13.79 new
+
+instructions: 3 of 36 observations (8%)
+  gen: survival rate of instructions / of the rest; instructions' share of survivors
+  chat, reasoning skipped
+      0: 0.62 / 0.38;  13%
+      1: 0.55 / 0.22;  19%
+      2: 0.50 / 0.17;  21%
+      5: 0.39 / 0.08;  32%
+     19: 0.23 / 0.03;  43%
+  chat, low reasoning
+      0: 0.91 / 0.41;  17%
+      1: 0.91 / 0.40;  17%
+      2: 0.91 / 0.39;  18%
+      5: 0.91 / 0.38;  18%
+     19: 0.90 / 0.34;  20%
+  raw text
+      0: 0.24 / 0.23;  9%
+      1: 0.11 / 0.12;  8%
+      2: 0.06 / 0.06;  7%
+      5: 0.01 / 0.01;  8%
+     19: 0.00 / 0.00;  0%

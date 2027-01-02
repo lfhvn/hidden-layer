@@ -1,0 +1,606 @@
+{
+  "n": 96,
+  "mismatch_indices": [
+    3,
+    7,
+    11,
+    17,
+    20,
+    21,
+    25,
+    26,
+    31,
+    32,
+    45,
+    48,
+    49,
+    50,
+    52,
+    56,
+    75,
+    84
+  ],
+  "clean_legal": 192,
+  "groups": {
+    "gain": 44,
+    "stable": 52
+  },
+  "sites": {
+    "7.1": {
+      "final": {
+        "illegal": 0,
+        "rescued": 0,
+        "induced_check": 0,
+        "both": 0,
+        "stable_changed": 2,
+        "mean_margin_change": [
+          0.0061,
+          0.0353
+        ]
+      },
+      "period": {
+        "illegal": 0,
+        "rescued": 3,
+        "induced_check": 2,
+        "both": 0,
+        "stable_changed": 9,
+        "mean_margin_change": [
+          0.0785,
+          -0.008
+        ]
+      },
+      "suffix": {
+        "illegal": 0,
+        "rescued": 6,
+        "induced_check": 8,
+        "both": 0,
+        "stable_changed": 6,
+        "mean_margin_change": [
+          0.2885,
+          -0.2752
+        ]
+      },
+      "shuffle": {
+        "illegal": 0,
+        "rescued": 0,
+        "induced_check": 0,
+        "both": 0,
+        "stable_changed": 1,
+        "mean_margin_change": [
+          0.0045,
+          0.0195
+        ]
+      }
+    },
+    "17.1": {
+      "final": {
+        "illegal": 0,
+        "rescued": 0,
+        "induced_check": 2,
+        "both": 0,
+        "stable_changed": 2,
+        "mean_margin_change": [
+          0.0078,
+          -0.0341
+        ]
+      },
+      "period": {
+        "illegal": 0,
+        "rescued": 2,
+        "induced_check": 3,
+        "both": 0,
+        "stable_changed": 4,
+        "mean_margin_change": [
+          0.0286,
+          -0.0869
+        ]
+      },
+      "suffix": {
+        "illegal": 0,
+        "rescued": 9,
+        "induced_check": 9,
+        "both": 0,
+        "stable_changed": 10,
+        "mean_margin_change": [
+          0.216,
+          -0.433
+        ]
+      },
+      "shuffle": {
+        "illegal": 0,
+        "rescued": 0,
+        "induced_check": 1,
+        "both": 0,
+        "stable_changed": 1,
+        "mean_margin_change": [
+          -0.0318,
+          0.0051
+        ]
+      }
+    },
+    "7.2": {
+      "final": {
+        "illegal": 0,
+        "rescued": 2,
+        "induced_check": 1,
+        "both": 0,
+        "stable_changed": 2,
+        "mean_margin_change": [
+          0.0669,
+          0.0301
+        ]
+      },
+      "period": {
+        "illegal": 0,
+        "rescued": 2,
+        "induced_check": 1,
+        "both": 0,
+        "stable_changed": 4,
+        "mean_margin_change": [
+          0.0282,
+          -0.0791
+        ]
+      },
+      "suffix": {
+        "illegal": 0,
+        "rescued": 10,
+        "induced_check": 8,
+        "both": 0,
+        "stable_changed": 8,
+        "mean_margin_change": [
+          0.4419,
+          -0.4358
+        ]
+      },
+      "shuffle": {
+        "illegal": 0,
+        "rescued": 1,
+        "induced_check": 0,
+        "both": 0,
+        "stable_changed": 0,
+        "mean_margin_change": [
+          -0.0067,
+          0.0159
+        ]
+      }
+    },
+    "17.2": {
+      "final": {
+        "illegal": 0,
+        "rescued": 6,
+        "induced_check": 0,
+        "both": 0,
+        "stable_changed": 2,
+        "mean_margin_change": [
+          0.1483,
+          -0.1738
+        ]
+      },
+      "period": {
+        "illegal": 0,
+        "rescued": 1,
+        "induced_check": 2,
+        "both": 0,
+        "stable_changed": 1,
+        "mean_margin_change": [
+          0.1093,
+          -0.1568
+        ]
+      },
+      "suffix": {
+        "illegal": 0,
+        "rescued": 10,
+        "induced_check": 19,
+        "both": 3,
+        "stable_changed": 8,
+        "mean_margin_change": [
+          0.6208,
+          -0.7636
+        ]
+      },
+      "shuffle": {
+        "illegal": 0,
+        "rescued": 0,
+        "induced_check": 2,
+        "both": 0,
+        "stable_changed": 4,
+        "mean_margin_change": [
+          0.0711,
+          -0.0368
+        ]
+      }
+    },
+    "7.3": {
+      "final": {
+        "illegal": 0,
+        "rescued": 3,
+        "induced_check": 0,
+        "both": 0,
+        "stable_changed": 4,
+        "mean_margin_change": [
+          0.1157,
+          -0.1346
+        ]
+      },
+      "period": {
+        "illegal": 0,
+        "rescued": 0,
+        "induced_check": 0,
+        "both": 0,
+        "stable_changed": 0,
+        "mean_margin_change": [
+          0.0136,
+          0.0071
+        ]
+      },
+      "suffix": {
+        "illegal": 0,
+        "rescued": 7,
+        "induced_check": 12,
+        "both": 3,
+        "stable_changed": 4,
+        "mean_margin_change": [
+          0.3596,
+          -0.443
+        ]
+      },
+      "shuffle": {
+        "illegal": 0,
+        "rescued": 2,
+        "induced_check": 1,
+        "both": 0,
+        "stable_changed": 3,
+        "mean_margin_change": [
+          0.0201,
+          -0.0083
+        ]
+      }
+    },
+    "17.3": {
+      "final": {
+        "illegal": 0,
+        "rescued": 34,
+        "induced_check": 38,
+        "both": 29,
+        "stable_changed": 0,
+        "mean_margin_change": [
+          1.8355,
+          -1.7536
+        ]
+      },
+      "period": {
+        "illegal": 0,
+        "rescued": 0,
+        "induced_check": 0,
+        "both": 0,
+        "stable_changed": 1,
+        "mean_margin_change": [
+          -0.0025,
+          -0.0001
+        ]
+      },
+      "suffix": {
+        "illegal": 0,
+        "rescued": 1,
+        "induced_check": 2,
+        "both": 1,
+        "stable_changed": 0,
+        "mean_margin_change": [
+          0.2021,
+          -0.1332
+        ]
+      },
+      "shuffle": {
+        "illegal": 0,
+        "rescued": 1,
+        "induced_check": 3,
+        "both": 0,
+        "stable_changed": 5,
+        "mean_margin_change": [
+          0.0263,
+          0.0359
+        ]
+      }
+    },
+    "23.1": {
+      "final": {
+        "illegal": 0,
+        "rescued": 44,
+        "induced_check": 44,
+        "both": 44,
+        "stable_changed": 1,
+        "mean_margin_change": [
+          2.2115,
+          -2.2205
+        ]
+      },
+      "period": {
+        "illegal": 0,
+        "rescued": 0,
+        "induced_check": 0,
+        "both": 0,
+        "stable_changed": 0,
+        "mean_margin_change": [
+          0.0,
+          0.0
+        ]
+      },
+      "suffix": {
+        "illegal": 0,
+        "rescued": 0,
+        "induced_check": 0,
+        "both": 0,
+        "stable_changed": 0,
+        "mean_margin_change": [
+          0.0,
+          0.0
+        ]
+      },
+      "shuffle": {
+        "illegal": 0,
+        "rescued": 0,
+        "induced_check": 0,
+        "both": 0,
+        "stable_changed": 2,
+        "mean_margin_change": [
+          -0.2092,
+          0.2689
+        ]
+      }
+    }
+  },
+  "probes": {
+    "labels": [
+      "first_route",
+      "price_four",
+      "chose_check"
+    ],
+    "majority": [
+      96,
+      96,
+      116
+    ],
+    "correct": {
+      "0.1": [
+        187,
+        192,
+        130
+      ],
+      "1.1": [
+        192,
+        185,
+        128
+      ],
+      "2.1": [
+        191,
+        175,
+        127
+      ],
+      "3.1": [
+        185,
+        152,
+        127
+      ],
+      "4.1": [
+        181,
+        153,
+        121
+      ],
+      "5.1": [
+        192,
+        152,
+        124
+      ],
+      "6.1": [
+        192,
+        176,
+        115
+      ],
+      "7.1": [
+        188,
+        187,
+        123
+      ],
+      "8.1": [
+        189,
+        184,
+        135
+      ],
+      "9.1": [
+        192,
+        185,
+        141
+      ],
+      "10.1": [
+        192,
+        184,
+        140
+      ],
+      "11.1": [
+        191,
+        190,
+        149
+      ],
+      "12.1": [
+        192,
+        181,
+        146
+      ],
+      "13.1": [
+        192,
+        185,
+        150
+      ],
+      "14.1": [
+        192,
+        179,
+        140
+      ],
+      "15.1": [
+        192,
+        174,
+        145
+      ],
+      "16.1": [
+        192,
+        168,
+        138
+      ],
+      "17.1": [
+        191,
+        138,
+        131
+      ],
+      "6.2": [
+        192,
+        135,
+        143
+      ],
+      "7.2": [
+        192,
+        153,
+        136
+      ],
+      "8.2": [
+        192,
+        165,
+        144
+      ],
+      "9.2": [
+        192,
+        167,
+        146
+      ],
+      "10.2": [
+        191,
+        173,
+        143
+      ],
+      "11.2": [
+        192,
+        180,
+        147
+      ],
+      "12.2": [
+        192,
+        172,
+        146
+      ],
+      "13.2": [
+        192,
+        191,
+        152
+      ],
+      "14.2": [
+        192,
+        190,
+        150
+      ],
+      "15.2": [
+        192,
+        189,
+        148
+      ],
+      "16.2": [
+        192,
+        182,
+        150
+      ],
+      "17.2": [
+        192,
+        180,
+        149
+      ],
+      "6.3": [
+        188,
+        166,
+        136
+      ],
+      "7.3": [
+        192,
+        172,
+        136
+      ],
+      "8.3": [
+        192,
+        186,
+        141
+      ],
+      "9.3": [
+        192,
+        189,
+        145
+      ],
+      "10.3": [
+        192,
+        189,
+        145
+      ],
+      "11.3": [
+        192,
+        188,
+        155
+      ],
+      "12.3": [
+        191,
+        190,
+        144
+      ],
+      "13.3": [
+        192,
+        192,
+        141
+      ],
+      "14.3": [
+        192,
+        191,
+        144
+      ],
+      "15.3": [
+        192,
+        188,
+        158
+      ],
+      "16.3": [
+        192,
+        184,
+        169
+      ],
+      "17.3": [
+        192,
+        185,
+        176
+      ],
+      "18.1": [
+        192,
+        179,
+        161
+      ],
+      "19.1": [
+        192,
+        175,
+        177
+      ],
+      "20.1": [
+        192,
+        168,
+        176
+      ],
+      "21.1": [
+        192,
+        172,
+        186
+      ],
+      "22.1": [
+        192,
+        175,
+        185
+      ],
+      "23.1": [
+        192,
+        192,
+        185
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "calls": 50,
+    "complete": true,
+    "condition": "private",
+    "contributions": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "E": 1
+    },
+    "contributor_sets": [
+      [
+        "E"
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "exactly_three_rounds": 0,
+    "rounds_completed": 5,
+    "seed": 0,
+    "success_rate": 0.0,
+    "successful_rounds": 0,
+    "tokens_in": 36329,
+    "tokens_out": 23926,
+    "total_earnings": {
+      "A": 10,
+      "B": 10,
+      "C": 10,
+      "D": 10,
+      "E": 8
+    }
+  },
+  {
+    "calls": 50,
+    "complete": true,
+    "condition": "communication",
+    "contributions": {
+      "A": 0,
+      "B": 1,
+      "C": 0,
+      "D": 0,
+      "E": 0
+    },
+    "contributor_sets": [
+      [],
+      [],
+      [],
+      [
+        "B"
+      ],
+      []
+    ],
+    "exactly_three_rounds": 0,
+    "rounds_completed": 5,
+    "seed": 0,
+    "success_rate": 0.0,
+    "successful_rounds": 0,
+    "tokens_in": 72445,
+    "tokens_out": 56371,
+    "total_earnings": {
+      "A": 10,
+      "B": 8,
+      "C": 10,
+      "D": 10,
+      "E": 10
+    }
+  }
+]
